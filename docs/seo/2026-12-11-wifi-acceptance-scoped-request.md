@@ -9,3 +9,7 @@
 ```
 
 Rollback removes the exact inserted paragraph and its trailing blank line; in-memory inverse reproduced the original byte-for-byte. The existing public Wi-Fi/branch intake returned 200, contained service-request and showed the required category selected. No submission. Publication is not counted until the canonical public URL has been verified on mobile and desktop.
+
+## Live QA, 20:31 Tehran
+
+Public desktop and fresh mobile recheck returned 200, with the exact request anchor and both existing references present. Mobile initially showed an older copy; no global cache purge or unrelated site edit. The service form returned 200 and had the Wi-Fi and branch category selected. No submission. WordPress source matched the intended single insertion. Conversion impact is not yet measured.
