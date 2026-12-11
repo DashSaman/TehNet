@@ -62,3 +62,7 @@ Owner: Dot / TEHNET. Insert one native paragraph above related reading. Preserve
 <!-- zz:related:end -->
 
 ```
+
+## Live verification
+
+2026-12-11, 06:01 Tehran. HTTP 200 on mobile and desktop. Exact support-link label and destination present in both public responses; earlier learning link preserved. Destination returned HTTP 200 with the service-request anchor. No form was submitted. An earlier desktop read showed the old content; a subsequent desktop read and a final mobile/desktop pair both showed the new paragraph. One live content change; conversion impact pending.
