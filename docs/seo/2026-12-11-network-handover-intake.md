@@ -11,3 +11,7 @@ Insert only this paragraph just before the existing sample-and-contract links. D
 ```
 
 Rollback: remove only the above exact block and its two trailing newlines; tested to produce byte-identical pre-edit source. Preserve existing links and post metadata. Verify content on public mobile and desktop. Status before publish: verified preflight, not live.
+
+## Public acceptance, 19:31 Tehran
+
+Public mobile at the canonical article URL returned HTTP 200 with the new link and both previous references. Initial desktop extraction showed an older copy; a repeat fetch requesting no extractor cache returned 200 and contained the same exact new link plus the original sample and contract links. The scoped destination returned 200 and retained the form anchor and selected Network Support option. No form submission, global cache purge, or CSS change. WordPress readback matched the intended source byte-for-byte; the related-list warning was pre-existing and outside this change. Live path verified; leads and rankings not yet measured.
