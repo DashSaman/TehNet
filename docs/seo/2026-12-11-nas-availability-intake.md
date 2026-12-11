@@ -8,3 +8,7 @@
 ```
 
 Remove that exact block and trailing blank line to roll back; inverse restored source byte-for-byte. The existing public form was verified to return 200 and select Network Support. No submission. Preserve unrelated markup, links, and metadata. No claim that diagnostics will recover data. Count only once both mobile and desktop public HTML are verified.
+
+## Live QA, 23:31 Tehran
+
+Public mobile and fresh desktop recheck returned 200, with the exact request anchor and both existing references present. Desktop initially showed an older copy; no global cache purge or unrelated site edit. The service form returned 200 and had Network Support selected. No submission. WordPress source matched the intended single insertion. Conversion impact is not yet measured.
