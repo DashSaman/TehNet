@@ -62,3 +62,7 @@ Public page: https://tehnet.ir/network-log-clock-skew-ntp/ (WP post 389), prior 
 
 
 ```
+
+## Public verification — 2026-12-11
+
+17:31 Tehran: authenticated raw matched the one-block change. Public mobile and a fresh desktop retry returned HTTP 200; both show the new scoped link and preserve the handoff sample and RFC link. Public destination selected the monitoring category. No form was submitted.
