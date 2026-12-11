@@ -80,6 +80,15 @@ commercial queries with no clicks (figures withheld here). One coherent text cha
 - Evidence: `journalctl -u nginx`, `dpkg.log` and `apt/history.log` for 2026-12-10. The origin itself logged no 5xx that day; no container restarted.
 - Recommended for the owner (not applied; shared server): resolve that upstream at request time (`resolver` with a variable) or give it a backup server, add `Restart=on-failure` to the unit, and add a health-check timer.
 
+### Crawl evidence from the origin access log (read-only)
+
+- The CDN passes Googlebot through and does not cache HTML pages (`wcdn-status: NFC` for `/pricing/` from an Iranian and from a foreign vantage point), so Googlebot page fetches reach the origin and are visible in `access.log`. The log has no host field: MyTel and TehNet are counted together.
+- Googlebot fetches per day: 2 Dec 26 · 3 Dec 95 · 4 Dec 0 · 5 Dec 20 · 6 Dec 72 · 7 Dec 3 · 8 Dec 11 · 9 Dec 4 · 10 Dec 7 · 11 Dec 13 (by 16:08 UTC). From 7 to 10 December they were robots.txt and sitemaps only; the last page fetch before those quiet days was 7 Dec 02:38 UTC and the next one 11 Dec 12:44 UTC.
+- This is the site's normal rhythm, not a crawl stop: the server's own aggregates for 16 Oct–28 Nov show bursts (614, 265, 655, 213, 134, 95 fetches) separated by two to four quiet days with 0–9 page fetches.
+- No 5xx was served to Googlebot before 10 Dec. robots.txt, meta robots and canonicals are permissive and self-referencing. Applebot, Bing and SEO tools show no gap on 7–10 Dec, so neither the CDN nor the origin was blocking crawlers.
+- The 246 extra Googlebot-shaped requests on 10 Dec came from one address and all ended in 308 or 404: a third-party scanner, not Google.
+- Not visible here: what Googlebot received from the CDN during the outage, and impressions by day. Both need the owner's Search Console (crawl stats, performance by date).
+
 ### Not done, and next steps
 
 - Live Search Console access: the account available to this executor has no property, so daily data, per-URL deltas, crawl stats and URL Inspection were not available. Needed from the owner: a Web-search export that covers the last complete days, and the crawl-stats screen.
