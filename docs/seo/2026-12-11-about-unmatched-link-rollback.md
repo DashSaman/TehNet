@@ -15,7 +15,7 @@ Inverse restored byte-identical source before any edit. Check the original live 
 Use the verified existing homepage founder section instead of deleting the author attribution. Public homepage contains H2 `id="tn-founder-title"` and identifies the page subject as brand owner. Final substitute (one trailing space):
 
 ```html
-<a href="/#tn-founder-title">امیررضا گل‌آور</a> بنیان‌گذار تهران نتورک است.
+معرفی <a href="/#tn-founder-title">امیررضا گل‌آور</a> را در صفحهٔ اصلی بخوانید.
 ```
 
 Rollback substitutes the original sentence above for this exact sentence. Inverse tested; preserve all other links, block structure and metadata.
