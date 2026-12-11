@@ -60,3 +60,7 @@ Acceptance: new scoped service link resolves with the intended form; previous ha
 
 
 ```
+
+## Public verification — 2026-12-11
+
+14:01 Tehran: authenticated raw matched the scoped patch. Normal public desktop and a fresh mobile retry returned HTTP 200 and showed the scoped recovery link; handoff sample and vendor documentation remained. The destination form anchor was verified before editing; no form was submitted or dynamically prefilled in this test.
