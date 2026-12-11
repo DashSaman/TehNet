@@ -56,3 +56,7 @@ Acceptance: new scoped service link resolves with the intended form; existing se
 <!-- /wp:paragraph -->
 
 ```
+
+## Public verification — 2026-12-11
+
+11:31 Tehran: public mobile and a fresh desktop retry each returned HTTP 200 and showed the scoped support link; setup and proposal links remain. The service form anchor was verified separately; no submission. WordPress source matched the patch; pre-existing related-list markup was not touched.
