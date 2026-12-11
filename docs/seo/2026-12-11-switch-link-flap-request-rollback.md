@@ -63,3 +63,7 @@ Acceptance: new scoped service link resolves with the intended form; previous ha
 <!-- /wp:paragraph -->
 
 ```
+
+## Public verification — 2026-12-11
+
+12:31 Tehran: authenticated raw matched the scoped patch. Normal public mobile and a fresh desktop retry each returned HTTP 200 and showed the new scoped request link; handoff sample and RFC link were preserved. The service form anchor was verified before the edit. No form submission; existing editor warning in the related list was not altered.
