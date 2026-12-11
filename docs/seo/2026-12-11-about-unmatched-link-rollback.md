@@ -9,3 +9,13 @@ Rollback: immediately after the opening paragraph tag for the final paragraph, b
 ```
 
 Inverse restored byte-identical source before any edit. Check the original live links and matching anchors on mobile and desktop. No form submission.
+
+## Final scoped patch before publication
+
+Use the verified existing homepage founder section instead of deleting the author attribution. Public homepage contains H2 `id="tn-founder-title"` and identifies the page subject as brand owner. Final substitute (one trailing space):
+
+```html
+<a href="/#tn-founder-title">امیررضا گل‌آور</a> بنیان‌گذار تهران نتورک است.
+```
+
+Rollback substitutes the original sentence above for this exact sentence. Inverse tested; preserve all other links, block structure and metadata.
