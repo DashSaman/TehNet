@@ -12,4 +12,4 @@ Connect the buying guide to the existing network design/development intake. Pres
 <p><a href="/services/network-setup-tehran/">خدمت راه‌اندازی شبکه</a> · <a href="/network-project-proposal-checklist/">چک‌لیست تحویل پروژهٔ شبکه</a> · <a href="/services/?tn_service_context=network-setup#service-request">درخواست بررسی پیش‌فاکتور کابل‌کشی</a></p>
 ```
 
-Rollback: exactly once replace the second snippet with the first in post 397, then verify both existing links and no new anchor. The inverse was tested against the entire source and is byte-exact. Public desktop/mobile verification is pending.
+Rollback: exactly once replace the second snippet with the first in post 397, then verify both existing links and no new anchor. The inverse was tested against the entire source and is byte-exact. Public desktop/mobile verification passed at 00:31 Tehran. The rendered link is absolute but opens the same service form and selects «طراحی یا توسعه شبکه». The original handover and setup references remain. No form was submitted or cache globally purged.
