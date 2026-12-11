@@ -56,3 +56,7 @@ New: `<a href="https://tehnet.ir/services/?tn_service_context=network-support#se
 <!-- zz:related:end -->
 
 ```
+
+## Live verification
+
+2026-12-11 07:01 Tehran. HTTP 200 on final mobile and desktop checks. Both showed the exact contextual support link and preserved the original DHCP/DNS guide link. The destination returned HTTP 200 and contained the request-form anchor. An earlier mobile request showed the old content; the subsequent paired recheck matched. No form was submitted. Conversion impact pending.
