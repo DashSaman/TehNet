@@ -1,0 +1,3 @@
+# Branch connectivity intake acceptance
+
+2026-12-13 02:31 Tehran. On ordinary https://tehnet.ir/services/branch-connectivity/, mobile and desktop returned 200 and showed the exact fault link with `network-support` selected. The initial mobile response was stale; one ordinary retry showed it. The original new-design link (`wifi-branch-scoping`) remains. Both form targets rendered with their corresponding selected options in the preceding cycle. No submission or cache purge. Rollback: `2026-12-13-branch-existing-outage-intake-rollback.md`. One public journey change; effects on leads and ranking not measured.
