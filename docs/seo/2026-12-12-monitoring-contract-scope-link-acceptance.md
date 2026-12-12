@@ -1,0 +1,3 @@
+# Monitoring service contract link: acceptance
+
+2026-12-12 23:01 Tehran. Ordinary mobile and desktop on https://tehnet.ir/services/network-monitoring/ returned 200 and showed the expected contextual link to https://tehnet.ir/network-support-contract-guide/. The initial desktop response was stale; one recheck of the same URL showed the new link. The existing monitoring-scoping form link remained in place, and the guide returned 200. No submission or cache purge. Rollback: `2026-12-12-monitoring-contract-scope-link-rollback.md`. One public customer-journey change; conversion impact not measured.
