@@ -23,3 +23,7 @@ Replace once with:
 ```
 
 Inverse replacement reconstructed the exact authenticated source in memory. Public mobile/desktop preview is still required before release. The service form returned 200, contained `service-request`, and showed MikroTik selected. No submission or WordPress write was made.
+
+## Live acceptance · 2026-12-12 09:31 Tehran
+
+Applied only the narrow inline patch above (page 35) after matching the native editor revision and testing the exact inverse on the full source. Save was confirmed at 09:01. The ordinary desktop and mobile routes both returned 200 and showed the new fault link. A second ordinary mobile request cleared the stale rendering, without a cache purge. The existing project and MikroTik links and the VoIP resources remained. The destination displayed MikroTik as the selected service, no form was submitted, and no search or lead impact was measured. Counts as one change.
