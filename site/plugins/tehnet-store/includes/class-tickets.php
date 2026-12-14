@@ -19,6 +19,7 @@ final class TehNet_Store_Tickets {
         return [
             'general-network'=>'انتخاب مسیر مناسب برای نیاز شبکه',
             'network-support'=>'عیب‌یابی و پشتیبانی شبکه',
+            'support-contract'=>'استعلام قرارداد پشتیبانی ماهانه',
             'network-setup'=>'طراحی یا توسعه شبکه',
             'mikrotik'=>'پیکربندی و عیب‌یابی MikroTik',
             'remote-support'=>'بررسی امکان پشتیبانی از راه دور',
