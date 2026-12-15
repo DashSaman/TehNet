@@ -1,0 +1,26 @@
+name: Monthly support intent isolated PHP check
+on:
+  push:
+    branches: [seo/monthly-support-intent-2026-12-14]
+    paths:
+      - '.github/workflows/monthly-support-intent-check.yml'
+      - 'site/plugins/tehnet-store/includes/class-tickets.php'
+      - 'site/plugins/tehnet-store/includes/class-recaptcha.php'
+      - 'tests/service-request-contract.php'
+permissions:
+  contents: read
+jobs:
+  isolated-php:
+    if: github.repository == 'DashSaman/TehNet' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Validate PHP syntax and synthetic form HTML
+        run: |
+          php -l site/plugins/tehnet-store/includes/class-tickets.php
+          php -l tests/service-request-contract.php
+          php tests/service-request-contract.php
