@@ -1,0 +1,56 @@
+{
+  "target": {
+    "id": 29,
+    "publicUrl": "https://tehnet.ir/services/network-tehran/"
+  },
+  "state": "expected object only; not a WordPress patch; no site writes",
+  "observed": {
+    "editedBodyFAQ": false,
+    "headFAQ": false,
+    "bodyFAQ": true,
+    "bodyFAQCount": 1,
+    "mismatchQuestion": "برای شروع چه اطلاعاتی باید بفرستم؟",
+    "adjacentSchemas": "BreadcrumbList, Service",
+    "checksPassed": 11
+  },
+  "guard": "Locate the single existing footer emitter in an authorized test environment. Replace its output only for the target ID, using the existing canonical script, and do not add a second FAQ. Keep BreadcrumbList and Service unchanged. Recheck exact rendered parity and roll back by restoring the prior emitter version.",
+  "expected": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://tehnet.ir/services/network-tehran/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "خدمات حضوری فقط در تهران انجام می‌شود؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "بله. خدمات حضوری فعلاً فقط در تهران انجام می‌شود. اگر مشکل بدون حضور فیزیکی قابل بررسی باشد، می‌توان ابتدا از پشتیبانی ریموت استفاده کرد تا زمان و محدودهٔ کار حضوری مشخص‌تر شود."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هزینهٔ خدمت چگونه مشخص می‌شود؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "محدودهٔ کار، روش دسترسی و شرایط انجام خدمت پیش از اجرا مشخص می‌شود. برای پروژه‌ها، چک‌لیست پیش‌فاکتور و برای پشتیبانی مستمر، محدودهٔ قرارداد مبنای برآورد است."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "برای شروع چه اطلاعاتی باید بفرستم؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "در فرم درخواست بررسی شبکه بنویسید مشکل کدام طبقه، اتاق یا پریز را درگیر کرده و از چه زمانی شروع شده است. مثلاً اگر ارتباط یک میز قطع است ولی میز کناری کار می‌کند، محل میز و تعداد کاربران درگیر را ذکر کنید. برای ثبت درخواست، لازم نیست رک را باز کنید یا تنظیمات را عوض کنید."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "قبل از تغییرات حساس چه اتفاقی می‌افتد؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "وضعیت فعلی و امکان بازگشت تنظیمات بررسی می‌شود و پس از اجرا، مسیر ارتباطی و بخش‌های تغییرکرده تست می‌شوند. روند مستندسازی در صفحهٔ روش منابع و مستندسازی توضیح داده شده است."
+        }
+      }
+    ]
+  }
+}
