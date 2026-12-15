@@ -1,0 +1,55 @@
+{
+  "scope": "Preview destination check; not visual rendering, pricing or publication approval.",
+  "localTime": "2026-12-16T02:01:00+03:30",
+  "candidate": "77a19778aebe9cf34e2cf1d0f1fddbdc37c49125",
+  "checks": [
+    {
+      "url": "https://tehnet.ir/network-support-contract-guide/",
+      "status": 200,
+      "title": "هزینه و محدودهٔ قرارداد پشتیبانی شبکه – تهران نتورک | TehNet",
+      "anchor": false,
+      "selected": null,
+      "label": null
+    },
+    {
+      "url": "https://tehnet.ir/network-cabling-cost-scope-guide/",
+      "status": 200,
+      "title": "هزینهٔ کابل‌کشی دفتر را چطور برآورد و پیش‌فاکتورها را مقایسه کنیم؟ – تهران نتورک | TehNet",
+      "anchor": false,
+      "selected": null,
+      "label": null
+    },
+    {
+      "url": "https://tehnet.ir/services/?tn_service_context=network-setup#service-request",
+      "status": 200,
+      "title": "خدمات شبکه: راه‌اندازی و پشتیبانی شبکه و خدمات میکروتیک – تهران نتورک | TehNet",
+      "anchor": true,
+      "selected": "network-setup",
+      "label": "طراحی یا توسعه شبکه"
+    },
+    {
+      "url": "https://tehnet.ir/services/?tn_service_context=server-scoping#service-request",
+      "status": 200,
+      "title": "خدمات شبکه: راه‌اندازی و پشتیبانی شبکه و خدمات میکروتیک – تهران نتورک | TehNet",
+      "anchor": true,
+      "selected": "server-scoping",
+      "label": "سرور و مجازی‌سازی"
+    },
+    {
+      "url": "https://tehnet.ir/services/#service-request",
+      "status": 200,
+      "title": "خدمات شبکه: راه‌اندازی و پشتیبانی شبکه و خدمات میکروتیک – تهران نتورک | TehNet",
+      "anchor": true,
+      "selected": null,
+      "label": null
+    }
+  ],
+  "formsSubmitted": 0,
+  "pricesChanged": 0,
+  "counts": {
+    "links": 5,
+    "anchors": 3,
+    "specializedTopics": 2
+  },
+  "nextGate": "Render the actual tariff fragment on an isolated WordPress page at a mobile width before publication."
+}
