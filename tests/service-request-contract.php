@@ -29,4 +29,25 @@ foreach(['tn_name','tn_email','tn_message','tn_company','tn_hp']as$name)check(st
 check(str_contains($html,'رمز')&&str_contains($html,'پیش‌فاکتور'),'privacy and scope explained');
 $_GET=['tn_service_context'=>['<script>']];$html=$ticket->service_shortcode();
 check(!str_contains($html,'<script>'),'malformed query not reflected');
+// Contract estimates and incident reports must remain separate before any submit.
+$labels = [
+    'support-contract' => 'استعلام قرارداد پشتیبانی ماهانه',
+    'network-support' => 'عیب‌یابی و پشتیبانی شبکه',
+];
+foreach ($labels as $key => $label) {
+    $_GET = ['tn_service_context' => $key];
+    $html = $ticket->service_shortcode();
+    check(TehNet_Store_Tickets::service_context($key) === ['key' => $key, 'label' => $label], 'exact service identity ' . $key);
+    check(substr_count($html, '<option value="' . $key . '" selected>' . $label . '</option>') === 1, 'one exact selected option ' . $key);
+    foreach ($labels as $neighbor => $neighborLabel) {
+        if ($neighbor !== $key) {
+            check(substr_count($html, '<option value="' . $neighbor . '">' . $neighborLabel . '</option>') === 1, 'neighbor remains available but unselected ' . $neighbor);
+        }
+    }
+}
+foreach ([[], ['tn_service_context' => 'unknown-contract'], ['tn_service_context' => ['support-contract', 'network-support']]] as $query) {
+    $_GET = $query;
+    $html = $ticket->service_shortcode();
+    check(!preg_match('/<option\\b[^>]*\\sselected\\b/', $html), 'blank or invalid context stays unselected');
+}
 echo 'SERVICE_REQUEST_CONTRACTS='.$n."\n";
