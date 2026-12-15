@@ -1,7 +1,8 @@
 name: Monthly support intent isolated PHP check
 on:
-  push:
-    branches: [seo/monthly-support-intent-2026-12-14]
+  pull_request:
+    types: [opened, reopened, synchronize]
+    branches: [main]
     paths:
       - '.github/workflows/monthly-support-intent-check.yml'
       - 'site/plugins/tehnet-store/includes/class-tickets.php'
@@ -11,7 +12,12 @@ permissions:
   contents: read
 jobs:
   isolated-php:
-    if: github.repository == 'DashSaman/TehNet' && github.event.repository.private == false
+    if: >-
+      github.repository == 'DashSaman/TehNet' &&
+      github.event.repository.private == false &&
+      github.event.number == 106 &&
+      github.event.pull_request.head.repo.full_name == 'DashSaman/TehNet' &&
+      github.head_ref == 'seo/monthly-support-intent-2026-12-14'
     runs-on: ubuntu-24.04
     timeout-minutes: 4
     steps:
