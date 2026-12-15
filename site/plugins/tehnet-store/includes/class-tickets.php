@@ -96,7 +96,8 @@ final class TehNet_Store_Tickets {
         $out.='</select></label></p><div class="tn-request-contact">';
         $out.='<p><label>نام شما <input name="tn_name" autocomplete="name" minlength="2" maxlength="80" required></label></p>';
         $out.='<p><label>ایمیل برای پاسخ <input type="email" name="tn_email" dir="ltr" autocomplete="email" maxlength="120" required></label></p></div>';
-        $out.='<p><label>نیاز یا مشکل شما <textarea name="tn_message" rows="4" minlength="10" maxlength="3000" placeholder="مثلاً: ارتباط بین دو بخش قطع می‌شود؛ بررسی اولیه می‌خواهیم." required></textarea></label></p>';
+        $message_example=($service['key']??'')==='support-contract'?'مثلاً: ۲ شعبه و حدود ۲۵ کاربر داریم؛ برای شبکه و فایل‌های مشترک پشتیبانی ماهانه می‌خواهیم.':'مثلاً: ارتباط بین دو بخش قطع می‌شود؛ بررسی اولیه می‌خواهیم.';
+        $out.='<p><label>نیاز یا مشکل شما <textarea name="tn_message" rows="4" minlength="10" maxlength="3000" placeholder="'.esc_attr($message_example).'" required></textarea></label></p>';
         if (($service['key']??'')==='support-contract') {
             $out.='<p>برای برآورد قرارداد ماهانه، تعداد کارکنان و شعب، سرویس‌های ضروری مثل فایل‌های مشترک یا سرور، و زمان مناسب پشتیبانی را بنویسید. اگر تعداد دقیق را نمی‌دانید، حدود آن کافی است.</p>';
         }
