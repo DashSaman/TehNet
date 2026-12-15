@@ -37,6 +37,7 @@ $labels = [
 foreach ($labels as $key => $label) {
     $_GET = ['tn_service_context' => $key];
     $html = $ticket->service_shortcode();
+    check(str_contains($html, 'برای برآورد قرارداد ماهانه، تعداد کارکنان و شعب') === ($key === 'support-contract'), 'estimate guidance appears only for contract entry ' . $key);
     check(TehNet_Store_Tickets::service_context($key) === ['key' => $key, 'label' => $label], 'exact service identity ' . $key);
     check(substr_count($html, '<option value="' . $key . '" selected>' . $label . '</option>') === 1, 'one exact selected option ' . $key);
     foreach ($labels as $neighbor => $neighborLabel) {
