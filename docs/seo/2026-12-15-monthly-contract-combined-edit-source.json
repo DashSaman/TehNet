@@ -1,0 +1,34 @@
+{
+  "type": "scoped-wordpress-source-replacements",
+  "status": "staging_only_not_deployed",
+  "supersedes": "Do not run the older guide CTA patch and PR104 publisher independently on Page 294. This is a combined option; all other PR104 pages are out of scope.",
+  "target": {
+    "id": 294,
+    "path": "/network-support-contract-guide/",
+    "last_observed_modified": "2026-12-12T10:32:09"
+  },
+  "preconditions": [
+    "Server-selected support-contract option is verified in authorized staging; do not use the URL on live.",
+    "Get current editable body with authorized context=edit, back it up, compare the exact text. Stop on any drift, repeat, missing block, or missing event.",
+    "WordPress staging and publication permission are separate. No live form submission."
+  ],
+  "changes": [
+    {
+      "before": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزهایی را قبل از مقایسهٔ قیمت بپرسیم؟</h2>\n<!-- /wp:heading -->",
+      "after": "<!-- wp:html -->\n<section aria-labelledby=\"compare-equal-branches\">\n<h3 id=\"compare-equal-branches\">دو قیمت برای دو شعبه، با یک شرح کار</h3>\n<p>در یک نمونهٔ فرضی، یک مجری بازدید را در قرارداد می‌آورد و دیگری برای هر اعزام قیمت جدا می‌دهد. تعداد شعب، ساعت پوشش و تجهیزات را ثابت نگه دارید. کنار هر پیشنهاد بنویسید «شامل است»، «هزینهٔ جدا دارد» یا «هنوز مشخص نیست». از هر دو بخواهید بگویند بعد از خرابی چه کسی تا تأیید کاربر پیگیری می‌کند.</p>\n</section>\n<!-- /wp:html -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزهایی را قبل از مقایسهٔ قیمت بپرسیم؟</h2>\n<!-- /wp:heading -->",
+      "expectedOccurrenceCount": 1
+    },
+    {
+      "before": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+      "after": "<a href=\"/services/?tn_service_context=support-contract#service-request\">درخواست برآورد قرارداد پشتیبانی ماهانه</a>",
+      "expectedOccurrenceCount": 1
+    }
+  ],
+  "verification": {
+    "source": "WPVibe authenticated GET context=edit, content.raw",
+    "source_checks_passed": 15,
+    "wordpress_staging_tested": false,
+    "live_changes": 0
+  },
+  "rollback": "On staging, restore saved exact source, or reverse only the two exact changes in reverse order."
+}
