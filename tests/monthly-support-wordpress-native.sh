@@ -67,6 +67,51 @@ foreach ($checks as $name => $ok) {
     echo 'PASS ' . $name . PHP_EOL;
 }
 echo 'TN_NATIVE_CONTRACT_CHECKS=' . count($checks) . PHP_EOL;
+
+$manifest = json_decode(file_get_contents('/src/docs/seo/2026-12-15-monthly-contract-combined-edit-source.json'), true, 512, JSON_THROW_ON_ERROR);
+$changes = $manifest['changes'];
+$oldGuide = implode("\n\n", array_column($changes, 'before'));
+$updatedGuide = $oldGuide;
+foreach ($changes as $edit) {
+    if (substr_count($updatedGuide, $edit['before']) !== $edit['expectedOccurrenceCount']) {
+        throw new RuntimeException('Unexpected fixture source match count');
+    }
+    $updatedGuide = str_replace($edit['before'], $edit['after'], $updatedGuide);
+}
+$oldHtml = do_blocks($oldGuide);
+$newHtml = do_blocks($updatedGuide);
+$link = static function (string $html): string {
+    $tags = new WP_HTML_Tag_Processor($html);
+    if (!$tags->next_tag('A') || !is_string($href = $tags->get_attribute('href'))) {
+        throw new RuntimeException('Missing guide link');
+    }
+    if ($tags->next_tag('A')) throw new RuntimeException('Unexpected second guide link');
+    return $href;
+};
+$before = wp_parse_url($link($oldHtml));
+$after = wp_parse_url($link($newHtml));
+parse_str($before['query'] ?? '', $oldQuery);
+parse_str($after['query'] ?? '', $newQuery);
+$reversed = $updatedGuide;
+foreach (array_reverse($changes) as $edit) {
+    if (substr_count($reversed, $edit['after']) !== $edit['expectedOccurrenceCount']) {
+        throw new RuntimeException('Unexpected fixture rollback match count');
+    }
+    $reversed = str_replace($edit['after'], $edit['before'], $reversed);
+}
+$routeChecks = [
+    'guide path and anchor are preserved' => ($after['path'] ?? '') === '/services/' && ($after['fragment'] ?? '') === 'service-request' && $after['path'] === $before['path'] && $after['fragment'] === $before['fragment'],
+    'guide leads to contract rather than incident' => $oldQuery === ['tn_service_context' => 'network-support'] && $newQuery === ['tn_service_context' => 'support-contract'],
+    'target query selects contract in the shortcode and not incident' => substr_count($render($newQuery), '<option value="support-contract" selected>') === 1 && !str_contains($render($newQuery), '<option value="network-support" selected>'),
+    'guide label matches contract' => str_contains($newHtml, 'درخواست برآورد قرارداد پشتیبانی ماهانه'),
+    'comparison block renders once and keeps heading' => substr_count($newHtml, 'id="compare-equal-branches"') === 1 && str_contains($newHtml, 'چه چیزهایی را قبل از مقایسهٔ قیمت بپرسیم؟'),
+    'guide rollback restores exact fixture body' => $reversed === $oldGuide && do_blocks($reversed) === $oldHtml,
+];
+foreach ($routeChecks as $name => $ok) {
+    if (!$ok) throw new RuntimeException('FAIL ' . $name);
+    echo 'PASS ' . $name . PHP_EOL;
+}
+echo 'TN_NATIVE_GUIDE_CHECKS=' . count($routeChecks) . PHP_EOL;
 PHP
 php /fixture/wp --allow-root --user=1 eval-file /tmp/tn-monthly-acceptance.php
 FIXTURE
