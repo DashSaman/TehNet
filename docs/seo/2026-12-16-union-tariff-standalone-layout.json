@@ -1,0 +1,37 @@
+{
+  "scope": "Standalone exact approved fragment; independent browser HTML-only check, not WordPress/theme staging.",
+  "at": "2026-12-16T02:31:00+03:30",
+  "candidate": "77a19778aebe9cf34e2cf1d0f1fddbdc37c49125",
+  "measurements": {
+    "320": {
+      "computedDirection": "rtl",
+      "ddStrongCount": 25,
+      "dtCount": 25,
+      "scrollWidth": 305,
+      "viewportWidth": 320
+    },
+    "375": {
+      "computedDirection": "rtl",
+      "ddStrongCount": 25,
+      "dtCount": 25,
+      "scrollWidth": 360,
+      "viewportWidth": 375
+    },
+    "768": {
+      "computedDirection": "rtl",
+      "ddStrongCount": 25,
+      "dtCount": 25,
+      "scrollWidth": 753,
+      "viewportWidth": 768
+    },
+    "1280": {
+      "computedDirection": "rtl",
+      "ddStrongCount": 25,
+      "dtCount": 25,
+      "scrollWidth": 1265,
+      "viewportWidth": 1280
+    }
+  },
+  "siteWrites": 0,
+  "next": "Verify isolated WordPress theme render and required publication approval."
+}
