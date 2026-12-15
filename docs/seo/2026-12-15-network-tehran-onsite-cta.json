@@ -1,0 +1,24 @@
+{
+  "status": "STAGING_ONLY_PENDING",
+  "page": "https://tehnet.ir/services/network-tehran/",
+  "id": 29,
+  "modified": "2026-12-07T01:04:17",
+  "exactReplacement": {
+    "from": "<a href=\"/services/?tn_service_context=general-network#service-request\">فرم درخواست بررسی حضوری شبکه</a>",
+    "to": "<a href=\"/services/?tn_service_context=general-network#service-request\">فرم ثبت درخواست بررسی شبکه</a>",
+    "occurrences": 2
+  },
+  "formEvidence": "The rendered form preselects the generic network request; it does not preselect or book a site visit. No submission performed.",
+  "tests": {
+    "twoExactAnchors": true,
+    "zeroNewAnchorsBefore": true,
+    "twoReplacements": true,
+    "exactRollback": true,
+    "hrefsUnchanged": true,
+    "selectedGeneral": true,
+    "pr104AnchorsDistinct": true,
+    "pr106NotPage29": true
+  },
+  "pr104": "Adds a third CTA with a different label to the same generic form; reconcile that label and the page-source hash if PR104 is applied. Do not replay separate owner patches blindly.",
+  "scope": "Retain contact number, local-visit guidance, remote-support link, every href and layout. No production write."
+}
