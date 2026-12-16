@@ -1,0 +1,26 @@
+{
+  "url": "https://tehnet.ir/services/server-virtualization/",
+  "page": 773,
+  "publishedEarlierTehran": "2026-12-16 03:44",
+  "checkedCycleTehran": "2026-12-16 09:01",
+  "status": "earlier authorized publication reverified, not a new action on live site",
+  "evidence": {
+    "wpRead": {
+      "exact": true,
+      "before": false,
+      "published": true
+    },
+    "externalText": {
+      "acquired_at": "2026-12-16T00:00:00Z",
+      "exact": true,
+      "phrase": true,
+      "before": false
+    }
+  },
+  "rollback": {
+    "file": "docs/seo/2026-12-16-server-capacity-example.json",
+    "expectedCurrentField": "after",
+    "restoreField": "before",
+    "scope": "one Gutenberg paragraph only"
+  }
+}
