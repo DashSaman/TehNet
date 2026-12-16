@@ -1,0 +1,41 @@
+{
+  "page": "https://tehnet.ir/services/",
+  "wpPage": 8,
+  "scope": "Visible text only for five CTA links; no production change",
+  "status": "TESTED_ON_COPY; RECONCILE with open page8 work noted in HANDOFF, then WordPress staging in mobile and desktop before specific approval",
+  "checks": {
+    "oneMatchPerLink": true,
+    "uniqueLabels": true,
+    "allDestinationsUnchanged": true,
+    "reverseRestoresExact": true,
+    "sameMarkup": true,
+    "noAdditionalForms": true
+  },
+  "changes": [
+    {
+      "url": "/services/?tn_service_context=network-setup#service-request",
+      "before": "<a href=\"/services/?tn_service_context=network-setup#service-request\">ثبت درخواست</a>",
+      "after": "<a href=\"/services/?tn_service_context=network-setup#service-request\">درخواست راه‌اندازی شبکه</a>"
+    },
+    {
+      "url": "/services/?tn_service_context=mikrotik#service-request",
+      "before": "<a href=\"/services/?tn_service_context=mikrotik#service-request\">ثبت درخواست</a>",
+      "after": "<a href=\"/services/?tn_service_context=mikrotik#service-request\">درخواست خدمات میکروتیک</a>"
+    },
+    {
+      "url": "/services/?tn_service_context=general-network#service-request",
+      "before": "<a href=\"/services/?tn_service_context=general-network#service-request\">ثبت درخواست</a>",
+      "after": "<a href=\"/services/?tn_service_context=general-network#service-request\">درخواست بررسی حضوری شبکه</a>"
+    },
+    {
+      "url": "/services/?tn_service_context=network-support#service-request",
+      "before": "<a href=\"/services/?tn_service_context=network-support#service-request\">ثبت درخواست</a>",
+      "after": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست پشتیبانی شبکه</a>"
+    },
+    {
+      "url": "/services/?tn_service_context=remote-support#service-request",
+      "before": "<a href=\"/services/?tn_service_context=remote-support#service-request\">ثبت درخواست</a>",
+      "after": "<a href=\"/services/?tn_service_context=remote-support#service-request\">درخواست پشتیبانی از راه دور</a>"
+    }
+  ]
+}
