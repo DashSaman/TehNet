@@ -1,0 +1,21 @@
+{
+  "status": "superseded / DO NOT DEPLOY 83c0c404f359cb0987cf7f49cacc41103ab6fc22 to WordPress",
+  "reason": "First public text extract was stale. Two fresh public extracts and WordPress rendered REST page 8 agree the catalog already has the correct server detail link; no publication by Dot.",
+  "source": "https://tehnet.ir/wp-json/wp/v2/pages/8",
+  "observedLinks": [
+    [
+      "/services/server-virtualization/",
+      "دامنه و معیار تحویل سرور و مجازی‌سازی ←"
+    ],
+    [
+      "/services/?tn_service_context=server-scoping#service-request",
+      "مشاورهٔ راه‌اندازی سرور و مجازی‌سازی ←"
+    ],
+    [
+      "/services/network-monitoring/",
+      "مانیتورینگ شبکه"
+    ]
+  ],
+  "modifiedGmt": "2026-12-12T12:31:56",
+  "also": "The present server-scoping link already has target fragment; don't replay the old wording bundle against catalog page without fresh authenticated reconciliation. Actual monitoring path /services/network-monitoring/ opened; /services/monitoring/ isn't linked and is not an incident."
+}
