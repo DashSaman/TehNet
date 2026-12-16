@@ -1,0 +1,18 @@
+{
+  "status": "prepared_offline_hold_unpublished",
+  "targetPage": "https://tehnet.ir/monthly-network-report-nontechnical-manager/",
+  "reason": "The call to action says the report should be part of a contract, but the live form preselects fault troubleshooting. The new route has no contract option yet.",
+  "before": "<a href=\"https://tehnet.ir/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+  "after": "<a href=\"https://tehnet.ir/services/?tn_service_context=support-contract#service-request\">استعلام قرارداد پشتیبانی ماهانه</a>",
+  "activation": "Only after authorized first release of PR106 and observed public support-contract option selected under exactly one service-request anchor; reconfirm network-support still preselects incident troubleshooting. Obtain separate scoped approval for this page and snapshot raw editable WordPress source. Never submit production forms.",
+  "rollback": "Save exact old link in current editable block before replacing only a one-time match. Swap new to old on rollback and verify other links unaffected.",
+  "checks": {
+    "nowBlocked": true,
+    "onlyOneAnchor": true,
+    "faultPreservationRequired": true,
+    "verifiedPositive": true,
+    "exactRollback": true,
+    "replayRejected": true,
+    "duplicateRejected": true
+  }
+}
