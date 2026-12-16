@@ -14,5 +14,21 @@
     "exactRollback": true,
     "replayRejected": true,
     "duplicateRejected": true
+  },
+  "renderedWordPressEvidence": {
+    "postId": 372,
+    "lastModified": "2026-12-07T13:01:24",
+    "entity": "post; public pages endpoint has no such slug",
+    "exactBeforeRelative": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+    "exactAfterRelative": "<a href=\"/services/?tn_service_context=support-contract#service-request\">استعلام قرارداد پشتیبانی ماهانه</a>",
+    "checks": {
+      "wpRenderedSingle": true,
+      "exactInverse": true,
+      "onlyLinkInTargetParagraph": true,
+      "adjacentLinksPreserved": true,
+      "faqAndHeadingsPreserved": true,
+      "relativeAndAbsoluteResolveSame": true
+    },
+    "warning": "context=view rendered output is evidence, not the source to write. At staging match real editable block and exact snippet in context=edit, then run original release gate. Hold production."
   }
 }
