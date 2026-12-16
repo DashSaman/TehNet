@@ -1,0 +1,15 @@
+{
+  "pageId": 8,
+  "url": "https://tehnet.ir/services/",
+  "outcome": "One confirmed same-domain misdirection, not an HTTP error. Fix staged only; production not authorized.",
+  "label": "دامنه و معیار تحویل سرور و مجازی‌سازی ←",
+  "before": "https://tehnet.ir/services/network-setup-tehran/",
+  "after": "https://tehnet.ir/services/server-virtualization/",
+  "doNotChange": [
+    "server-scoping form link",
+    "other network-setup links",
+    "other edits in PR104",
+    "any titles, content or layout"
+  ],
+  "check": "7/7 against rendered public extract. WPWriter authenticated source returned transport EOF. Before any authorized change fetch authenticated raw and require the unique label+href pair in it; undo one exact href; reconcile PR104 service page first; check mobile and click actual destination without form submission."
+}
