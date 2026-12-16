@@ -1,0 +1,24 @@
+{
+  "status": "offline_copy_not_deployed",
+  "source": {
+    "public_url": "https://tehnet.ir/services/mikrotik-tehran/?v=202612161131",
+    "provider_acquired_day": "2026-12-16T00:00:00Z",
+    "wp_page_id": 35,
+    "wp_authenticated_read": "EOF; not used as editable source"
+  },
+  "before_markdown": "شرح کوتاه و پاک‌سازی‌شدهٔ مسئله را در [فرم بررسی خرابی میکروتیک](https://tehnet.ir/services/?tn_service_context=mikrotik) بنویسید؛ برای پروژه یا برآورد سازمانی، [درخواست سازمانی](https://tehnet.ir/services/?tn_service_context=mikrotik) را ثبت کنید. نصب ابزار یا تحویل رمز برای ثبت درخواست اولیه لازم نیست.",
+  "after_markdown": "برای رفع خرابی یا برآورد پروژه، از همان [فرم درخواست خدمات میکروتیک](https://tehnet.ir/services/?tn_service_context=mikrotik) استفاده کنید. ابتدای توضیح بنویسید «رفع خرابی» یا «برآورد پروژه». برای خرابی بگویید اختلال از چه زمانی شروع شده؛ برای پروژه، بگویید چه کاری می‌خواهید انجام شود. برای ثبت درخواست اولیه لازم نیست نرم‌افزار نصب کنید یا رمز عبور بدهید.",
+  "confirmed_destination": "https://tehnet.ir/services/?tn_service_context=mikrotik",
+  "notes": [
+    "Public extraction may omit # fragments, so retain the exact original href in the WordPress editable source rather than copying this rendered URL.",
+    "Change only the first decision paragraph, not other CTA links, form, layout, slug or routing. Keep both user intents in copy.",
+    "Reviewed HANDOFF plus open MikroTik-related changes: no same-paragraph candidate verified. Recheck PR104/105 and staging before application.",
+    "Verify once with current editable source and preview both widths; no production form submission."
+  ],
+  "test_results": {
+    "total": 6,
+    "passed": 6,
+    "type": "Offline one-paragraph rehearsal on public extraction, not staging or production."
+  },
+  "rollback": "Before any eligible change, preserve the exact editable paragraph and restore only it if needed."
+}
