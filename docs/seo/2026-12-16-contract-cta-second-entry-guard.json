@@ -1,0 +1,16 @@
+{
+  "page": "https://tehnet.ir/services/network-support-tehran/",
+  "status": "offline candidate only, not part of PR106 deployment scope",
+  "dependency": "Only after authorized support-contract route is live, visibly preselects monthly contract, and independent approval of this service page exists.",
+  "old": "[درخواست بررسی یا برآورد پشتیبانی شبکه](https://tehnet.ir/services/?tn_service_context=network-support)",
+  "candidate": "[استعلام قرارداد پشتیبانی دوره‌ای](https://tehnet.ir/services/?tn_service_context=support-contract#service-request)",
+  "tests": [
+    "unique source match",
+    "exact rollback in public extract",
+    "existing support follow-up preserved",
+    "generic quote path preserved",
+    "guide link intact",
+    "exact staged context matches plugin, with destination fragment specified"
+  ],
+  "test_status": "6/6 offline; source-of-edit, rendered anchor, viewport and live routing not tested; no form submitted."
+}
