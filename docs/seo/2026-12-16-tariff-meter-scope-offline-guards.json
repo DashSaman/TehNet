@@ -1,0 +1,233 @@
+{
+  "status": "offline_guard_only_not_a_quote",
+  "source": "docs/seo/2026-12-13-union-service-tariffs-1405.fa.md",
+  "rows": [
+    {
+      "label": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "unit": "متر",
+      "rial": 670000,
+      "toman": 67000,
+      "min": 915,
+      "max": 1000
+    },
+    {
+      "label": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "unit": "متر",
+      "rial": 640000,
+      "toman": 64000,
+      "min": 915,
+      "max": 1000
+    },
+    {
+      "label": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "unit": "متر",
+      "rial": 690000,
+      "toman": 69000,
+      "min": 915,
+      "max": 1000
+    },
+    {
+      "label": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "unit": "متر",
+      "rial": 1100000,
+      "toman": 110000,
+      "min": 500,
+      "max": 1000
+    }
+  ],
+  "checks": [
+    {
+      "name": "below minimum",
+      "qty": 914,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "minimum",
+      "qty": 915,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "maximum",
+      "qty": 1000,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "above maximum",
+      "qty": 1001,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "conditions not confirmed",
+      "qty": 915,
+      "scope": false,
+      "expected": false,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "missing quantity",
+      "qty": null,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "below minimum",
+      "qty": 914,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "minimum",
+      "qty": 915,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "maximum",
+      "qty": 1000,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "above maximum",
+      "qty": 1001,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "conditions not confirmed",
+      "qty": 915,
+      "scope": false,
+      "expected": false,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "missing quantity",
+      "qty": null,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "below minimum",
+      "qty": 914,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "minimum",
+      "qty": 915,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "maximum",
+      "qty": 1000,
+      "scope": true,
+      "expected": true,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "above maximum",
+      "qty": 1001,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "conditions not confirmed",
+      "qty": 915,
+      "scope": false,
+      "expected": false,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "missing quantity",
+      "qty": null,
+      "scope": true,
+      "expected": false,
+      "row": "کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر",
+      "pass": true
+    },
+    {
+      "name": "below minimum",
+      "qty": 499,
+      "scope": true,
+      "expected": false,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    },
+    {
+      "name": "minimum",
+      "qty": 500,
+      "scope": true,
+      "expected": true,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    },
+    {
+      "name": "maximum",
+      "qty": 1000,
+      "scope": true,
+      "expected": true,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    },
+    {
+      "name": "above maximum",
+      "qty": 1001,
+      "scope": true,
+      "expected": false,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    },
+    {
+      "name": "conditions not confirmed",
+      "qty": 500,
+      "scope": false,
+      "expected": false,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    },
+    {
+      "name": "missing quantity",
+      "qty": null,
+      "scope": true,
+      "expected": false,
+      "row": "نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر",
+      "pass": true
+    }
+  ],
+  "interpretation": "Pass only makes a row eligible for review. Do not generate an estimate or amount due, apply a minimum fee automatically, or apply a rate below the minimum without verified terms. Verify scope and VAT/insurance separately."
+}
