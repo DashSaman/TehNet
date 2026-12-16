@@ -37,5 +37,19 @@
       "before": "<a href=\"/services/?tn_service_context=remote-support#service-request\">ثبت درخواست</a>",
       "after": "<a href=\"/services/?tn_service_context=remote-support#service-request\">درخواست پشتیبانی از راه دور</a>"
     }
-  ]
+  ],
+  "reconciliation": {
+    "pr": 104,
+    "existingSectionInCurrentBody": false,
+    "confirmedSingleTargets": {
+      "network-setup-tehran#server-project-brief": 1,
+      "network-support-tehran#support-agreement": 1
+    },
+    "ambiguity": "Same proposed Persian label leads to a service page in PR104 and a directly prefilled form in the separate copy patch.",
+    "recommendedBeforeCombining": {
+      "before": "<a href=\"/services/network-setup-tehran/\">درخواست راه‌اندازی شبکه</a>",
+      "after": "<a href=\"/services/network-setup-tehran/\">راهنمای راه‌اندازی شبکه</a>"
+    },
+    "release": "No change to PR104, WordPress or active branch. Verify planned sections together on staging and keep the intake CTA exclusively for the direct form."
+  }
 }
