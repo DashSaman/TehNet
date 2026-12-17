@@ -1,0 +1,17 @@
+{
+  "pageId": 33,
+  "page": "https://tehnet.ir/services/network-setup-tehran/",
+  "old": "تعداد تقریبی کاربران، محل پروژه و سرویس حیاتی را هم بنویسید. ثبت درخواست، تأیید زمان اجرا یا قیمت نیست.",
+  "newText": "تعداد تقریبی کاربران، محل پروژه و سرویس حیاتی را هم بنویسید. نمونهٔ فرضی: «دفتر ۱۸ نفره را جابه‌جا می‌کنیم. ثبت سفارش باید تا جمعه ساعت ۱۶ کار کند و توقف مجاز بعد از آن ۳۰ دقیقه است.» ثبت درخواست، تأیید زمان اجرا یا قیمت نیست.",
+  "status": "prepared-only",
+  "rollback": "Restore the exact prior text; retain links and original content. Verify mobile staging and secure approval before any production change.",
+  "tests": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
