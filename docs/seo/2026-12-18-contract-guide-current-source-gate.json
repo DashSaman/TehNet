@@ -1,0 +1,20 @@
+{
+  "status": "release blocked; draft only",
+  "pageId": 294,
+  "expectedModified": "2026-12-12T10:32:09",
+  "existingPr": 106,
+  "contextFixtureRun": 49615908401,
+  "exactReplacement": {
+    "before": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+    "after": "<a href=\"/services/?tn_service_context=support-contract#service-request\">درخواست برآورد قرارداد پشتیبانی ماهانه</a>"
+  },
+  "tests": {
+    "singleTarget": true,
+    "previouslyNotApplied": true,
+    "onceAfter": true,
+    "restoreExact": true,
+    "publicDestinationNotReady": true,
+    "publicFaultUnchanged": true
+  },
+  "doNotApplyUntil": "The contract route is enabled and validated in approved staging with fresh source; final scope owner approval. Do not send live form or merge on the basis of this receipt."
+}
