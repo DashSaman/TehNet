@@ -1,0 +1,19 @@
+{
+  "status": "authenticated_source_fixture_not_deployed",
+  "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+  "postId": 393,
+  "observedModified": "2026-12-01T18:46:27",
+  "field": "content.raw",
+  "before": "<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->",
+  "after": "<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>اگر این اطلاعات را آماده کرده‌اید، <a href=\"/services/?tn_service_context=network-setup#service-request\">درخواست برآورد راه‌اندازی شبکه</a> را ثبت کنید. اگر هنوز تعداد کاربران یا زمان مجاز قطعی را نمی‌دانید، همان را «نامشخص» بنویسید.</p>\n<!-- /wp:paragraph -->",
+  "tests": {
+    "exactOnce": true,
+    "previousActionsPreserved": true,
+    "addedOnce": true,
+    "rollback": true,
+    "duplicateRejected": true,
+    "replayRejected": true,
+    "blockBalance": true
+  },
+  "gate": "Refresh exact editable source and modified date before staging. Test clicking, destination and neighboring paths on mobile and desktop; require explicit production approval. Rollback by exact inverse only."
+}
