@@ -1,0 +1,14 @@
+{
+  "pageId": 33,
+  "sourceModified": "2026-12-07T04:33:10",
+  "url": "https://tehnet.ir/services/network-setup-tehran/",
+  "target": "https://tehnet.ir/office-new-internet-acceptance-three-tests/",
+  "before": "<p><a href=\"/network-project-proposal-checklist/\">چک‌لیست هزینه و تحویل پروژهٔ شبکه</a></p>",
+  "after": "<p><a href=\"/network-project-proposal-checklist/\">چک‌لیست هزینه و تحویل پروژهٔ شبکه</a>. اگر اینترنت دفتر هم عوض می‌شود، <a href=\"/office-new-internet-acceptance-three-tests/\">سه آزمون تحویل اینترنت جدید دفتر</a> را قبل و بعد از تغییر ثبت کنید.</p>",
+  "status": "offline tested; not deployed",
+  "gates": [
+    "Recheck active source against public render and existing changes.",
+    "Test mobile and link with rollback before any authorized publication.",
+    "Do not touch destination or taxonomy."
+  ]
+}
