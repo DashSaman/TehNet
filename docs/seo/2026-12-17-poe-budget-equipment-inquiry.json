@@ -1,0 +1,15 @@
+{
+  "status": "offline_tested_not_deployed",
+  "url": "https://tehnet.ir/lab/poe-budget-calculator/",
+  "id": 779,
+  "observed_modified": "2026-12-09T20:42:31",
+  "before": "استعلام قیمت سوئیچ و تجهیزات شبکه از <a href=\"/b2b/\">فرم پیش‌فاکتور سازمانی</a> ثبت می‌شود.",
+  "after": "اگر برای خرید سوئیچ استعلام می‌گیرید، تعداد پورت‌های برق‌رسان و بودجهٔ توان تقریبی را در توضیحات <a href=\"/b2b/\">فرم پیش‌فاکتور سازمانی</a> بنویسید. عدد ابزار تخمین اولیه است و باید با مشخصات مدل پیشنهادی بررسی شود.",
+  "rollback": {
+    "before": "اگر برای خرید سوئیچ استعلام می‌گیرید، تعداد پورت‌های برق‌رسان و بودجهٔ توان تقریبی را در توضیحات <a href=\"/b2b/\">فرم پیش‌فاکتور سازمانی</a> بنویسید. عدد ابزار تخمین اولیه است و باید با مشخصات مدل پیشنهادی بررسی شود.",
+    "after": "استعلام قیمت سوئیچ و تجهیزات شبکه از <a href=\"/b2b/\">فرم پیش‌فاکتور سازمانی</a> ثبت می‌شود."
+  },
+  "scope": "Only the purchase inquiry sentence. Formula, form URL, design, price and other copy unchanged.",
+  "checks": 6,
+  "gate": "Confirm native owner and authorized staging/mobile and production."
+}
