@@ -29,5 +29,44 @@
     "missingRejected": true,
     "jsonRoundtrip": true
   },
-  "gate": "Do not add this as a second FAQ schema block. Trace which active emitter adds the corrupted duplicate or stale markup in its rendered response; either remove the broken block while retaining all visible FAQ content, or fix the existing emitter in staging. Recheck two healthy neighboring pages, allow one matching emitter or zero if removal was chosen, preserve contact/links/URL, and record rollback of the exact source. No claimed impact on rich results."
+  "gate": "Do not add this as a second FAQ schema block. Trace which active emitter adds the corrupted duplicate or stale markup in its rendered response; either remove the broken block while retaining all visible FAQ content, or fix the existing emitter in staging. Recheck two healthy neighboring pages, allow one matching emitter or zero if removal was chosen, preserve contact/links/URL, and record rollback of the exact source. No claimed impact on rich results.",
+  "liveRenderedReadback": {
+    "tehran": "2026-12-17 05:31",
+    "faqBlocks": 1,
+    "typesObserved": [
+      "LocalBusiness",
+      "FAQPage",
+      "BreadcrumbList",
+      "Service"
+    ],
+    "compared": [
+      {
+        "question": "خدمات حضوری فقط در تهران انجام می‌شود؟",
+        "malformedQuestion": true,
+        "malformedAnswer": true,
+        "answerAfterRecoveryMatchesVisible": true
+      },
+      {
+        "question": "هزینهٔ خدمت چگونه مشخص می‌شود؟",
+        "malformedQuestion": true,
+        "malformedAnswer": true,
+        "answerAfterRecoveryMatchesVisible": true
+      },
+      {
+        "question": "برای شروع چه اطلاعاتی باید بفرستم؟",
+        "malformedQuestion": true,
+        "malformedAnswer": true,
+        "answerAfterRecoveryMatchesVisible": false
+      },
+      {
+        "question": "قبل از تغییرات حساس چه اتفاقی می‌افتد؟",
+        "malformedQuestion": true,
+        "malformedAnswer": true,
+        "answerAfterRecoveryMatchesVisible": true
+      }
+    ],
+    "isolatedMismatchAfterDecoding": "شرح مشکل، تعداد تقریبی تجهیزات و وضعیت فعلی شبکه. با همین اطلاعات مشخص می‌شود بررسی ریموت کافی است یا حضور در محل لازم است. نمونهٔ شرح درخواست در صفحهٔ پشتیبانی شبکه تهران آمده است.",
+    "emitter": "not identified; adjacency to attribution script is not source proof",
+    "stagingOnly": true
+  }
 }
