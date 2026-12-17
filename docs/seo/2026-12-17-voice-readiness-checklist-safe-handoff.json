@@ -1,0 +1,15 @@
+{
+  "status": "offline_tested_not_deployed",
+  "url": "https://tehnet.ir/lab/voice-network-checklist/",
+  "id": 207,
+  "observed_modified": "2026-12-04T01:08:10",
+  "before": "دانلود فایل این صفحه، ارسال تیکت یا درخواست مشاوره نیست.</p>",
+  "after": "دانلود فایل این صفحه، ارسال تیکت یا درخواست مشاوره نیست. برای ثبت درخواست، لازم نیست کل گزارش را بفرستید؛ فقط یک مورد بررسی‌نشده و اثرش را بنویسید. مثال: «هنوز توان سوئیچ را بررسی نکرده‌ایم و قرار است تلفن‌های طبقهٔ دوم از همان سوئیچ برق بگیرند.»</p>",
+  "rollback": {
+    "before": "دانلود فایل این صفحه، ارسال تیکت یا درخواست مشاوره نیست. برای ثبت درخواست، لازم نیست کل گزارش را بفرستید؛ فقط یک مورد بررسی‌نشده و اثرش را بنویسید. مثال: «هنوز توان سوئیچ را بررسی نکرده‌ایم و قرار است تلفن‌های طبقهٔ دوم از همان سوئیچ برق بگیرند.»</p>",
+    "after": "دانلود فایل این صفحه، ارسال تیکت یا درخواست مشاوره نیست.</p>"
+  },
+  "scope": "Add example of a non-sensitive observation for an inquiry. Preserve local download, all links and tool logic.",
+  "checks": 6,
+  "gate": "Confirm native owner and authorized staging/mobile and production."
+}
