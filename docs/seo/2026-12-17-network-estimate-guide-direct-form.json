@@ -1,0 +1,16 @@
+{
+  "status": "visible_copy_fixture_not_deployed",
+  "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+  "location": "پس از دو پیوند پایانی متن راهنما، قبل از مطالب مرتبط",
+  "before": "[خدمت راه‌اندازی شبکه](https://tehnet.ir/services/network-setup-tehran/) · [چک‌لیست تحویل پروژهٔ شبکه](https://tehnet.ir/network-project-proposal-checklist/)",
+  "after": "[خدمت راه‌اندازی شبکه](https://tehnet.ir/services/network-setup-tehran/) · [چک‌لیست تحویل پروژهٔ شبکه](https://tehnet.ir/network-project-proposal-checklist/)\n\nاگر این اطلاعات را آماده کرده‌اید، [درخواست برآورد راه‌اندازی شبکه](https://tehnet.ir/services/?tn_service_context=network-setup#service-request) را ثبت کنید. اگر هنوز تعداد کاربران یا زمان مجاز قطعی را نمی‌دانید، همان را «نامشخص» بنویسید.",
+  "checks": {
+    "oneVisibleSource": true,
+    "previousTwoLinksKept": true,
+    "newDirectLinkOnce": true,
+    "noPersonalDataInUrl": true,
+    "targetPageReturned": true,
+    "inverse": true
+  },
+  "gate": "The excerpts are not the editable WordPress source. Refresh the actual source and destination; verify the exact anchor and selected topic without submitting, then test in staging and require scoped approval. Rollback: remove only the appended paragraph; keep existing two links."
+}
