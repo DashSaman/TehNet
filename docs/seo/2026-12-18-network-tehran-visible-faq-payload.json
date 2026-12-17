@@ -1,0 +1,74 @@
+{
+  "pageUrl": "https://tehnet.ir/services/network-tehran/",
+  "status": "replacement-payload-only",
+  "activeEmitter": "unknown; appears in footer next to the same public block sequence as a healthy service page; absent from editable content",
+  "deployGate": "Locate and replace only the original emitter's bad payload in WordPress staging. Do not append a second FAQ block or change visible text. Confirm one block for this page, exact visible text parity, unchanged healthy control, and rollback to the saved original. No ranking or rich-result claim.",
+  "currentEvidence": "All four recoverable question and answer pairs match the visible text; prior answer staleness was not reproduced in this capture.",
+  "matchedAfterDecode": [
+    {
+      "question": true,
+      "answer": true
+    },
+    {
+      "question": true,
+      "answer": true
+    },
+    {
+      "question": true,
+      "answer": true
+    },
+    {
+      "question": true,
+      "answer": true
+    }
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "proposedPayload": {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "@id": "https://tehnet.ir/services/network-tehran/#faq",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "خدمات حضوری فقط در تهران انجام می‌شود؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "بله. خدمات حضوری فعلاً فقط در تهران انجام می‌شود. اگر مشکل بدون حضور فیزیکی قابل بررسی باشد، می‌توان ابتدا از پشتیبانی ریموت استفاده کرد تا زمان و محدودهٔ کار حضوری مشخص‌تر شود."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "هزینهٔ خدمت چگونه مشخص می‌شود؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "محدودهٔ کار، روش دسترسی و شرایط انجام خدمت پیش از اجرا مشخص می‌شود. برای پروژه‌ها، چک‌لیست پیش‌فاکتور و برای پشتیبانی مستمر، محدودهٔ قرارداد مبنای برآورد است."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "برای شروع چه اطلاعاتی باید بفرستم؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "شرح مشکل، تعداد تقریبی تجهیزات و وضعیت فعلی شبکه. با همین اطلاعات مشخص می‌شود بررسی ریموت کافی است یا حضور در محل لازم است. نمونهٔ شرح درخواست در صفحهٔ پشتیبانی شبکه تهران آمده است."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "قبل از تغییرات حساس چه اتفاقی می‌افتد؟",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "وضعیت فعلی و امکان بازگشت تنظیمات بررسی می‌شود و پس از اجرا، مسیر ارتباطی و بخش‌های تغییرکرده تست می‌شوند. روند مستندسازی در صفحهٔ روش منابع و مستندسازی توضیح داده شده است."
+        }
+      }
+    ]
+  }
+}
