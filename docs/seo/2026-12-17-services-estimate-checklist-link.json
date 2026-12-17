@@ -1,0 +1,18 @@
+{
+  "pageId": 8,
+  "publicUrl": "https://tehnet.ir/services/",
+  "destination": "https://tehnet.ir/network-project-quote-intake-evidence/",
+  "old": "محدودیت زمان/توقف و حدود مسئولیت طرفین را آماده کنید. هزینه پس از روشن شدن دامنه اعلام می‌شود",
+  "next": "محدودیت زمان/توقف و حدود مسئولیت طرفین را آماده کنید. اگر برای راه‌اندازی شبکه استعلام می‌گیرید، <a href=\"/network-project-quote-intake-evidence/\">چک‌لیست اطلاعات لازم برای برآورد</a> را ببینید. هزینه پس از روشن شدن دامنه اعلام می‌شود",
+  "status": "prepared-only",
+  "rollback": "Restore the exact prior paragraph segment. Preview in current WordPress staging and verify the adjacent equipment quote and service form remain unchanged.",
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
