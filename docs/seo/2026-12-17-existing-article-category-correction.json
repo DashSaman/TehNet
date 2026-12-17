@@ -1,0 +1,40 @@
+{
+  "postId": 832,
+  "originalPermalink": "https://tehnet.ir/office-new-internet-acceptance-three-tests/",
+  "expectedStatus": "publish",
+  "categoryName": "آموزش شبکه",
+  "categoryArchive": "https://tehnet.ir/category/%d8%a2%d9%85%d9%88%d8%b2%d8%b4-%d8%b4%d8%a8%da%a9%d9%87/",
+  "expectedBefore": {
+    "categories": [
+      1
+    ],
+    "slug": "office-new-internet-acceptance-three-tests",
+    "modified": "2026-12-16T03:45:42"
+  },
+  "pendingPatch": {
+    "categories": [
+      18
+    ]
+  },
+  "rollback": {
+    "categories": [
+      1
+    ]
+  },
+  "gates": [
+    "Do not execute automatically: separate authorization for editing this existing published post.",
+    "In staging verify unchanged permalink, canonical, body and status; verify rollback restores the original category.",
+    "Before live authorized edit, reread post ID, categories and modified field; stop on any mismatch.",
+    "Read back post, public page and archive without writing on failures."
+  ],
+  "checks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ]
+}
