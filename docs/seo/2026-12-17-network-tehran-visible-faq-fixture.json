@@ -1,0 +1,33 @@
+{
+  "status": "offline_fixture_not_deployed",
+  "url": "https://tehnet.ir/services/network-tehran/",
+  "observed": "2026-12-17T00:00:00Z",
+  "visibleQuestionsAndAnswers": [
+    {
+      "question": "خدمات حضوری فقط در تهران انجام می‌شود؟",
+      "answer": "بله. خدمات حضوری فعلاً فقط در تهران انجام می‌شود. اگر مشکل بدون حضور فیزیکی قابل بررسی باشد، می‌توان ابتدا از پشتیبانی ریموت استفاده کرد تا زمان و محدودهٔ کار حضوری مشخص‌تر شود."
+    },
+    {
+      "question": "هزینهٔ خدمت چگونه مشخص می‌شود؟",
+      "answer": "محدودهٔ کار، روش دسترسی و شرایط انجام خدمت پیش از اجرا مشخص می‌شود. برای پروژه‌ها، چک‌لیست پیش‌فاکتور و برای پشتیبانی مستمر، محدودهٔ قرارداد مبنای برآورد است."
+    },
+    {
+      "question": "برای شروع چه اطلاعاتی باید بفرستم؟",
+      "answer": "در فرم درخواست بررسی شبکه بنویسید مشکل کدام طبقه، اتاق یا پریز را درگیر کرده و از چه زمانی شروع شده است. مثلاً اگر ارتباط یک میز قطع است ولی میز کناری کار می‌کند، محل میز و تعداد کاربران درگیر را ذکر کنید. برای ثبت درخواست، لازم نیست رک را باز کنید یا تنظیمات را عوض کنید."
+    },
+    {
+      "question": "قبل از تغییرات حساس چه اتفاقی می‌افتد؟",
+      "answer": "وضعیت فعلی و امکان بازگشت تنظیمات بررسی می‌شود و پس از اجرا، مسیر ارتباطی و بخش‌های تغییرکرده تست می‌شوند. روند مستندسازی در صفحهٔ روش منابع و مستندسازی توضیح داده شده است."
+    }
+  ],
+  "tests": {
+    "fourVisibleDistinct": true,
+    "aligned": true,
+    "staleRejected": true,
+    "encodingRegressionRejected": true,
+    "duplicateRejected": true,
+    "missingRejected": true,
+    "jsonRoundtrip": true
+  },
+  "gate": "Do not add this as a second FAQ schema block. Trace which active emitter adds the corrupted duplicate or stale markup in its rendered response; either remove the broken block while retaining all visible FAQ content, or fix the existing emitter in staging. Recheck two healthy neighboring pages, allow one matching emitter or zero if removal was chosen, preserve contact/links/URL, and record rollback of the exact source. No claimed impact on rich results."
+}
