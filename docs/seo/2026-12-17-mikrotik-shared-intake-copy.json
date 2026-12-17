@@ -1,0 +1,14 @@
+{
+  "url": "https://tehnet.ir/services/mikrotik-tehran/",
+  "id": 35,
+  "modified": "2026-12-12T09:00:24",
+  "before": "<p>شرح کوتاه و پاک‌سازی‌شدهٔ مسئله را در <a href=\"/services/?tn_service_context=mikrotik#service-request\">فرم بررسی خرابی میکروتیک</a> بنویسید؛ برای پروژه یا برآورد سازمانی، <a href=\"/services/?tn_service_context=security-scoping#service-request\">درخواست سازمانی</a> را ثبت کنید. نصب ابزار یا تحویل رمز برای ثبت درخواست اولیه لازم نیست.</p>",
+  "observedPublic": "<p class=\"wp-block-paragraph\">شرح کوتاه و پاک‌سازی‌شدهٔ مسئله را در <a href=\"/services/?tn_service_context=mikrotik#service-request\">فرم بررسی خرابی میکروتیک</a> بنویسید؛ برای پروژه یا برآورد سازمانی، <a href=\"/services/?tn_service_context=mikrotik#service-request\">درخواست سازمانی</a> را ثبت کنید. نصب ابزار یا تحویل رمز برای ثبت درخواست اولیه لازم نیست.</p>",
+  "after": "<p>از همین <a href=\"/services/?tn_service_context=mikrotik#service-request\">فرم بررسی میکروتیک</a> برای هر دو حالت استفاده کنید. اگر خرابی دارید، بنویسید چه کاری از چه زمانی مختل شده؛ اگر برای پروژه استعلام می‌خواهید، توضیح دهید چه چیزی باید راه‌اندازی یا تغییر کند. برای ثبت درخواست اولیه رمز یا فایل پشتیبان نفرستید.</p>",
+  "status": "offline tested; not deployed",
+  "gates": [
+    "Reconcile open changes and the raw-vs-rendered discrepancy before editing any source.",
+    "In staging verify this is still the operative form link and preselected topic is MikroTik; no production submission.",
+    "Test mobile and restore exact previous paragraph if needed; no changes to form routing or other page content."
+  ]
+}
