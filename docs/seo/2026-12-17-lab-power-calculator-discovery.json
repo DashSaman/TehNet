@@ -1,0 +1,15 @@
+{
+  "status": "offline_tested_not_deployed",
+  "url": "https://tehnet.ir/lab/",
+  "id": 7,
+  "observed_modified": "2026-12-09T20:42:25",
+  "before": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->",
+  "after": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph --><p>برای برآورد توان لازم برای دوربین، تلفن تحت شبکه یا اکسس‌پوینت، از <a href=\"/lab/poe-budget-calculator/\">محاسبه‌گر توان PoE</a> استفاده کنید. اگر می‌خواهید بدانید تجهیزات در قطعی برق تقریباً چقدر روشن می‌مانند، <a href=\"/lab/ups-runtime-estimator/\">ابزار تخمین زمان پشتیبانی UPS</a> را ببینید. هر دو نتیجه برای برآورد اولیه‌اند، نه تأیید نهایی خرید.</p><!-- /wp:paragraph -->",
+  "rollback": {
+    "before": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph --><p>برای برآورد توان لازم برای دوربین، تلفن تحت شبکه یا اکسس‌پوینت، از <a href=\"/lab/poe-budget-calculator/\">محاسبه‌گر توان PoE</a> استفاده کنید. اگر می‌خواهید بدانید تجهیزات در قطعی برق تقریباً چقدر روشن می‌مانند، <a href=\"/lab/ups-runtime-estimator/\">ابزار تخمین زمان پشتیبانی UPS</a> را ببینید. هر دو نتیجه برای برآورد اولیه‌اند، نه تأیید نهایی خرید.</p><!-- /wp:paragraph -->",
+    "after": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->"
+  },
+  "scope": "Add one paragraph after WireGuard calculator; two existing public tools only; no formula, form, design or acquisition claims.",
+  "checks": 7,
+  "gate": "Confirm native owner and authorized staging/mobile and production."
+}
