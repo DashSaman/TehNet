@@ -1,0 +1,63 @@
+{
+  "checkedTehran": "2026-12-18 02:31 cycle",
+  "scope": "read-only; targeted MTCNA scope only",
+  "method": "Authenticated WordPress GET edit raw UTF-8 SHA-256 vs PR manifest expected_content_sha256 (abc standard known-answer test passed); distinct rendered GET anchors; all three public article URLs opened. No server, site or settings mutation.",
+  "decision": "HOLD: All three exact raw digests differ. Do not copy whole historical content or force a digest override. Diff each authenticated current owner against historical source and candidate; preserve current body additions, especially ID64. Change the draft against fresh baseline only after review; check shared file composition across candidates, rerun staging visual/reversal and get scoped approval. Do not add a new public page or replay legacy packages.",
+  "sharedTouchedFiles": [
+    "HANDOFF.md",
+    "PROGRESS.md",
+    "TASKS.md",
+    "ops/migrate-growth-content.php",
+    "ops/release-growth-content.py",
+    "site/themes/tehnet/assets/css/visual-refresh.css",
+    "tests/test_growth_release.py"
+  ],
+  "rows": [
+    {
+      "id": 64,
+      "anchor": "winbox-static-route",
+      "link": "https://tehnet.ir/learn/mikrotik/mtcna/static-routing/",
+      "status": "publish",
+      "modified": "2026-12-01T18:46:39",
+      "matches": 0,
+      "rawLength": 23529,
+      "digest": "44f7f56c6a60e40940b4e4dc7a4003780f286f87cb0b5aa3f46a1d61c039fcf4",
+      "expected": "e31af644630501aaf9917e2b8dc4210a9a32135f9420bdd14cd22b55979c24e6",
+      "result": "drift",
+      "pr": 89,
+      "head": "3c52cea433bb82e51d7471a7ab25f6033b714c62",
+      "manifestPath": "content/static-routing-winbox-2026-11-05/manifest.json"
+    },
+    {
+      "id": 65,
+      "anchor": "nat-real-lab",
+      "link": "https://tehnet.ir/learn/mikrotik/mtcna/nat-masquerade/",
+      "status": "publish",
+      "modified": "2026-11-04T17:30:05",
+      "matches": 0,
+      "rawLength": 3813,
+      "digest": "02346da84a16b80d9ee8d3eef33971a15148c786591a55ad44ae5e59e271524a",
+      "expected": "46d3a1b34ac27a62622cc4e2b6d8af80278474dfa5e2d1b125f8c91172f3f6b6",
+      "result": "drift",
+      "pr": 90,
+      "head": "9a082fffd2376a4250a07b4e476b6fdcae970fd4",
+      "manifestPath": "content/nat-winbox-2026-11-05/manifest.json"
+    },
+    {
+      "id": 66,
+      "anchor": "firewall-real-lab",
+      "link": "https://tehnet.ir/learn/mikrotik/mtcna/firewall-basics/",
+      "status": "publish",
+      "modified": "2026-11-04T17:30:05",
+      "matches": 0,
+      "rawLength": 4101,
+      "digest": "66f53cfdf502d048ece57b73296a77c12d5fbfde45ad6d3ab154b7f96f08c8ab",
+      "expected": "d7189e2ac70f769ad28fe9594f5c3b36e82b572ebcac52757a2edc50ca075cbf",
+      "result": "drift",
+      "pr": 91,
+      "head": "48b9d7a9f6df9c0157458e742b8182d40277c43d",
+      "manifestPath": "content/fw-winbox-2026-11-05/manifest.json"
+    }
+  ],
+  "limitations": "Missing specific anchors in rendered REST is not a claim that the current articles contain no WinBox material. Shared paths flag integration risk, not proof of Git text conflict. Earlier staging evidence applies only to original package SHA; not retested this cycle."
+}
