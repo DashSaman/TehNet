@@ -1,0 +1,16 @@
+{
+  "status": "offline only, not applied; staging and approval required",
+  "target": {
+    "id": 396,
+    "url": "https://tehnet.ir/network-site-survey-deliverables/"
+  },
+  "before": "<p class=\"tn-survey-visit\">اگر هنوز برای اجرا تصمیم نگرفته‌اید و باید مسیر کابل یا محل رک را بررسی کنید، ابتدا <a href=\"/services/network-tehran/\">خدمات بررسی حضوری شبکه در تهران</a> را ببینید. اگر فقط بازدید می‌خواهید، در <a href=\"/services/?tn_service_context=general-network#service-request\">فرم درخواست بررسی شبکه</a> بنویسید «بازدید پیش از اجرا» و مشخص کنید مسیر کابل، محل رک یا هر دو نیاز به بررسی دارند. اگر دامنهٔ اجرا مشخص است، <a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> و <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a> را مرور کنید.</p>",
+  "after": "<p class=\"tn-survey-visit\">اگر هنوز برای اجرا تصمیم نگرفته‌اید و باید مسیر کابل یا محل رک را بررسی کنید، ابتدا <a href=\"/services/network-tehran/\">خدمات بررسی حضوری شبکه در تهران</a> را ببینید. اگر فقط بازدید می‌خواهید، در <a href=\"/services/?tn_service_context=general-network#service-request\">فرم درخواست بررسی شبکه</a> بنویسید «بازدید پیش از اجرا» و مشخص کنید مسیر کابل، محل رک یا هر دو نیاز به بررسی دارند. اگر دامنهٔ اجرا مشخص است، <a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> و <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a> را مرور کنید. اگر آمادهٔ استعلام هستید، از <a href=\"/services/?tn_service_context=network-setup#service-request\">فرم درخواست برآورد اجرا یا توسعهٔ شبکه</a> استفاده کنید و فقط خلاصهٔ نیاز را بنویسید.</p>",
+  "rollback": {
+    "before": "<p class=\"tn-survey-visit\">اگر هنوز برای اجرا تصمیم نگرفته‌اید و باید مسیر کابل یا محل رک را بررسی کنید، ابتدا <a href=\"/services/network-tehran/\">خدمات بررسی حضوری شبکه در تهران</a> را ببینید. اگر فقط بازدید می‌خواهید، در <a href=\"/services/?tn_service_context=general-network#service-request\">فرم درخواست بررسی شبکه</a> بنویسید «بازدید پیش از اجرا» و مشخص کنید مسیر کابل، محل رک یا هر دو نیاز به بررسی دارند. اگر دامنهٔ اجرا مشخص است، <a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> و <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a> را مرور کنید. اگر آمادهٔ استعلام هستید، از <a href=\"/services/?tn_service_context=network-setup#service-request\">فرم درخواست برآورد اجرا یا توسعهٔ شبکه</a> استفاده کنید و فقط خلاصهٔ نیاز را بنویسید.</p>",
+    "after": "<p class=\"tn-survey-visit\">اگر هنوز برای اجرا تصمیم نگرفته‌اید و باید مسیر کابل یا محل رک را بررسی کنید، ابتدا <a href=\"/services/network-tehran/\">خدمات بررسی حضوری شبکه در تهران</a> را ببینید. اگر فقط بازدید می‌خواهید، در <a href=\"/services/?tn_service_context=general-network#service-request\">فرم درخواست بررسی شبکه</a> بنویسید «بازدید پیش از اجرا» و مشخص کنید مسیر کابل، محل رک یا هر دو نیاز به بررسی دارند. اگر دامنهٔ اجرا مشخص است، <a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> و <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a> را مرور کنید.</p>"
+  },
+  "testsPassed": 9,
+  "publicDestination": "200, #service-request present and network-setup preselected; no ticket form submitted.",
+  "scope": "Keep pre-visit path, follow-up, and form behaviour unchanged."
+}
