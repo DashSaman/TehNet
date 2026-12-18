@@ -1,0 +1,51 @@
+{
+  "scope": "read-only, no submission",
+  "observed_at": "2026-12-18T19:01:00Z",
+  "page": "https://tehnet.ir/services/mikrotik-tehran/",
+  "base_commit": "34405816a771ad9bda94574faccb63904def06f9",
+  "controls": [
+    {
+      "url": "https://tehnet.ir/services/?tn_service_context=mikrotik",
+      "http": 200,
+      "anchor_count": 1,
+      "selected": [
+        [
+          "mikrotik",
+          "پیکربندی و عیب‌یابی MikroTik"
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "url": "https://tehnet.ir/services/?tn_service_context=security-scoping",
+      "http": 200,
+      "anchor_count": 1,
+      "selected": [
+        [
+          "security-scoping",
+          "امنیت شبکه و فایروال"
+        ]
+      ],
+      "verified": true
+    },
+    {
+      "url": "https://tehnet.ir/services/?tn_service_context=network-setup",
+      "http": 200,
+      "anchor_count": 1,
+      "selected": [
+        [
+          "network-setup",
+          "طراحی یا توسعه شبکه"
+        ]
+      ],
+      "verified": true
+    }
+  ],
+  "decision": "Do not blindly restore the security-scoping row: the delivered form selects firewall/security, not a generic organizational MikroTik quote. Do not repoint the broad CTA before visible intent is divided. Keep the existing fault/configuration route. Candidates on staging only: explicit network-design projects to network-setup, explicit firewall projects to security-scoping; generic quote remains HOLD until the active renderer is identified and a matching purpose and destination are agreed.",
+  "next_tests": [
+    "Confirm source parity before and after the theme renders the link",
+    "Preserve fault selection and no form submissions in production",
+    "Test both label and selected option on mobile in staging",
+    "Confirm generic estimates have a correct route without forcing a security topic"
+  ]
+}
