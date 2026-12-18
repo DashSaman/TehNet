@@ -18,5 +18,31 @@
     "was_missing_in_public": true,
     "same_wp_boundaries": true
   },
-  "rollback": "Reverse exact text replacement and check WordPress editor and rendered mobile before any live deployment; no change to service links."
+  "rollback": "Reverse exact text replacement and check WordPress editor and rendered mobile before any live deployment; no change to service links.",
+  "current_wp_modified": "2026-12-01T18:46:35",
+  "exact_replacements_order": [
+    {
+      "find": "<p>اگر مسئله در شبکهٔ واقعی ادامه دارد، ",
+      "replace": "<p>بعد از این درس، در <a href=\"/learn/mikrotik/dhcp-dns-troubleshooting/#dhcp-dns-practice\">تمرین عملی عیب‌یابی DHCP و DNS</a> اول بررسی کنید دستگاه در لاب آدرس می‌گیرد یا نه؛ بعد جداگانه بررسی کنید آیا نام‌ها باز می‌شوند. اگر مسئله در شبکهٔ واقعی ادامه دارد، "
+    },
+    {
+      "find": "<p><strong>Address=192.0.2.1/24</strong> و <strong>Interface=bridge-lab</strong> را انتخاب و <strong>OK</strong> کنید. prefix بخشی از آدرس‌دهی است؛ انتخاب عضو فیزیکی به‌جای Bridge را بی‌دلیل جایگزین این طرح نکنید.</p>",
+      "replace": "<p><strong>Address=192.0.2.1/24</strong> و <strong>Interface=bridge-lab</strong> را انتخاب و <strong>OK</strong> کنید. prefix بخشی از آدرس‌دهی است؛ انتخاب عضو فیزیکی به‌جای Bridge را بی‌دلیل جایگزین این طرح نکنید. برای دیدن محدودهٔ همین مثال، <strong dir=\"ltr\">192.0.2.1/24</strong> را در <a href=\"/lab/subnet-calculator/\">ماشین‌حساب ساب‌نت</a> وارد کنید: نشانی شبکه <bdi dir=\"ltr\">192.0.2.0</bdi> و محدودهٔ قابل‌استفاده <bdi dir=\"ltr\">192.0.2.1–192.0.2.254</bdi> است. این کار هیچ تنظیمی را روی روتر عوض نمی‌کند.</p>"
+    }
+  ],
+  "subnet_example": {
+    "status": "offline only, no browser calculation claim",
+    "destination": "https://tehnet.ir/lab/subnet-calculator/",
+    "checks": {
+      "one_public_match": true,
+      "rollback": true,
+      "existing_links_unchanged": true,
+      "two_distinct_new_links": true,
+      "subnet_canonical_200": true,
+      "published_form_accepts_cidr": true,
+      "range_math": true,
+      "only_documentation_address": true
+    },
+    "added": "2026-12-19T00:31:00+03:30"
+  }
 }
