@@ -1,8 +1,12 @@
 {
   "pageId": 779,
   "url": "https://tehnet.ir/lab/poe-budget-calculator/",
-  "working_state": "TESTED_OFFLINE_FROM_RENDERED_PUBLIC_MARKUP",
-  "stored_source": "UNKNOWN: authenticated connector read returned EOF",
+  "working_state": "TESTED_OFFLINE_FROM_AUTHENTICATED_WORDPRESS_RAW_AND_PUBLIC_PAGE",
+  "stored_source": {
+    "id": 779,
+    "modified": "2026-12-09T20:42:31",
+    "post_type": "page"
+  },
   "rendered_exact_anchor": "<p class=\"wp-block-paragraph\">نتیجهٔ این محاسبه یک برآورد اولیه است. توان واقعی هر مدل دستگاه در دیتاشیت سازنده آمده و معمولاً از سقف کلاس آن کمتر است؛ هنگام روشن‌شدن، مصرف لحظه‌ای می‌تواند بیشتر شود. برای طراحی نهایی، تعداد پورت‌های PoE، سقف توان هر پورت و تغذیهٔ پشتیبان سوئیچ هم بررسی می‌شود.</p>",
   "core_block": "<!-- wp:paragraph -->\n<p>مثال فرضی: اگر برآورد ابزار ۱۱۲ وات و بودجهٔ PoE سوئیچ ۱۵۰ وات است، ۳۸ وات ظرفیت باقی می‌ماند. قبل از انتخاب مدل، مطمئن شوید سوئیچ برای هر دستگاه یک پورت سازگار دارد و هر پورت توان لازم همان دستگاه را می‌دهد. برای استعلام، تعداد دستگاه‌ها به تفکیک نوع، مدل سوئیچ فعلی و عدد برآوردشده را در فرم پیش‌فاکتور بنویسید.</p>\n<!-- /wp:paragraph -->",
   "tests": {
@@ -16,6 +20,27 @@
     "exact_rollback": true,
     "fixture_has_quote_link": true
   },
-  "release_gate": "Recheck exact stored block, open PR overlap, test WordPress staging, back up and review mobile before approved publish. Do not edit calculator or forms.",
-  "rollback": "Remove only the added paragraph after comparison to the exact original block."
+  "release_gate": "Confirm same source version, mobile WordPress staging, rollback and explicit publish clearance; never modify calculators or submit forms. Uses existing branch, not an independent competing patch.",
+  "rollback": "Reverse both replacements exactly once. Calculator shortcodes and protected links must remain identical.",
+  "exact_replacements": [
+    {
+      "before": "<!-- wp:paragraph --><p>نتیجهٔ این محاسبه یک برآورد اولیه است. توان واقعی هر مدل دستگاه در دیتاشیت سازنده آمده و معمولاً از سقف کلاس آن کمتر است؛ هنگام روشن‌شدن، مصرف لحظه‌ای می‌تواند بیشتر شود. برای طراحی نهایی، تعداد پورت‌های PoE، سقف توان هر پورت و تغذیهٔ پشتیبان سوئیچ هم بررسی می‌شود.</p><!-- /wp:paragraph -->",
+      "after": "<!-- wp:paragraph --><p>نتیجهٔ این محاسبه یک برآورد اولیه است. توان واقعی هر مدل دستگاه در دیتاشیت سازنده آمده و معمولاً از سقف کلاس آن کمتر است؛ هنگام روشن‌شدن، مصرف لحظه‌ای می‌تواند بیشتر شود. برای طراحی نهایی، تعداد پورت‌های PoE، سقف توان هر پورت و تغذیهٔ پشتیبان سوئیچ هم بررسی می‌شود.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>مثال فرضی: اگر برآورد ابزار ۱۱۲ وات و بودجهٔ PoE سوئیچ ۱۵۰ وات است، ۳۸ وات ظرفیت باقی می‌ماند. قبل از انتخاب مدل، مطمئن شوید سوئیچ برای هر دستگاه یک پورت سازگار دارد و هر پورت توان لازم همان دستگاه را می‌دهد. برای استعلام، تعداد دستگاه‌ها به تفکیک نوع، مدل سوئیچ فعلی و عدد برآوردشده را در فرم پیش‌فاکتور بنویسید.</p>\n<!-- /wp:paragraph -->"
+    },
+    {
+      "before": "<li><a href=\"/office-ups-router-switch-nas-runtime/\">UPS برای روتر، سوئیچ و NAS</a>؛ زمان پشتیبانی تغذیهٔ شبکه.</li>",
+      "after": "<li><a href=\"/office-ups-router-switch-nas-runtime/\">راهنمای UPS برای روتر، سوئیچ و NAS</a>؛ پس از اندازه‌گیری توان کل دستگاه‌های متصل به UPS، <a href=\"/lab/ups-runtime/\">زمان تقریبی پشتیبانی باتری را حساب کنید</a>. بودجهٔ PoE به‌تنهایی توان کل شبکه نیست.</li>"
+    }
+  ],
+  "combined_tests": {
+    "wp_exact_once": true,
+    "wp_list_once": true,
+    "values_consistent": true,
+    "public_same": true,
+    "ups_input_verified": true,
+    "only_one_new_href": true,
+    "existing_links_unchanged": true,
+    "shortcodes_unchanged": true,
+    "exact_reversal": true
+  }
 }
