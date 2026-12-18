@@ -1,0 +1,17 @@
+{
+  "status": "prepared; not published; staging and scoped approval required",
+  "target": {
+    "id": 360,
+    "type": "post",
+    "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/"
+  },
+  "before": "<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>",
+  "after": "<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان اندازه‌گیری‌شده به وات و مشخصات باتری را در <a href=\"/lab/ups-runtime/\">ماشین‌حساب زمان پشتیبانی UPS</a> وارد کنید. برای تصمیم خرید یا زمان خاموش‌کردن تجهیزات، تخمین را با منحنی همان مدل UPS در توان اندازه‌گیری‌شده مقایسه کنید.</p>",
+  "rollback": {
+    "before": "<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان اندازه‌گیری‌شده به وات و مشخصات باتری را در <a href=\"/lab/ups-runtime/\">ماشین‌حساب زمان پشتیبانی UPS</a> وارد کنید. برای تصمیم خرید یا زمان خاموش‌کردن تجهیزات، تخمین را با منحنی همان مدل UPS در توان اندازه‌گیری‌شده مقایسه کنید.</p>",
+    "after": "<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>"
+  },
+  "destination": "https://tehnet.ir/lab/ups-runtime/",
+  "checksPassed": 8,
+  "preserved": "No calculation, URL change, safety thresholds, estimate guarantee, or new page."
+}
