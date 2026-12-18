@@ -1,0 +1,16 @@
+{
+  "status": "offline only, not applied; staging and approval required",
+  "target": {
+    "id": 70,
+    "type": "post",
+    "url": "https://tehnet.ir/mtcna-learning-path/"
+  },
+  "before": "<p>منبع را متناسب با مسئله انتخاب کنید، نسخه و پیش‌نیاز را بررسی کنید و در <a href=\"/lab/\">لابِ تحت اختیار خودتان</a> با یک تست مشخص نتیجه را بسنجید. برای درخواست کمک از <a href=\"/contact/\">تماس با تهران نتورک</a> استفاده کنید.</p>\n<!-- /wp:paragraph -->",
+  "after": "<p>منبع را متناسب با مسئله انتخاب کنید، نسخه و پیش‌نیاز را بررسی کنید و در <a href=\"/lab/\">لابِ تحت اختیار خودتان</a> با یک تست مشخص نتیجه را بسنجید. برای درخواست کمک از <a href=\"/contact/\">تماس با تهران نتورک</a> استفاده کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>اگر هنوز محیط تمرین ندارید، با <a href=\"/lab/gns3-mikrotik/\">ساخت روتر مجازی در GNS3</a> شروع کنید. اگر لاب آماده است و می‌خواهید ببینید رایانه چطور آدرس شبکه می‌گیرد و نام‌ها را پیدا می‌کند، <a href=\"/learn/mikrotik/mtcna/ip-dhcp-dns/\">درس آدرس‌دهی، DHCP و DNS</a> را بخوانید.</p>\n<!-- /wp:paragraph -->",
+  "rollback": {
+    "before": "<p>منبع را متناسب با مسئله انتخاب کنید، نسخه و پیش‌نیاز را بررسی کنید و در <a href=\"/lab/\">لابِ تحت اختیار خودتان</a> با یک تست مشخص نتیجه را بسنجید. برای درخواست کمک از <a href=\"/contact/\">تماس با تهران نتورک</a> استفاده کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>اگر هنوز محیط تمرین ندارید، با <a href=\"/lab/gns3-mikrotik/\">ساخت روتر مجازی در GNS3</a> شروع کنید. اگر لاب آماده است و می‌خواهید ببینید رایانه چطور آدرس شبکه می‌گیرد و نام‌ها را پیدا می‌کند، <a href=\"/learn/mikrotik/mtcna/ip-dhcp-dns/\">درس آدرس‌دهی، DHCP و DNS</a> را بخوانید.</p>\n<!-- /wp:paragraph -->",
+    "after": "<p>منبع را متناسب با مسئله انتخاب کنید، نسخه و پیش‌نیاز را بررسی کنید و در <a href=\"/lab/\">لابِ تحت اختیار خودتان</a> با یک تست مشخص نتیجه را بسنجید. برای درخواست کمک از <a href=\"/contact/\">تماس با تهران نتورک</a> استفاده کنید.</p>\n<!-- /wp:paragraph -->"
+  },
+  "testsPassed": 9,
+  "scope": "One paragraph. Keep existing static routing link; initial wider candidate was rejected because it duplicated that link. Existing video archive, title, routing, dates and canonical unchanged; destinations public open, no WordPress staging."
+}
