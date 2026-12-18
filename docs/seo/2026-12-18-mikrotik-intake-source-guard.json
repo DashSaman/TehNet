@@ -1,0 +1,32 @@
+{
+  "page": "https://tehnet.ir/services/mikrotik-tehran/",
+  "wpId": 35,
+  "wpModified": "2026-12-12T09:00:24",
+  "rawFixture": "<p>شرح کوتاه و پاک‌سازی‌شدهٔ مسئله را در <a href=\"/services/?tn_service_context=mikrotik#service-request\">فرم بررسی خرابی میکروتیک</a> بنویسید؛ برای پروژه یا برآورد سازمانی، <a href=\"/services/?tn_service_context=security-scoping#service-request\">درخواست سازمانی</a> را ثبت کنید. نصب ابزار یا تحویل رمز برای ثبت درخواست اولیه لازم نیست.</p>",
+  "renderedFixture": "<p class=\"wp-block-paragraph\">شرح کوتاه و پاک‌سازی‌شدهٔ مسئله را در <a href=\"https://tehnet.ir/services/?tn_service_context=mikrotik#service-request\">فرم بررسی خرابی میکروتیک</a> بنویسید؛ برای پروژه یا برآورد سازمانی، <a href=\"https://tehnet.ir/services/?tn_service_context=mikrotik#service-request\">درخواست سازمانی</a> را ثبت کنید. نصب ابزار یا تحویل رمز برای ثبت درخواست اولیه لازم نیست.</p>",
+  "rawContextByLabel": {
+    "فرم بررسی خرابی میکروتیک": "mikrotik",
+    "درخواست سازمانی": "security-scoping"
+  },
+  "renderedContextByLabel": {
+    "فرم بررسی خرابی میکروتیک": "mikrotik",
+    "درخواست سازمانی": "mikrotik"
+  },
+  "result": "HOLD_ROUTE_SOURCE_MISMATCH",
+  "tests": {
+    "actualMismatchBlocked": true,
+    "matchedFixtureAllowed": true,
+    "faultOnlyDriftBlocked": true,
+    "quotingOnlyDriftBlocked": true,
+    "actualFaultPreserved": true,
+    "onlyOrgDrifts": true,
+    "stableAnchors": true,
+    "actualPublicStatus": true
+  },
+  "next": [
+    "Identify active rendering transform or cache in an approved test environment.",
+    "Do not send hardware purchases or order inquiries to the support route as a workaround.",
+    "Keep existing fault preselection. Resolve intended organizational intake with verified topic and separate required change approval.",
+    "Retest actual routes without submitting a live ticket."
+  ]
+}
