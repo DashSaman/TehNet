@@ -29,7 +29,7 @@
     },
     {
       "before": "<li><a href=\"/office-ups-router-switch-nas-runtime/\">UPS برای روتر، سوئیچ و NAS</a>؛ زمان پشتیبانی تغذیهٔ شبکه.</li>",
-      "after": "<li><a href=\"/office-ups-router-switch-nas-runtime/\">راهنمای UPS برای روتر، سوئیچ و NAS</a>؛ پس از اندازه‌گیری توان کل دستگاه‌های متصل به UPS، <a href=\"/lab/ups-runtime/\">زمان تقریبی پشتیبانی باتری را حساب کنید</a>. بودجهٔ PoE به‌تنهایی توان کل شبکه نیست.</li>"
+      "after": "<li><a href=\"/office-ups-router-switch-nas-runtime/\">راهنمای UPS برای روتر، سوئیچ و NAS</a>؛ پس از اندازه‌گیری توان کل دستگاه‌های متصل به UPS، <a href=\"/lab/ups-runtime-estimator/\">زمان تقریبی پشتیبانی باتری را حساب کنید</a>. بودجهٔ PoE به‌تنهایی توان کل شبکه نیست.</li>"
     }
   ],
   "combined_tests": {
@@ -69,5 +69,21 @@
     ],
     "exampleMatchesOutput": true,
     "stagingOrMobileVerified": false
+  },
+  "canonical_destination_verification": {
+    "verifiedAt": "2026-12-19T00:01:00+03:30",
+    "canonical": "https://tehnet.ir/lab/ups-runtime-estimator/",
+    "oldAlias": "https://tehnet.ir/lab/ups-runtime/",
+    "initialRedirectStatus": "UNKNOWN",
+    "checks": {
+      "sameWordPressVersion": true,
+      "exactRollback": true,
+      "onlyOneNewCanonicalLink": true,
+      "aliasNotAdded": true,
+      "publicBothConverge": true,
+      "sitemapListsCanonical": true,
+      "sitemapOmitsAlias": true,
+      "mathRetained": true
+    }
   }
 }
