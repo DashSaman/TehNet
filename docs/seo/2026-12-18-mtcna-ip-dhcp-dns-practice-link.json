@@ -1,0 +1,22 @@
+{
+  "page_id": 63,
+  "source": "https://tehnet.ir/learn/mikrotik/mtcna/ip-dhcp-dns/",
+  "destination": "https://tehnet.ir/learn/mikrotik/dhcp-dns-troubleshooting/#dhcp-dns-practice",
+  "status": "tested-offline-not-deployed",
+  "edit": {
+    "find": "<p>اگر مسئله در شبکهٔ واقعی ادامه دارد، ",
+    "replace": "<p>بعد از این درس، در <a href=\"/learn/mikrotik/dhcp-dns-troubleshooting/#dhcp-dns-practice\">تمرین عملی عیب‌یابی DHCP و DNS</a> اول بررسی کنید دستگاه در لاب آدرس می‌گیرد یا نه؛ بعد جداگانه بررسی کنید آیا نام‌ها باز می‌شوند. اگر مسئله در شبکهٔ واقعی ادامه دارد، "
+  },
+  "tests": {
+    "one_source": true,
+    "one_patch": true,
+    "rollback": true,
+    "did_not_lose_links": true,
+    "only_one_new_link": true,
+    "valid_target_200": true,
+    "unique_fragment": true,
+    "was_missing_in_public": true,
+    "same_wp_boundaries": true
+  },
+  "rollback": "Reverse exact text replacement and check WordPress editor and rendered mobile before any live deployment; no change to service links."
+}
