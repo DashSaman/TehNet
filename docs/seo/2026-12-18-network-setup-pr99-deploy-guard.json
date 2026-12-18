@@ -1,0 +1,45 @@
+{
+  "route": "https://tehnet.ir/services/network-setup-tehran/",
+  "wp_page": 33,
+  "live_raw_modified": "2026-12-07T04:33:10",
+  "checked_at": "2026-12-18T18:01:00Z",
+  "decision": "HOLD_STALE_FULL_BODY",
+  "pr_99_status": "SUPERSEDED_BY_RECONCILIATION_20261113",
+  "evidence": {
+    "pr_99_blob": "90568e8b775fcc9405f65a13787c4ab73b1343c5",
+    "main_candidate_blob": "2ff75c06deba68ce077aa34bd62f9e7219f742f8",
+    "exact_pr99_equals_live": false,
+    "exact_main_candidate_equals_live": false,
+    "live_anchor_ids_absent_from_pr99": [
+      "setup-or-support",
+      "project-inputs",
+      "agreed-design",
+      "fictional-project",
+      "controlled-cutover",
+      "handover-checks",
+      "handover-documents",
+      "scope-and-cost",
+      "project-request",
+      "wifi-project-brief",
+      "server-project-brief",
+      "tn-server-restore-intake-mobile",
+      "branch-connectivity-brief",
+      "tn-related-guides-1",
+      "tn-related-guides-2"
+    ],
+    "live_anchor_ids_absent_from_main_candidate": [
+      "tn-server-restore-intake-mobile",
+      "tn-related-guides-1",
+      "tn-related-guides-2"
+    ],
+    "commercial_form_links_absent_from_pr99": [
+      "/services/?tn_service_context=network-setup#service-request",
+      "/services/?tn_service_context=wifi-branch-scoping#service-request",
+      "/services/?tn_service_context=server-scoping#service-request"
+    ],
+    "commercial_form_links_absent_from_main_candidate": [
+      "/services/?tn_service_context=network-setup#service-request"
+    ]
+  },
+  "resolution": "Neither full-body bundle is approved for release. Start from the current raw page and preserve each live direct link and anchor. Verify links without submission and test exact backup/rollback in an authorized staging environment. This record modifies no live page."
+}
