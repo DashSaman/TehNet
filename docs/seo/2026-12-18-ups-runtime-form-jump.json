@@ -1,0 +1,16 @@
+{
+  "page": "https://tehnet.ir/lab/ups-runtime/",
+  "status": "offline candidate; no production change",
+  "link_text": "درخواست بررسی شبکه",
+  "old_href": "https://tehnet.ir/services/?tn_service_context=network-setup",
+  "new_href": "https://tehnet.ir/services/?tn_service_context=network-setup#service-request",
+  "checks": {
+    "one_contextual_link": true,
+    "updated_once": true,
+    "rollback": true,
+    "service_reachable": true,
+    "equipment_link_unchanged": true,
+    "equipment_destination_present": true
+  },
+  "gate": "Identify the active source first (WordPress Page lookup by slug did not resolve this lab tool); verify fragment and selected topic in staging, then mobile presentation and rollback. Do not send live form."
+}
