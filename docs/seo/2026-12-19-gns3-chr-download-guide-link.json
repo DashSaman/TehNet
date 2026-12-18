@@ -1,0 +1,14 @@
+{
+  "status": "OFFLINE_VERIFIED_NOT_PUBLISHED",
+  "url": "https://tehnet.ir/lab/gns3-mikrotik/",
+  "page": 76,
+  "observed_modified": "2026-12-04T04:34:56",
+  "before": "<li>تصویر RouterOS (CHR) را دانلود کنید.</li>",
+  "after": "<li>از <a href=\"/routeros-chr-download-guide/\">راهنمای انتخاب فایل RouterOS و CHR</a>، تصویر CHR مناسب محیط مجازی را از منبع رسمی بگیرید. بستهٔ به‌روزرسانی روتر فیزیکی جایگزین تصویر ماشین مجازی نیست.</li>",
+  "rollback": {
+    "before": "<li>از <a href=\"/routeros-chr-download-guide/\">راهنمای انتخاب فایل RouterOS و CHR</a>، تصویر CHR مناسب محیط مجازی را از منبع رسمی بگیرید. بستهٔ به‌روزرسانی روتر فیزیکی جایگزین تصویر ماشین مجازی نیست.</li>",
+    "after": "<li>تصویر RouterOS (CHR) را دانلود کنید.</li>"
+  },
+  "testsPassed": 8,
+  "scope": "Only the existing third list step. No version, license, URL or heading changes; no installer executed. Validate in actual staging/mobile and obtain scope approval before publication."
+}
