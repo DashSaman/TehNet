@@ -9,7 +9,16 @@
     "before": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph --><p>برای برآورد توان لازم برای دوربین، تلفن تحت شبکه یا اکسس‌پوینت، از <a href=\"/lab/poe-budget-calculator/\">محاسبه‌گر توان PoE</a> استفاده کنید. اگر می‌خواهید بدانید تجهیزات در قطعی برق تقریباً چقدر روشن می‌مانند، <a href=\"/lab/ups-runtime-estimator/\">ابزار تخمین زمان پشتیبانی UPS</a> را ببینید. هر دو نتیجه برای برآورد اولیه‌اند، نه تأیید نهایی خرید.</p><!-- /wp:paragraph -->",
     "after": "<!-- wp:paragraph --><p><a href=\"/lab/wireguard-mtu/\">برآورد MTU داخلی WireGuard</a>، سربار پایه را با انتخاب IPv4/IPv6 بیرونی محاسبه می‌کند. ابزار محلی است، داده‌ای به روتر نمی‌فرستد و نتیجهٔ تست مسیر یا سرعت نیست. کد Python برای استفادهٔ آفلاین نیز در همان صفحه قرار دارد.</p><!-- /wp:paragraph -->"
   },
-  "scope": "Add one paragraph after WireGuard calculator; two existing public tools only; no formula, form, design or acquisition claims.",
-  "checks": 7,
-  "gate": "Confirm native owner and authorized staging/mobile and production."
+  "scope": "Existing PoE/UPS paragraph preserved. Also add the canonical subnet tool in the existing quick-links paragraph, without changing any tool or page URL.",
+  "checks": 10,
+  "gate": "Confirm native owner and authorized staging/mobile and production.",
+  "subnetQuickLink": {
+    "before": "<!-- wp:paragraph --><p>دسترسی سریع به ابزارها: <a href=\"#network-troubleshooting\">تصمیم‌یار دستی عیب‌یابی شبکه</a> · <a href=\"#static-routing-practice\">تمرین مفهومی مسیر رفت و برگشت</a>. هر دو ابزار، محدودیت و روش کار خود را در همین صفحه توضیح می‌دهند.</p><!-- /wp:paragraph -->",
+    "after": "<!-- wp:paragraph --><p>دسترسی سریع به ابزارها: <a href=\"#network-troubleshooting\">تصمیم‌یار دستی عیب‌یابی شبکه</a> · <a href=\"#static-routing-practice\">تمرین مفهومی مسیر رفت و برگشت</a> · <a href=\"/lab/subnet-calculator/\">ماشین‌حساب ساب‌نت IPv4</a>. دو تمرین اول در همین صفحه‌اند؛ برای محاسبهٔ بازهٔ آدرس‌ها، ماشین‌حساب را باز کنید.</p><!-- /wp:paragraph -->",
+    "rollback": {
+      "before": "<!-- wp:paragraph --><p>دسترسی سریع به ابزارها: <a href=\"#network-troubleshooting\">تصمیم‌یار دستی عیب‌یابی شبکه</a> · <a href=\"#static-routing-practice\">تمرین مفهومی مسیر رفت و برگشت</a> · <a href=\"/lab/subnet-calculator/\">ماشین‌حساب ساب‌نت IPv4</a>. دو تمرین اول در همین صفحه‌اند؛ برای محاسبهٔ بازهٔ آدرس‌ها، ماشین‌حساب را باز کنید.</p><!-- /wp:paragraph -->",
+      "after": "<!-- wp:paragraph --><p>دسترسی سریع به ابزارها: <a href=\"#network-troubleshooting\">تصمیم‌یار دستی عیب‌یابی شبکه</a> · <a href=\"#static-routing-practice\">تمرین مفهومی مسیر رفت و برگشت</a>. هر دو ابزار، محدودیت و روش کار خود را در همین صفحه توضیح می‌دهند.</p><!-- /wp:paragraph -->"
+    },
+    "evidence": "WordPress 7 exact raw and direct target in live page child sitemap; no indexing request. Stage and verify subnet labeling prior to promoting the link."
+  }
 }
