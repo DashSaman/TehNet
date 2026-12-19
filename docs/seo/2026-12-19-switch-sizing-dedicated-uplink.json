@@ -1,0 +1,21 @@
+{
+  "status": "offline only, no staging or deployment",
+  "url": "https://tehnet.ir/lab/switch-sizing-calculator/",
+  "post_id": 782,
+  "modified": "2026-12-09T20:42:33",
+  "source": "WordPress content.raw paragraph, no calculator edits",
+  "old": "سرعت و نوع پورت‌ها، تعداد لینک Uplink، نیاز به Stack یا ماژول، سطح مدیریت و قابلیت‌هایی مثل QoS و Spanning Tree با محاسبهٔ تعداد پورت مشخص نمی‌شوند.",
+  "new": "سرعت و نوع پورت‌ها، تعداد لینک Uplink، نیاز به Stack یا ماژول، سطح مدیریت و قابلیت‌هایی مثل QoS و Spanning Tree با محاسبهٔ تعداد پورت مشخص نمی‌شوند. برای نمونه، ۲۰ دستگاه با ۲۰٪ ذخیره به ۲۴ پورت دسترسی نیاز دارند. اگر دو پورت هم برای اتصال سوئیچ به شبکهٔ بالادست لازم است، ابزار ۲۶ پورت در مجموع نشان می‌دهد. سوئیچ ۲۴ پورت شبکه با دو درگاه جداگانهٔ فیبر (SFP) ممکن است کافی باشد؛ اگر درگاه‌ها با پورت‌های شبکه مشترک‌اند، هر جفت را فقط یک بار بشمارید. سازگاری و ظرفیت PoE را جدا بررسی کنید.",
+  "checks": {
+    "exactSource": true,
+    "exactPublic": true,
+    "undo": true,
+    "links": true,
+    "blocks": true,
+    "sameShortcode": true,
+    "math": true,
+    "conditional": true,
+    "actualScope": true
+  },
+  "acceptance": "Confirm 20 total devices, 20% spare and 2 uplinks in staging; same device inputs and same CTA destinations; verify mobile and restore exact previous paragraph if needed."
+}
