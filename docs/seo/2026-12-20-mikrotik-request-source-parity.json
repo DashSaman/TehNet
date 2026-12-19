@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-20",
+  "status": "RECONCILIATION_CANDIDATE_STAGING_REQUIRED",
+  "target": "https://tehnet.ir/services/mikrotik-tehran/",
+  "id": 35,
+  "modified": "2026-12-12T09:00:24",
+  "currentPublic": "Already routes organizational CTA to the MikroTik topic. No public fix claimed.",
+  "source": "content.raw",
+  "before": "<a href=\"/services/?tn_service_context=security-scoping#service-request\">درخواست سازمانی</a>",
+  "after": "<a href=\"/services/?tn_service_context=mikrotik#service-request\">درخواست سازمانی</a>",
+  "rollback": {
+    "before": "<a href=\"/services/?tn_service_context=mikrotik#service-request\">درخواست سازمانی</a>",
+    "after": "<a href=\"/services/?tn_service_context=security-scoping#service-request\">درخواست سازمانی</a>"
+  },
+  "checks": {
+    "oldRawOnce": true,
+    "expectedPublicAlready": true,
+    "correctFormTopic": true,
+    "exactRollback": true,
+    "keepSecurityRoute": true,
+    "keepTroubleshootingRoute": true,
+    "onlyHrefChanged": true
+  },
+  "gate": "Identify the public render divergence in authorized staging; do not touch global filters or deployment. If staging and origin already agree, close as redundant. Otherwise align only the exact old source using this reversible patch with explicit release approval; confirm both MikroTik and independent security routes. No live form submission."
+}
