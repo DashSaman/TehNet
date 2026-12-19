@@ -1,0 +1,20 @@
+--- a/wp-content/mu-plugins/tn-calculators/tn-calculators-ui.js
++++ b/wp-content/mu-plugins/tn-calculators/tn-calculators-ui.js
+@@ -163,7 +163,7 @@
+ 					'Last host: ' + last.last_host,
+ 					'Usable hosts: ' + last.usable_hosts,
+ 					'Total addresses: ' + last.total_addresses,
+-					'Class: ' + last.ip_class + ' / ' + (last.is_private ? 'Private (RFC 1918)' : 'Public'),
++					'Class: ' + last.ip_class + ' / ' + (last.is_private ? 'Within RFC 1918 private space' : 'Outside RFC 1918 private space'),
+ 					'Binary mask: ' + last.binary_mask
+ 				].join('\n');
+ 			}
+@@ -194,7 +194,7 @@
+ 				setOut(tool, 'usable_hosts', C.formatInt(r.usable_hosts) + ' آدرس');
+ 				setOut(tool, 'total_addresses', C.formatInt(r.total_addresses) + ' آدرس');
+ 				setOut(tool, 'ip_class', r.ip_class);
+-				setOut(tool, 'private_status', r.is_private ? 'خصوصی (RFC 1918)' : 'عمومی');
++				setOut(tool, 'private_status', r.is_private ? 'در بازهٔ خصوصی RFC 1918' : 'خارج از بازه‌های خصوصی RFC 1918');
+ 				setOut(tool, 'binary_mask', r.binary_mask, SUBNET_LTR.binary_mask);
+ 				var noteEl = tool.querySelector('[data-tn-note]');
+ 				if (noteEl) {
