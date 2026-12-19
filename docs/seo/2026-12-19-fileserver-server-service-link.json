@@ -1,0 +1,16 @@
+{
+  "status": "offline only, no staging or production change",
+  "source": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+  "postId": 391,
+  "modified": "2026-12-08T13:32:45",
+  "sourceField": "content.raw existing core paragraph",
+  "before": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+  "after": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+  "rollback": {
+    "before": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+    "after": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، نتیجهٔ دو آزمون و ساعت مقایسه را در"
+  },
+  "expectedOccurrences": 1,
+  "checksPassed": 8,
+  "releaseGates": "Fresh source, no other page/body/link writes, mobile and rollback verified in WordPress staging, PR/CI, scoped release approval. Neither server nor form changed; no indexing request."
+}
