@@ -1,0 +1,109 @@
+{
+  "date": "2026-12-19",
+  "target": "https://tehnet.ir/lab/subnet-calculator/",
+  "status": "live baseline reproduced, candidate not staged or published",
+  "sourceRegistry": "https://www.iana.org/assignments/iana-ipv4-special-registry",
+  "evidence": "Nine inputs through the actual browser UI. The first three are not globally reachable and are incorrectly labeled public. The math shown for these inputs and the private-boundary cases matches expected results. No clipboard write performed.",
+  "cases": [
+    {
+      "input": "100.64.0.1/32",
+      "context": "shared address space",
+      "live": {
+        "label": "عمومی",
+        "network": "100.64.0.1",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "خارج از بازه‌های خصوصی RFC 1918"
+    },
+    {
+      "input": "169.254.1.1/32",
+      "context": "link local",
+      "live": {
+        "label": "عمومی",
+        "network": "169.254.1.1",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "خارج از بازه‌های خصوصی RFC 1918"
+    },
+    {
+      "input": "192.0.2.1/32",
+      "context": "documentation",
+      "live": {
+        "label": "عمومی",
+        "network": "192.0.2.1",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "خارج از بازه‌های خصوصی RFC 1918"
+    },
+    {
+      "input": "172.15.255.255/32",
+      "context": "below private block",
+      "live": {
+        "label": "عمومی",
+        "network": "172.15.255.255",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "خارج از بازه‌های خصوصی RFC 1918"
+    },
+    {
+      "input": "172.16.0.0/32",
+      "context": "first private block address",
+      "live": {
+        "label": "خصوصی (RFC 1918)",
+        "network": "172.16.0.0",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "در بازهٔ خصوصی RFC 1918"
+    },
+    {
+      "input": "172.31.255.255/32",
+      "context": "last private block address",
+      "live": {
+        "label": "خصوصی (RFC 1918)",
+        "network": "172.31.255.255",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "در بازهٔ خصوصی RFC 1918"
+    },
+    {
+      "input": "172.32.0.0/32",
+      "context": "above private block",
+      "live": {
+        "label": "عمومی",
+        "network": "172.32.0.0",
+        "broadcast": null,
+        "usable": 1
+      },
+      "expectedLabelAfterPatch": "خارج از بازه‌های خصوصی RFC 1918"
+    },
+    {
+      "input": "192.168.10.25/26",
+      "context": "ordinary private subnet",
+      "live": {
+        "label": "خصوصی (RFC 1918)",
+        "network": "192.168.10.0",
+        "broadcast": "192.168.10.63",
+        "usable": 62
+      },
+      "expectedLabelAfterPatch": "در بازهٔ خصوصی RFC 1918"
+    },
+    {
+      "input": "192.168.7.2/31",
+      "context": "private point-to-point subnet",
+      "live": {
+        "label": "خصوصی (RFC 1918)",
+        "network": "192.168.7.2",
+        "broadcast": null,
+        "usable": 2
+      },
+      "expectedLabelAfterPatch": "در بازهٔ خصوصی RFC 1918"
+    }
+  ],
+  "acceptance": "Run the same inputs on approved staging. For all nine compare network, broadcast and usable counts unchanged. Compare both visible and copy labels against RFC 1918 membership; neither classification implies reachability. Verify the table heading and help text no longer imply universal public addressing, and inspect on mobile. Do not deploy only the UI JS patch while the old help text remains. No production edits or request indexing."
+}
