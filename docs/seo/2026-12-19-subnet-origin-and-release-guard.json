@@ -1,0 +1,21 @@
+{
+  "status": "read-only live asset verification; no deployed, staging or browser-fixture pass",
+  "page": "https://tehnet.ir/lab/subnet-calculator/",
+  "wpId": 781,
+  "shortcode": "[tn_subnet_calc]",
+  "observed": {
+    "core": "/wp-content/mu-plugins/tn-calculators/tn-calculators-core.js?ver=1796836758",
+    "ui": "/wp-content/mu-plugins/tn-calculators/tn-calculators-ui.js?ver=1796836337",
+    "style": "/wp-content/mu-plugins/tn-calculators/tn-calculators.css?ver=1796836337",
+    "rendering": "Browser DOM showed field label and guidance from shortcode output; both absent from authenticated content.raw. Public UI script contains distinct visible result and copy summary paths."
+  },
+  "knownCandidates": {
+    "exampleSource": "c9c975e9e172c7db8131a0405f099b5ee8622fa5",
+    "classificationPatch": "85edfc205958aa0b60699c6cc4616558dcbea73a",
+    "helpBefore": "بقیه «عمومی» نمایش داده می‌شوند.",
+    "helpAfter": "این برچسب فقط عضویت در بازه‌های خصوصی RFC 1918 را نشان می‌دهد؛ خارج بودن از آن‌ها به معنی دسترسی عمومی نیست.",
+    "titleBefore": "خصوصی/عمومی",
+    "titleAfter": "عضویت در بازه‌های خصوصی RFC 1918"
+  },
+  "releaseGuard": "Resolve installed shortcode-rendering source in the authorized stage and compare its output before modification. Do not edit the page body to remove strings that do not originate there. Apply the two label changes in their actual source with the UI+copy patch, leaving core and CSS unchanged. The separate worked example can be inserted once after the shortcode. Confirm 320/390px, copy sample from stage only, dual-theme readability, case matrix and rollback before release. Browser fixture not run; local Chromium launcher did not have its binary."
+}
