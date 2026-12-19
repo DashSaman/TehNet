@@ -1,0 +1,35 @@
+{
+  "page_id": 7,
+  "slug": "lab",
+  "expected_modified": "2026-12-09T20:42:25",
+  "before": "<!-- wp:paragraph --><p>با <a href=\"/lab/voice-network-checklist/\">چک‌لیست دستی آمادگی شبکه برای VoIP</a>، وضعیت مدارک VLAN، PoE، QoS، کیفیت WAN و بازگشت تغییر را مشخص و گزارش را روی دستگاه خود دانلود کنید. این ابزار اندازه‌گیری شبکه، ارسال اطلاعات یا تأیید آماده‌بودن نیست.</p><!-- /wp:paragraph -->",
+  "after": "<!-- wp:paragraph --><p>با <a href=\"/lab/voice-network-checklist/\">چک‌لیست دستی آمادگی شبکه برای VoIP</a>، وضعیت مدارک VLAN، PoE، QoS، کیفیت WAN و بازگشت تغییر را مشخص و گزارش را روی دستگاه خود دانلود کنید. این ابزار اندازه‌گیری شبکه، ارسال اطلاعات یا تأیید آماده‌بودن نیست.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph --><p>برای انتخاب سوئیچ، در <a href=\"/lab/switch-sizing-calculator/\">ابزار محاسبهٔ تعداد پورت و توان سوئیچ</a> تعداد تلفن‌ها، دوربین‌ها و دستگاه‌های سیمی را وارد کنید. ابزار تعداد پورت لازم با درنظرگرفتن رشد و بودجهٔ تقریبی برق‌رسانی از طریق کابل شبکه (PoE) را برآورد می‌کند.</p><!-- /wp:paragraph -->",
+  "checks": [
+    [
+      "exact-before-once",
+      true
+    ],
+    [
+      "exact-after-once",
+      true
+    ],
+    [
+      "rollback-exact",
+      true
+    ],
+    [
+      "gutenberg-balanced",
+      true
+    ],
+    [
+      "old-hrefs-preserved",
+      true
+    ],
+    [
+      "exactly-one-new-link",
+      true
+    ]
+  ],
+  "scope": "افزودن یک لینک راه‌یابی از آزمایشگاه به ابزار موجود و بدون تغییر محاسبه؛ با کاندید لینک ساب‌نت روی همین صفحه بازبینی شود؛ بدون overwrite یا انتشار.",
+  "state": "candidate_only_not_applied"
+}
