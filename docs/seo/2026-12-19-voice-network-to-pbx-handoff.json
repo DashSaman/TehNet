@@ -1,0 +1,16 @@
+{
+  "status": "offline only, no staging or production change",
+  "url": "https://tehnet.ir/voip-registered-one-way-audio/",
+  "postId": 383,
+  "modified": "2026-12-01T18:46:21",
+  "source": "content.raw existing core paragraph",
+  "before": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است.</p>",
+  "after": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است. اگر تماس بین داخلی‌ها صدای دوطرفه دارد اما مشکل فقط روی خطوط بیرونیِ مرکز تلفن ایزابل دیده می‌شود، از مدیر مرکز تلفن بخواهید مسیر بین سامانه و ارائه‌دهنده را هم بررسی کند. برای این مرحله، <a href=\"https://mytel.one/one-way-audio-issabel/\">راهنمای عیب‌یابی صدای یک‌طرفه در ایزابل</a> را ببینید. این تفاوت، سرنخ است و علت را قطعی نمی‌کند.</p>",
+  "rollback": {
+    "before": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است. اگر تماس بین داخلی‌ها صدای دوطرفه دارد اما مشکل فقط روی خطوط بیرونیِ مرکز تلفن ایزابل دیده می‌شود، از مدیر مرکز تلفن بخواهید مسیر بین سامانه و ارائه‌دهنده را هم بررسی کند. برای این مرحله، <a href=\"https://mytel.one/one-way-audio-issabel/\">راهنمای عیب‌یابی صدای یک‌طرفه در ایزابل</a> را ببینید. این تفاوت، سرنخ است و علت را قطعی نمی‌کند.</p>",
+    "after": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است.</p>"
+  },
+  "expectedOccurrences": 1,
+  "checksPassed": 8,
+  "releaseGates": "Fresh source, WordPress staging, confirm external link and preserved TehNet network route on mobile, PR/CI and scope approval. No title, redirect, canonical, infrastructure or indexing changes."
+}
