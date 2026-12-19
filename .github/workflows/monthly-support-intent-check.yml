@@ -1,0 +1,35 @@
+name: Monthly support intent isolated PHP check
+on:
+  pull_request:
+    types: [opened, reopened, synchronize]
+    branches: [main]
+    paths:
+      - '.github/workflows/monthly-support-intent-check.yml'
+      - 'site/plugins/tehnet-store/includes/class-tickets.php'
+      - 'site/plugins/tehnet-store/includes/class-recaptcha.php'
+      - 'tests/service-request-contract.php'
+      - 'tests/monthly-support-wordpress-native.sh'
+permissions:
+  contents: read
+jobs:
+  isolated-php:
+    if: >-
+      github.repository == 'DashSaman/TehNet' &&
+      github.event.repository.private == false &&
+      github.event.number == 106 &&
+      github.event.pull_request.head.repo.full_name == 'DashSaman/TehNet' &&
+      github.head_ref == 'seo/monthly-support-intent-2026-12-14'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+          fetch-depth: 1
+      - name: Validate PHP syntax and synthetic form HTML
+        run: |
+          php -l site/plugins/tehnet-store/includes/class-tickets.php
+          php -l tests/service-request-contract.php
+          php tests/service-request-contract.php
+      - name: Validate contract shortcode in disposable WordPress
+        run: bash tests/monthly-support-wordpress-native.sh

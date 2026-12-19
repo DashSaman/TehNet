@@ -1,0 +1,22 @@
+{
+  "schema": "scoped-wordpress-cta-replacement-v1",
+  "status": "staging-only; not deployed",
+  "path": "/network-support-contract-guide/",
+  "expectedOccurrenceCount": 1,
+  "before": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+  "after": "<a href=\"/services/?tn_service_context=support-contract#service-request\">درخواست برآورد قرارداد پشتیبانی ماهانه</a>",
+  "rollback": {
+    "before": "<a href=\"/services/?tn_service_context=support-contract#service-request\">درخواست برآورد قرارداد پشتیبانی ماهانه</a>",
+    "after": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>"
+  },
+  "dependencies": [
+    "Stage the new support-contract option first and confirm no legacy issue intake regressions.",
+    "Reconcile with draft #104 against current Post 294; do not silently refresh publication guards.",
+    "WordPress staging and publication permission are separate. Do not submit a production form."
+  ],
+  "validation": {
+    "reference": "authenticated read-only WPWriter page body",
+    "checksPassed": 10,
+    "wordpressStagingTested": false
+  }
+}

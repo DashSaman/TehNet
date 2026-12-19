@@ -1,0 +1,61 @@
+{
+  "status": "evidence_only_no_production_write",
+  "working_date": "2026-12-16",
+  "target": "https://tehnet.ir/network-support-contract-guide/",
+  "versioned_public_view": "https://tehnet.ir/network-support-contract-guide/?v=202612161001",
+  "related_pr": 106,
+  "source_freshness_evidence": {
+    "markers": [
+      "اگر خرابی از قبل وجود دارد",
+      "حدود ۲۰ کاربر",
+      "قرارداد در پایان دی تمام می‌شود",
+      "در فرم عمومی رمز عبور یا فایل تنظیمات نفرستید"
+    ],
+    "observations": [
+      {
+        "source": "wpwriter_authenticated_source",
+        "acquired_at": null,
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "source": "public_extract_base",
+        "acquired_at": "2026-12-02T00:00:00Z",
+        "counts": [
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "source": "public_extract_versioned",
+        "acquired_at": "2026-12-16T00:00:00Z",
+        "counts": [
+          1,
+          1,
+          1,
+          1
+        ]
+      }
+    ]
+  },
+  "tests": [
+    "Authenticated source passes",
+    "Stale public extract fails",
+    "Fresh public extract passes",
+    "Mutated duplicate fails",
+    "Mutated missing marker fails"
+  ],
+  "release_gate": [
+    "Require a dated sufficiently fresh public read before diagnosing missing copy or a failed update.",
+    "Cross-check with editable source, requiring exactly one occurrence for each unchanged control.",
+    "Do not treat this check as evidence of Google indexing, a cache at the origin, passage of the form workflow, or Staging readiness.",
+    "PR 106 remains on hold: verify authorized Staging form selection and preservation of these four public markers before any rollout; do not submit any live form."
+  ],
+  "rollback": "Not applicable; no live write."
+}
