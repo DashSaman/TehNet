@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-20",
+  "status": "REJECT_PR102_FULL_BODY; CURRENT_BODY_ONE_ITEM_CANDIDATE_ONLY",
+  "page": {
+    "url": "https://tehnet.ir/b2b/",
+    "id": 194,
+    "modified": "2026-12-09T20:42:25"
+  },
+  "oldManifestExpectedContentSha256": "df89d9251a68595cbfc002d0bc9a2d697979f8ebeeca4b8d338cdd2ef25a9df3",
+  "confirmedLinksLostWithOldFullBody": [
+    "/services/?tn_service_context=network-setup#service-request",
+    "/support/",
+    "/shop/",
+    "/services/?tn_service_context=network-setup#service-request",
+    "/cabling-proposal-apples-to-apples/",
+    "/network-cabling-cost-scope-guide/",
+    "/services/network-tehran/",
+    "/services/mikrotik-tehran/"
+  ],
+  "formPlacement": "Current form before guidance. Old replacement puts shortcode after guidance.",
+  "candidate": "docs/seo/2026-12-20-b2b-unconfirmed-unit.json",
+  "tests": {
+    "correctCurrentSource": true,
+    "oneReplacement": true,
+    "exactUndo": true,
+    "preserveLinks": true,
+    "formStillOnce": true,
+    "oldWouldDropCurrentPaths": true,
+    "oldMovesForm": true,
+    "fiveItemInstructionPreserved": true
+  },
+  "releaseGate": "Do not run older full-body bundle. Read exact current staging revision by slug. Confirm the form remains before the explanatory sections; compare exact links and test at 375px without a production submission. Keep noindex unchanged. Require release approval."
+}
