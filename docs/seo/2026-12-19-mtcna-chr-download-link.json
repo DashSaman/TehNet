@@ -1,0 +1,21 @@
+{
+  "state": "branch-only; offline content-source checks; no deploy",
+  "page": "https://tehnet.ir/learn/mikrotik/mtcna/",
+  "id": 40,
+  "modified": "2026-12-04T04:29:02",
+  "goal": "Help students choosing the lab image reach the existing download guide without duplicating a page.",
+  "before": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید.</p>",
+  "after": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید. اگر برای تمرین روتر فیزیکی ندارید، <a href=\"/routeros-chr-download-guide/\">راهنمای انتخاب فایل CHR برای روتر مجازی</a> را پیش از ساخت لاب بخوانید.</p>",
+  "checks": {
+    "uniqueSource": true,
+    "uniqueTarget": true,
+    "exactRollback": true,
+    "downloadNotDuplicated": true,
+    "otherLinksUnchanged": true,
+    "blocksUnchanged": true,
+    "targetPublic": true,
+    "targetMatchesIntent": true
+  },
+  "apply": "Re-read edit-context post_content; require original paragraph exactly once and target link absent. Apply only in verified staging. Compare 375 px desktop/mobile, current video and 8 lesson links, and rollback against the exact saved paragraph. Do not edit robots/canonical.",
+  "rollback": "Replace exact after paragraph with exact before paragraph, after matching once."
+}
