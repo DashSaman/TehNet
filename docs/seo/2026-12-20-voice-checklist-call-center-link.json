@@ -1,0 +1,23 @@
+{
+  "date": "2026-12-20",
+  "status": "source-validated draft only, not staged or published",
+  "page": {
+    "url": "https://tehnet.ir/lab/voice-network-checklist/",
+    "id": 207,
+    "modified": "2026-12-04T01:08:10"
+  },
+  "before": "<a href=\"https://mytel.one/services/\">خدمات تخصصی MyTel</a>",
+  "after": "<a href=\"https://mytel.one/call-center/\">راه‌اندازی مرکز تماس مایتل</a>",
+  "intent": "Send only PBX installation, extension, queue and IVR intent to MyTel call-center implementation. Preserve TehNet network readiness checks and form, independent brands, and all other text.",
+  "rollback": "Exact inverse on matching revision.",
+  "checks": {
+    "oneFound": true,
+    "notAlreadyLinked": true,
+    "exactRollback": true,
+    "preserveOtherLinks": true,
+    "nativeFormPreserved": true,
+    "targetContent": true,
+    "sameHeadingTree": true,
+    "linkedOnlyInPbxParagraph": true
+  }
+}
