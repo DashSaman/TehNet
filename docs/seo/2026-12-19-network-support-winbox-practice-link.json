@@ -1,0 +1,17 @@
+{
+  "page_id": 31,
+  "modified": "2026-12-12T06:00:20",
+  "slug": "network-support-tehran",
+  "before": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/\">راهنمای پشتیبان‌گیری و Safe Mode</a>",
+  "after": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/#winbox-real-lab\">آموزش تصویری پشتیبان‌گیری و بازگرداندن تغییر در WinBox</a>",
+  "checks": {
+    "single_exact_source": true,
+    "real_anchor_once": true,
+    "has_backup_section": true,
+    "has_safe_mode_section": true,
+    "rollback_exact": true,
+    "other_link_targets_preserved": true,
+    "same_link_count": true
+  },
+  "scope": "One scoped customer-facing link only. Existing support form, prices, canonical, content blocks and styles unchanged. Reconcile open PR104 before applying; abort on source drift. Render and test in staging; no production action."
+}
