@@ -1,0 +1,15 @@
+{
+  "status": "offline-tested-not-staged-not-published",
+  "source": "https://tehnet.ir/office-internet-first-fifteen-minutes/",
+  "destination": "https://tehnet.ir/remote-network-support-vs-onsite/",
+  "wordpress": {
+    "id": 312,
+    "modified": "2026-12-01T18:45:32",
+    "field": "content.raw"
+  },
+  "scope": "Insert one native paragraph above the two existing direct links; never use public HTML as the complete editable body or copy the generated related section.",
+  "before": "<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->",
+  "after": "<!-- wp:paragraph -->\n<p>اگر بعد از ثبت وضعیت هنوز اینترنت قطع است، <a href=\"/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->",
+  "rollback": "Remove only the inserted block after matching the exact current saved version.",
+  "checks": 9
+}
