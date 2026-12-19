@@ -1,0 +1,21 @@
+{
+  "url": "https://tehnet.ir/lab/poe-budget-calculator/",
+  "id": 779,
+  "modified": "2026-12-09T20:42:31",
+  "before": "<!-- wp:shortcode -->\n[tn_poe_budget]\n<!-- /wp:shortcode -->",
+  "after": "<!-- wp:paragraph -->\n<p>اگر دیتاشیت فقط مصرف خودِ دوربین یا اکسس‌پوینت را نوشته، برای خرید سوئیچ از سقف کلاس PoE استفاده کنید. عدد مصرفِ دستگاه با توان موردنیاز از پورت سوئیچ یکی نیست. «توان سفارشی» را وقتی وارد کنید که توان تخصیص‌یافته از سمت پورت در مشخصات مدل یا روی سوئیچ معلوم باشد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:shortcode -->\n[tn_poe_budget]\n<!-- /wp:shortcode -->",
+  "source": "https://www.cisco.com/c/en/us/products/collateral/networking/industrial-switches/poe-ind-data-control-single-cable-so.html",
+  "example": "Four Type 2 units at default switch-side class maximum require budgeting 120 W rather than calculating 102 W from endpoint-side guaranteed maximum. This example does not identify any specific device.",
+  "state": "PARTIAL_NOT_STAGED_NOT_PUBLISHED; page copy tested, active generated help origin not confirmed",
+  "releaseGate": "Reconcile existing PoE-to-UPS candidate and generated shortcode copy before any deployment: remove ambiguous recommendation immediately before the input; test rendered output, link and exact rollback. No formula, tool JavaScript or form change.",
+  "checks": {
+    "sourceUnique": true,
+    "newOnce": true,
+    "shortcodeSame": true,
+    "rollback": true,
+    "links": true,
+    "formPathsKept": true,
+    "exampleDifference": true,
+    "vendorSource": true
+  }
+}
