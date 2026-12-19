@@ -1,0 +1,22 @@
+{
+  "date": "2026-12-20",
+  "status": "candidate only; reconcile same-page PR102 and staging before release; no form submission",
+  "page": {
+    "url": "https://tehnet.ir/b2b/",
+    "id": 194,
+    "modified": "2026-12-09T20:42:25"
+  },
+  "before": "<li>تعداد دقیق هر قلم و واحد فروش آن.</li>",
+  "after": "<li>تعداد هر قلم را با واحد موردنیازتان بنویسید. اگر واحد فروش در صفحهٔ کالا «نیازمند تأیید» است، کد کالا و نیاز خود را در توضیحات بنویسید؛ مثلاً ۹۰ متر کابل. پیش از صدور پیش‌فاکتور مشخص می‌کنیم کالا با چه واحدی عرضه می‌شود.</li>",
+  "rollback": "Exact inverse on verified current revision. Do not replay older full body or alter the form, requirements, route or index policy.",
+  "checks": {
+    "oneSource": true,
+    "rollback": true,
+    "preserveShortcode": true,
+    "linksUnchanged": true,
+    "bothKnownSkusPending": true,
+    "pr102CopyNotIdentical": true,
+    "listStructureUnchanged": true,
+    "noPriceChange": true
+  }
+}
