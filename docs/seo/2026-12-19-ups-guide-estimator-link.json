@@ -1,0 +1,24 @@
+{
+  "status": "source tested; staging and scoped release approval pending; no deployment",
+  "date": "2026-12-19",
+  "source": {
+    "id": 360,
+    "modified": "2026-12-01T18:46:05",
+    "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/"
+  },
+  "target": "https://tehnet.ir/lab/ups-runtime-estimator/",
+  "intent": "Connect measured total UPS load to the existing estimator. Treat result as an estimate; use model curve and a real acceptance test. Do not modify tool or service links.",
+  "before": "<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>",
+  "after": "<!-- wp:paragraph -->\n<p>اگر توان دستگاه‌هایی را که به UPS وصل می‌شوند به وات اندازه گرفته‌اید، در <a href=\"/lab/ups-runtime-estimator/\">ابزار تخمین زمان پشتیبانی UPS</a> مجموع آن‌ها را وارد کنید. عدد ابزار تخمین اولیه است؛ برای تصمیم نهایی آن را با منحنی همان مدل UPS و نتیجهٔ آزمون واقعی مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>",
+  "rollback": "Replace exact after with exact before only on unchanged matching revision; no tool/URL or other content changes.",
+  "checks": {
+    "oneAnchor": true,
+    "noExistingForwardLink": true,
+    "canonicalDestination": true,
+    "onlyOneNewLink": true,
+    "exactInverse": true,
+    "headingsUnchanged": true,
+    "reverseLinkAlreadyLive": true,
+    "balancedBlock": true
+  }
+}
