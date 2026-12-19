@@ -1,0 +1,20 @@
+{
+  "page": "https://tehnet.ir/lab/subnet-calculator/",
+  "wpId": 781,
+  "sourceModified": "2026-12-09T20:42:32",
+  "source": "content.raw Gutenberg immediately after calculator shortcode",
+  "before": "<!-- wp:shortcode -->\n[tn_subnet_calc]\n<!-- /wp:shortcode -->",
+  "after": "<!-- wp:shortcode -->\n[tn_subnet_calc]\n<!-- /wp:shortcode -->\n\n<!-- wp:paragraph --><p><strong>نمونه کاربردی:</strong> اگر آدرس یکی از دستگاه‌ها <bdi dir=\"ltr\">192.168.10.25/26</bdi> باشد، آدرس شبکه <bdi dir=\"ltr\">192.168.10.0</bdi> و بازهٔ قابل تخصیص <bdi dir=\"ltr\">192.168.10.1</bdi> تا <bdi dir=\"ltr\">192.168.10.62</bdi> است. آدرس <bdi dir=\"ltr\">192.168.10.63</bdi> برای Broadcast است و به دستگاه اختصاص داده نمی‌شود. این ۶۲ آدرس ظرفیت فنی بازه است؛ برای تعداد دستگاه‌های قابل افزودن، آدرس‌های رزرو و دروازهٔ شبکه را هم کنار بگذارید.</p><!-- /wp:paragraph -->",
+  "rollback": "Exact reverse replacement only if unique and unchanged; no whole-page overwrite.",
+  "releaseGate": "Bundle QA alongside existing classification JS and matching rendered help. Test RTL/mobile and compare live calculator display and clipboard separately. Staging and release approval required.",
+  "controls": {
+    "unique": true,
+    "rollback": true,
+    "links": true,
+    "shortcode": true,
+    "network": true,
+    "broadcast": true,
+    "usable": true,
+    "ipDirection": true
+  }
+}
