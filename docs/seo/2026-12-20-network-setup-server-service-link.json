@@ -1,5 +1,5 @@
 {
-  "status": "CURRENT_RENDERED_RECONCILIATION_NOT_DEPLOYED",
+  "status": "superseded_do_not_replay",
   "page": "/services/network-setup-tehran/",
   "post": 33,
   "modified": "2026-12-20T14:26:28",
@@ -32,5 +32,16 @@
     "after": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
     "commit": "659301570a062af785f39486983c98287ee7cd0e",
     "instruction": "Historical exact match, do not replay without reading active current edit source."
+  },
+  "disposition_evidence": {
+    "date": "2026-12-20",
+    "previous_status": "CURRENT_RENDERED_RECONCILIATION_NOT_DEPLOYED",
+    "public_modified": "2026-12-20T15:41:20",
+    "proof": {
+      "service_link_once": true,
+      "form_anchor": true,
+      "preserved_example": true
+    },
+    "reason": "Current public render already contains the scoped service link exactly once, with the original form and current dependency example. Source of the deployment is not attributed. No production changes were made by this run."
   }
 }
