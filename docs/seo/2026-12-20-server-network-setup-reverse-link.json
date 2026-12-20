@@ -1,0 +1,18 @@
+{
+  "status": "prepared_not_published",
+  "post_id": 773,
+  "public_modified": "2026-12-16T03:44:10",
+  "before": "مقایسهٔ همهٔ مسیرها در <a href=\"/services/\">صفحهٔ خدمات تهران نتورک</a> است.</p>",
+  "after": "مقایسهٔ همهٔ مسیرها در <a href=\"/services/\">صفحهٔ خدمات تهران نتورک</a> است. اگر دفتر جابه‌جا می‌شود یا شبکهٔ محل تازه هنوز آماده نیست، <a href=\"/services/network-setup-tehran/\">مراحل تحویل و آزمون شبکهٔ دفتر</a> را ببینید.</p>",
+  "checks": {
+    "needle_once": true,
+    "rollback": true,
+    "one_new_link": true,
+    "servicing_cta": true,
+    "dest_setup": true,
+    "dest_practical_test": true,
+    "no_new_form_or_pricing": true,
+    "other_hrefs": true
+  },
+  "acceptance": "Align with current authorized Staging source and other p773 editorial candidate, single writer/single fragment. Desktop and mobile link/rollback. Do not edit quote CTA or publish without approval."
+}
