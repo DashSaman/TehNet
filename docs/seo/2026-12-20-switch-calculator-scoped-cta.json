@@ -1,0 +1,45 @@
+{
+  "status": "prepared_not_published",
+  "page": "https://tehnet.ir/lab/switch-sizing-calculator/",
+  "cycleTehran": "2026-12-20 21:01",
+  "observedEmitter": "didban-choices48 public inline script, actual editable source/owner unverified",
+  "before": "  a.href=link;\n  a.textContent=mt?",
+  "after": "  a.href=!mt&&form.dataset.tnTool==='switch'?'/services/?tn_service_context=network-setup#service-request':link;\n  a.textContent=mt?",
+  "checks": {
+    "oneEmitter": true,
+    "inverse": true,
+    "selector": true,
+    "currentRenderedLink": true,
+    "targetForm": true,
+    "currentB2B": true,
+    "noPayload": true
+  },
+  "cases": [
+    {
+      "hostname": "tehnet.ir",
+      "tool": "switch",
+      "passed": true
+    },
+    {
+      "hostname": "tehnet.ir",
+      "tool": "poe",
+      "passed": true
+    },
+    {
+      "hostname": "tehnet.ir",
+      "tool": "ups",
+      "passed": true
+    },
+    {
+      "hostname": "tehnet.ir",
+      "tool": "subnet",
+      "passed": true
+    },
+    {
+      "hostname": "mytel.one",
+      "tool": "switch",
+      "passed": true
+    }
+  ],
+  "releaseGate": "Do not edit WP body: dynamic injected helper. Match exact emitter/authorized owner in staging and reconcile parallel work before deploy. Verify mobile/desktop valid/invalid/reset, only switch path changes, direct quote destination and B2B remain; no calculator values leave the browser and no test submission. Scope excludes PoE, UPS, subnet, MyTel and the separate backup CTA."
+}
