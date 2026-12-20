@@ -1,0 +1,80 @@
+{
+  "schema": 1,
+  "site": "tehnet.ir",
+  "records": [
+    {
+      "tasks": [
+        "A58"
+      ],
+      "url": "https://tehnet.ir/learn/mikrotik/mtcna/ip-dhcp-dns/",
+      "postId": 63,
+      "beforeSha256": "d3e6fe868cfdbe6f43b20d9e4a1cb578264c72e03f6c88bca9295a8538d8abbb",
+      "afterSha256": "a425e2049edac3a679fdd4ba536cfb99121b5e1f6efa1e8f6d8d50d4957c0d99",
+      "originalFragment": "<!-- zz:related-hub:start -->",
+      "replacementFragment": "<!-- wp:paragraph --><p>برای تمرین در لاب، آدرس شبکه و محدودهٔ میزبان را با <a href=\"/lab/subnet-calculator/\">ماشین‌حساب Subnet</a> بررسی کنید. سپس در یک کلاینت آزمایشی، دریافت IP، دروازهٔ پیش‌فرض و پاسخ DNS را جداگانه بررسی کنید؛ تغییر روی شبکهٔ واقعی را به نتیجهٔ تمرین وابسته نکنید.</p><!-- /wp:paragraph -->\n<!-- zz:related-hub:start -->",
+      "publicLinks": [
+        "/lab/subnet-calculator/"
+      ],
+      "contentIdentityVerified": true,
+      "test": "۴ ترکیب 360/1440 روشن/تاریک، HTTP 200، H1=1، Canonical/form حفظ، متن و لینک قبول، بدون overflow"
+    },
+    {
+      "tasks": [
+        "A51",
+        "A57"
+      ],
+      "url": "https://tehnet.ir/lab/",
+      "postId": 7,
+      "beforeSha256": "8f4497a3f9b50e316c2c1f85e4ff28cd7d4cb03ab81ba83a0e745eb2f4bfe059",
+      "afterSha256": "5e7101ea10299e77b735f4765b11143134773ba9faf8b7d1cfdded3d4caf2ab1",
+      "originalFragment": "<p>با <a href=\"/lab/voice-network-checklist/\">چک‌لیست دستی آمادگی شبکه برای VoIP</a>، وضعیت مدارک VLAN، PoE، QoS، کیفیت WAN و بازگشت تغییر را مشخص و گزارش را روی دستگاه خود دانلود کنید. این ابزار اندازه‌گیری شبکه، ارسال اطلاعات یا تأیید آماده‌بودن نیست.</p><!-- /wp:paragraph -->",
+      "replacementFragment": "<p>با <a href=\"/lab/voice-network-checklist/\">چک‌لیست دستی آمادگی شبکه برای VoIP</a>، وضعیت مدارک VLAN، PoE، QoS، کیفیت WAN و بازگشت تغییر را مشخص و گزارش را روی دستگاه خود دانلود کنید. این ابزار اندازه‌گیری شبکه، ارسال اطلاعات یا تأیید آماده‌بودن نیست.</p><!-- /wp:paragraph -->\n\n<!-- wp:paragraph --><p>برای تمرین طراحی دفتر، در <a href=\"/lab/switch-sizing-calculator/\">ماشین‌حساب پورت و توان سوئیچ</a> تعداد دستگاه‌ها و تجهیزات PoE را وارد کنید. برای تقسیم آدرس شبکه، از <a href=\"/lab/subnet-calculator/\">ماشین‌حساب Subnet</a> استفاده کنید و نتیجه را با توپولوژی آزمایشگاهی تطبیق دهید.</p><!-- /wp:paragraph -->",
+      "publicLinks": [
+        "/lab/switch-sizing-calculator/",
+        "/lab/subnet-calculator/"
+      ],
+      "contentIdentityVerified": true,
+      "test": "۴ ترکیب 360/1440 روشن/تاریک، HTTP 200، H1=1، Canonical/form حفظ، متن و لینک قبول، بدون overflow"
+    },
+    {
+      "tasks": [
+        "O19"
+      ],
+      "url": "https://tehnet.ir/ping-works-website-not-opening/",
+      "postId": 307,
+      "beforeSha256": "0174d71193e6fb5d9e69e08d6c66e03c0a1966734701de24e29b7e3014e44c8c",
+      "afterSha256": "b3a00ae6440e8dd74e5c346ab73b6d7c52cd57b2364989b9fd408621753563ba",
+      "originalFragment": "<p>در گزارش، آخرین مرحلهٔ موفق و اولین مرحلهٔ ناموفق را بنویسید. «DNS پاسخ می‌دهد، TCP برقرار می‌شود، HTTP 503» به بررسی سرویس کمک می‌کند. «پینگ برقرار است» برای تعیین علت کافی نیست.</p>",
+      "replacementFragment": "<p>در گزارش، آخرین مرحلهٔ موفق و اولین مرحلهٔ ناموفق را بنویسید. «DNS پاسخ می‌دهد، TCP برقرار می‌شود، HTTP 503» به بررسی سرویس کمک می‌کند. «پینگ برقرار است» برای تعیین علت کافی نیست. اگر پس از این سه آزمون اختلال باقی مانده، نتیجهٔ مراحل و تعداد کاربران درگیر را در <a href=\"/services/?tn_service_context=network-support#service-request\">درخواست بررسی خرابی شبکه</a> بنویسید. رمز یا اطلاعات حساس شبکه را در فرم وارد نکنید.</p>",
+      "publicLinks": [
+        "/services/?tn_service_context=network-support#service-request"
+      ],
+      "contentIdentityVerified": true,
+      "test": "مسیر کلیک تا فرم در ۲ عرض، context و anchor موجود، بدون ارسال فرم"
+    },
+    {
+      "tasks": [
+        "O20"
+      ],
+      "url": "https://tehnet.ir/routeros-chr-download-guide/",
+      "postId": 829,
+      "beforeSha256": "839c8aa4c95c077259279051424ebf0f66e74052dc580eff2bdc09c282a840d8",
+      "afterSha256": "ebc7bbf44a5fc2cb781d6f11d3acd34029ad8e9c993b2b452f1534942aa6a6d6",
+      "originalFragment": "<p>نسخه CHR سطح‌های لایسنس مختلف دارد و نسخه رایگان محدودیت سرعت دارد. برای تمرین کافی بودن آن به سناریوی شما بستگی دارد. راهنمای کامل‌تر در <a href=\"https://help.mikrotik.com/docs/spaces/ROS/pages/18350234/Cloud%20Hosted%20Router%20CHR\">مستندات رسمی CHR</a> و <a href=\"https://tehnet.ir/lab/gns3-mikrotik/\">آزمایشگاه GNS3 تهران نتورک</a> در دسترس است.</p>",
+      "replacementFragment": "<p>نسخه CHR سطح‌های لایسنس مختلف دارد و نسخه رایگان محدودیت سرعت دارد. برای تمرین کافی بودن آن به سناریوی شما بستگی دارد. راهنمای کامل‌تر در <a href=\"https://help.mikrotik.com/docs/spaces/ROS/pages/18350234/Cloud%20Hosted%20Router%20CHR\">مستندات رسمی CHR</a> و <a href=\"https://tehnet.ir/lab/gns3-mikrotik/\">آزمایشگاه GNS3 تهران نتورک</a> در دسترس است. اگر از محیط تمرین می‌خواهید به طراحی سرور واقعی برسید، محیط میزبان، نیاز به ماشین مجازی و محدودیت‌های شبکه را مشخص کنید و <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a> ثبت کنید.</p>",
+      "publicLinks": [
+        "/services/?tn_service_context=server-scoping#service-request"
+      ],
+      "contentIdentityVerified": true,
+      "test": "مسیر کلیک تا فرم در ۲ عرض، context و anchor موجود، بدون ارسال فرم"
+    },
+    {
+      "tasks": [
+        "A40"
+      ],
+      "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "state": "verified existing link",
+      "destination": "https://tehnet.ir/lab/ups-runtime-estimator/"
+    }
+  ]
+}
