@@ -1,0 +1,20 @@
+{
+  "status": "OFFLINE_VERIFIED_NOT_DEPLOYED",
+  "page": "/services/network-setup-tehran/",
+  "post": 33,
+  "modified": "2026-12-07T04:33:10",
+  "field": "content.raw",
+  "before": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+  "after": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+  "rollback": {
+    "before": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+    "after": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>"
+  },
+  "checks": 8,
+  "note": "The old PR99 full body may overwrite live routes; use this one current-source change only. Existing form CTA remains.",
+  "stages": [
+    "WordPress staging exact scope, active renderer and source modification guard",
+    "Desktop/mobile + light/dark; verify target and intact business inquiry routes",
+    "Export original content and use exact inverses; PR/CI and scope approval before production"
+  ]
+}
