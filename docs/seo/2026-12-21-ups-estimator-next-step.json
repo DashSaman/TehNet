@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-21",
+  "status": "offline_verified_not_deployed",
+  "url": "https://tehnet.ir/lab/ups-runtime-estimator/",
+  "reference": "Public rendered page HTTP 200; must verify actual WP block owner in staging before changes.",
+  "reason": "Give a customer with insufficient runtime a clear minimum to share voluntarily; retain a separate equipment-only quotation path.",
+  "before": "<p class=\"wp-block-paragraph\">اگر زمان پشتیبانی فعلی برای تجهیزات شما کافی نیست، در <a href=\"https://tehnet.ir/services/?tn_service_context=network-setup#service-request\">درخواست بررسی شبکه</a> بنویسید کدام تجهیزات باید در قطعی برق روشن بمانند. استعلام UPS و تجهیزات شبکه از <a href=\"https://tehnet.ir/b2b/\">فرم پیش‌فاکتور سازمانی</a> ثبت می‌شود.</p>",
+  "after": "<p class=\"wp-block-paragraph\">اگر UPS زودتر از نیازتان خاموش می‌شود، از فرم <a href=\"https://tehnet.ir/services/?tn_service_context=network-setup#service-request\">درخواست بررسی برق پشتیبان تجهیزات شبکه</a> استفاده کنید. بنویسید کدام دستگاه‌ها باید روشن بمانند و برای چند دقیقه. اگر مجموع توان مصرفی آن‌ها را اندازه گرفته‌اید، عدد را به وات اضافه کنید. اگر فقط قیمت UPS یا تجهیزات را می‌خواهید، از <a href=\"https://tehnet.ir/b2b/\">فرم پیش‌فاکتور سازمانی</a> استفاده کنید.</p>",
+  "rollback": {
+    "before": "<p class=\"wp-block-paragraph\">اگر UPS زودتر از نیازتان خاموش می‌شود، از فرم <a href=\"https://tehnet.ir/services/?tn_service_context=network-setup#service-request\">درخواست بررسی برق پشتیبان تجهیزات شبکه</a> استفاده کنید. بنویسید کدام دستگاه‌ها باید روشن بمانند و برای چند دقیقه. اگر مجموع توان مصرفی آن‌ها را اندازه گرفته‌اید، عدد را به وات اضافه کنید. اگر فقط قیمت UPS یا تجهیزات را می‌خواهید، از <a href=\"https://tehnet.ir/b2b/\">فرم پیش‌فاکتور سازمانی</a> استفاده کنید.</p>",
+    "after": "<p class=\"wp-block-paragraph\">اگر زمان پشتیبانی فعلی برای تجهیزات شما کافی نیست، در <a href=\"https://tehnet.ir/services/?tn_service_context=network-setup#service-request\">درخواست بررسی شبکه</a> بنویسید کدام تجهیزات باید در قطعی برق روشن بمانند. استعلام UPS و تجهیزات شبکه از <a href=\"https://tehnet.ir/b2b/\">فرم پیش‌فاکتور سازمانی</a> ثبت می‌شود.</p>"
+  },
+  "checks": {
+    "oneOld": true,
+    "oneNew": true,
+    "exactInverse": true,
+    "allHrefsUnchanged": true,
+    "calculationUnchanged": true,
+    "noInputOrAutofill": true
+  },
+  "release_gate": [
+    "Confirm exact editable block on authorized staging and record native revision/rollback.",
+    "Verify existing review and equipment destinations, mobile RTL and layout; don't submit production forms or auto-transfer tool inputs.",
+    "Obtain scoped release approval following PR and CI."
+  ]
+}
