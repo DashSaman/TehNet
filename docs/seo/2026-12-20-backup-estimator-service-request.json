@@ -16,5 +16,19 @@
   },
   "scope": "Replace only the backup estimator secondary link and its visible label. Preserve estimator script, retention/max recovery guidance and no-real-file warning, primary server CTA, prices, templates and forms.",
   "gate": "Resolve the shortcode/widget owner by matching this exact anchor and surrounding help on authorized staging; reconcile with other p773 packages one editor at a time; test mobile, destination and no-save rollback. No form submission or production change.",
-  "rollback": "After active source and baseline export, apply exact inverse only to this CTA."
+  "rollback": "After active source and baseline export, apply exact inverse only to this CTA.",
+  "privacyRegression": {
+    "observedPublicExample": "۱٬۸۷۲ GiB",
+    "promise": "محاسبه در مرورگر شما انجام می‌شود. هیچ‌یک از اعداد برای سایت ارسال نمی‌شود.",
+    "candidateHrefKeys": [
+      "tn_service_context"
+    ],
+    "fixtureChecks": {
+      "onlyTopicParam": true,
+      "manualHandoffPreserved": true,
+      "examplePreserved": true,
+      "privacyCopyPreserved": true
+    },
+    "stagingStillRequired": "At 375px and desktop, enter synthetic distinct figures, verify no request carries those figures while typing or opening the CTA, destination selects server-scoping and textarea does not contain calculator values. Do not send a form. Re-run the 500 GiB + 14×20 GiB, two-copy, 20% growth example."
+  }
 }
