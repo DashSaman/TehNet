@@ -1,5 +1,5 @@
 {
-  "status": "read-only live asset verification; no deployed, staging or browser-fixture pass",
+  "status": "partially fulfilled in current public source; narrow remaining change to shortcode labels; no Dot deploy",
   "page": "https://tehnet.ir/lab/subnet-calculator/",
   "wpId": 781,
   "shortcode": "[tn_subnet_calc]",
@@ -17,5 +17,18 @@
     "titleBefore": "خصوصی/عمومی",
     "titleAfter": "عضویت در بازه‌های خصوصی RFC 1918"
   },
-  "releaseGuard": "Resolve installed shortcode-rendering source in the authorized stage and compare its output before modification. Do not edit the page body to remove strings that do not originate there. Apply the two label changes in their actual source with the UI+copy patch, leaving core and CSS unchanged. The separate worked example can be inserted once after the shortcode. Confirm 320/390px, copy sample from stage only, dual-theme readability, case matrix and rollback before release. Browser fixture not run; local Chromium launcher did not have its binary."
+  "releaseGuard": "Do not replay the older JavaScript patch. The active UI and copy wording already describe RFC 1918 membership. In authorized staging reconcile the actual shortcode renderer, changing only the output heading and inaccurate help to the knownCandidates titleAfter/helpAfter; do not edit the page body, UI script, core or CSS. Check 320/390px readability, clipboard, private versus loopback/documentation inputs and rollback. Internal is_public alias was observed, but is not used by the active subnet UI for this display; it is outside this scope.",
+  "currentPublicEvidence": {
+    "checkedAt": "2026-12-20T15:01:00Z (cycle)",
+    "pageStatus": 200,
+    "uiStatus": 200,
+    "ui": "/wp-content/mu-plugins/tn-calculators/tn-calculators-ui.js?ver=1797764997",
+    "checks": {
+      "old_heading": true,
+      "old_help": true,
+      "visible_ui_neutral": true,
+      "clipboard_neutral": true
+    },
+    "browserClipboard": "not independently executed"
+  }
 }
