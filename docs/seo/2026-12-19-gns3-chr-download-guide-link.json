@@ -1,5 +1,5 @@
 {
-  "status": "OFFLINE_VERIFIED_NOT_PUBLISHED",
+  "status": "superseded_do_not_replay",
   "url": "https://tehnet.ir/lab/gns3-mikrotik/",
   "page": 76,
   "observed_modified": "2026-12-04T04:34:56",
@@ -10,5 +10,15 @@
     "after": "<li>تصویر RouterOS (CHR) را دانلود کنید.</li>"
   },
   "testsPassed": 8,
-  "scope": "Only the existing third list step. No version, license, URL or heading changes; no installer executed. Validate in actual staging/mobile and obtain scope approval before publication."
+  "scope": "Only the existing third list step. No version, license, URL or heading changes; no installer executed. Validate in actual staging/mobile and obtain scope approval before publication.",
+  "currentEvidence": {
+    "cycleTehran": "2026-12-20 22:01",
+    "checks": {
+      "exactStep": true,
+      "oldAbsent": true,
+      "reciprocal": true,
+      "bothHttp200": true
+    },
+    "note": "The step and reciprocal guide link are already present. No Dot production change or execution of the installer; authorship unverified."
+  }
 }
