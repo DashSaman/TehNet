@@ -1,6 +1,6 @@
 {
   "date": "2026-12-20",
-  "status": "candidate only; reconcile same-page PR102 and staging before release; no form submission",
+  "status": "superseded_do_not_replay",
   "page": {
     "url": "https://tehnet.ir/b2b/",
     "id": 194,
@@ -18,5 +18,12 @@
     "pr102CopyNotIdentical": true,
     "listStructureUnchanged": true,
     "noPriceChange": true
+  },
+  "disposition_evidence": {
+    "date": "2026-12-20",
+    "previous_status": "candidate only; reconcile same-page PR102 and staging before release; no form submission",
+    "public_url": "https://tehnet.ir/b2b/",
+    "reason": "Exact 90-meter example and unit clarification already public.",
+    "production_change_by_dot": false
   }
 }
