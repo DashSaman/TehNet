@@ -1,0 +1,98 @@
+{
+  "date": "2026-12-20",
+  "status": "Scoped changes verified on public HTTPS after WordPress write. Preserve later changes; never replay a stale patch.",
+  "notes": "Exact public content snippets; reverse only after matching current saved field and obtaining a current backup. Public response 200, preserved H1/canonical, checked links. No rank or sales claim. Form delivery not tested.",
+  "changes": [
+    {
+      "agent": 33,
+      "domain": "tehnet.ir",
+      "id": 33,
+      "path": "/services/network-setup-tehran/",
+      "old": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+      "new": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+      "field": "content",
+      "rollback": {
+        "expected": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+        "restore": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>"
+      }
+    },
+    {
+      "agent": 39,
+      "domain": "tehnet.ir",
+      "id": 207,
+      "path": "/lab/voice-network-checklist/",
+      "old": "<a href=\"https://mytel.one/services/\">خدمات تخصصی MyTel</a>",
+      "new": "<a href=\"https://mytel.one/call-center/\">راه‌اندازی مرکز تماس مایتل</a>",
+      "field": "content",
+      "rollback": {
+        "expected": "<a href=\"https://mytel.one/call-center/\">راه‌اندازی مرکز تماس مایتل</a>",
+        "restore": "<a href=\"https://mytel.one/services/\">خدمات تخصصی MyTel</a>"
+      }
+    },
+    {
+      "agent": 43,
+      "domain": "tehnet.ir",
+      "id": 40,
+      "path": "/learn/mikrotik/mtcna/",
+      "old": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید.</p>",
+      "new": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید. اگر برای تمرین روتر فیزیکی ندارید، <a href=\"/routeros-chr-download-guide/\">راهنمای انتخاب فایل CHR برای روتر مجازی</a> را پیش از ساخت لاب بخوانید.</p>",
+      "field": "content",
+      "rollback": {
+        "expected": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید. اگر برای تمرین روتر فیزیکی ندارید، <a href=\"/routeros-chr-download-guide/\">راهنمای انتخاب فایل CHR برای روتر مجازی</a> را پیش از ساخت لاب بخوانید.</p>",
+        "restore": "<p><a href=\"https://www.youtube.com/watch?v=OgypQcQS3FA\">ویدیوی نصب GNS3 VM و ساخت روتر مجازی میکروتیک</a> و <a href=\"/lab/gns3-mikrotik/\">راهنمای نوشتاری GNS3</a> دو منبع جدا هستند. روش‌ها و نسخه‌های قدیمی ویدیو را با مستندات فعلی سازنده تطبیق دهید و فقط از نرم‌افزار و مجوز معتبر استفاده کنید.</p>"
+      }
+    },
+    {
+      "agent": 47,
+      "domain": "tehnet.ir",
+      "id": 383,
+      "path": "/voip-registered-one-way-audio/",
+      "old": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است.</p>",
+      "new": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است. اگر تماس بین داخلی‌ها صدای دوطرفه دارد اما مشکل فقط روی خطوط بیرونیِ مرکز تلفن ایزابل دیده می‌شود، از مدیر مرکز تلفن بخواهید مسیر بین سامانه و ارائه‌دهنده را هم بررسی کند. برای این مرحله، <a href=\"https://mytel.one/one-way-audio-issabel/\">راهنمای عیب‌یابی صدای یک‌طرفه در ایزابل</a> را ببینید. این تفاوت، سرنخ است و علت را قطعی نمی‌کند.</p>",
+      "field": "content",
+      "rollback": {
+        "expected": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است. اگر تماس بین داخلی‌ها صدای دوطرفه دارد اما مشکل فقط روی خطوط بیرونیِ مرکز تلفن ایزابل دیده می‌شود، از مدیر مرکز تلفن بخواهید مسیر بین سامانه و ارائه‌دهنده را هم بررسی کند. برای این مرحله، <a href=\"https://mytel.one/one-way-audio-issabel/\">راهنمای عیب‌یابی صدای یک‌طرفه در ایزابل</a> را ببینید. این تفاوت، سرنخ است و علت را قطعی نمی‌کند.</p>",
+        "restore": "<p>تماس داخلی و تماس بین دو شبکه را مقایسه کنید تا راحت‌تر پیدا کنید بستهٔ صدا در کدام بخش راه نرسیده است.</p>"
+      }
+    },
+    {
+      "agent": 48,
+      "domain": "tehnet.ir",
+      "id": 391,
+      "path": "/fileserver-network-vs-storage-performance/",
+      "old": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+      "new": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+      "field": "content",
+      "rollback": {
+        "expected": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در",
+        "restore": "نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، نتیجهٔ دو آزمون و ساعت مقایسه را در"
+      }
+    },
+    {
+      "agent": 50,
+      "domain": "tehnet.ir",
+      "id": 31,
+      "path": "/services/network-support-tehran/",
+      "old": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/\">راهنمای پشتیبان‌گیری و Safe Mode</a>",
+      "new": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/#winbox-real-lab\">آموزش تصویری پشتیبان‌گیری و بازگرداندن تغییر در WinBox</a>",
+      "field": "content",
+      "rollback": {
+        "expected": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/#winbox-real-lab\">آموزش تصویری پشتیبان‌گیری و بازگرداندن تغییر در WinBox</a>",
+        "restore": "<a href=\"/learn/mikrotik/mtcna/routeros-winbox/\">راهنمای پشتیبان‌گیری و Safe Mode</a>"
+      }
+    },
+    {
+      "agent": 54,
+      "domain": "tehnet.ir",
+      "id": 312,
+      "path": "/office-internet-first-fifteen-minutes/",
+      "old": "<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->",
+      "new": "<!-- wp:paragraph -->\n<p>اگر بعد از ثبت وضعیت هنوز اینترنت قطع است، <a href=\"/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->",
+      "field": "content",
+      "rollback": {
+        "expected": "<!-- wp:paragraph -->\n<p>اگر بعد از ثبت وضعیت هنوز اینترنت قطع است، <a href=\"/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->",
+        "restore": "<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-support-contract-guide/\">راهنمای هزینه و قرارداد پشتیبانی</a></p>\n<!-- /wp:paragraph -->"
+      }
+    }
+  ]
+}
