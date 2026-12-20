@@ -1,0 +1,88 @@
+{
+  "date": "2026-12-20",
+  "status": "READ_ONLY_AUDIT_AND_OFFLINE_FIXTURE",
+  "observed": [
+    {
+      "url": "https://tehnet.ir/software/",
+      "path": "/software/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "title": "آرشیو نرم‌افزار تهران نتورک"
+    },
+    {
+      "url": "https://tehnet.ir/software/offline/",
+      "path": "/software/offline/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "title": "نصب آفلاین لینوکس | تهران نتورک"
+    },
+    {
+      "url": "https://tehnet.ir/software/offline/sources/",
+      "path": "/software/offline/sources/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "title": "انتخاب منبع نصب آفلاین | تهران نتورک"
+    }
+  ],
+  "scope": "Exactly these explicit paths; historical HANDOFF documents the root software preview was released with indexing disabled; current live HTML provides evidence for descendants. Do not remove noindex or generalize policy to other URLs.",
+  "monitoring": "Keep availability alerts. Three exact 200 + noindex,nofollow cases belong in known-exclusion review, not the commercial unexpected-noindex queue. Any HTTP failure or directive drift still merits investigation.",
+  "rollback": "Remove this fixture from the future monitor integration if adopted; no monitor or website settings altered.",
+  "tests": [
+    {
+      "path": "/software/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "expected": "known-exclusion-monitor-http",
+      "actual": "known-exclusion-monitor-http"
+    },
+    {
+      "path": "/software/offline/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "expected": "known-exclusion-monitor-http",
+      "actual": "known-exclusion-monitor-http"
+    },
+    {
+      "path": "/software/offline/sources/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "expected": "known-exclusion-monitor-http",
+      "actual": "known-exclusion-monitor-http"
+    },
+    {
+      "path": "/software/",
+      "http": 502,
+      "robots": "noindex,nofollow",
+      "expected": "check-availability",
+      "actual": "check-availability"
+    },
+    {
+      "path": "/software/offline/",
+      "http": 404,
+      "robots": "noindex,nofollow",
+      "expected": "check-availability",
+      "actual": "check-availability"
+    },
+    {
+      "path": "/software/offline/sources/",
+      "http": 200,
+      "robots": "index,follow",
+      "expected": "review-directive-drift-no-write",
+      "actual": "review-directive-drift-no-write"
+    },
+    {
+      "path": "/software-other/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "expected": "standard-triage",
+      "actual": "standard-triage"
+    },
+    {
+      "path": "/services/network-support-tehran/",
+      "http": 200,
+      "robots": "noindex,nofollow",
+      "expected": "standard-triage",
+      "actual": "standard-triage"
+    }
+  ]
+}
