@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-20",
+  "page": "https://tehnet.ir/interbranch-link-decision/",
+  "wp_post": 341,
+  "modified": "2026-12-06T17:05:54",
+  "status": "offline_verified_not_deployed",
+  "reason": "The existing estimate CTA leads to generic network setup; the guide already renders a contextual service link, so do not add another service link.",
+  "target": "content.raw",
+  "before": "<a href=\"/services/?tn_service_context=network-setup#service-request\">درخواست برآورد اتصال دو شعبه</a>",
+  "after": "<a href=\"/services/?tn_service_context=wifi-branch-scoping#service-request\">درخواست برآورد اتصال دو شعبه</a>",
+  "rollback": {
+    "before": "<a href=\"/services/?tn_service_context=wifi-branch-scoping#service-request\">درخواست برآورد اتصال دو شعبه</a>",
+    "after": "<a href=\"/services/?tn_service_context=network-setup#service-request\">درخواست برآورد اتصال دو شعبه</a>"
+  },
+  "verified": {
+    "offline_checks": 10,
+    "existing_contextual_link_preserved": true,
+    "form_get_http": 200,
+    "selected": "Wi-Fi سازمانی و ارتباط شعب",
+    "form_submitted": false
+  },
+  "release_gate": [
+    "Confirm exact source and public form/selection in authorized staging; do not overwrite the generated related section.",
+    "Test on mobile, preserve other routes including fault intake, capture rollback, PR/CI, obtain scoped approval before production."
+  ]
+}
