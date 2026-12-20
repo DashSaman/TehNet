@@ -1,0 +1,19 @@
+{
+  "status": "prepared_not_published",
+  "post_id": 773,
+  "slug": "server-virtualization",
+  "public_modified": "2026-12-16T03:44:10",
+  "evidence": "Public rendered WordPress REST; active editor source, mobile and rollback in staging still required.",
+  "search_exact": "نمونهٔ فرضی: «فایل‌سرور ۲۵ کاربر دارد. انتقال فقط جمعه ممکن است و قبل از جابه‌جایی باید بازیابی یک فایل آزمایش شود.»</p>",
+  "replace_exact": "نمونهٔ فرضی: «فایل‌سرور ۲۵ کاربر دارد. انتقال فقط جمعه ممکن است و قبل از جابه‌جایی باید بازیابی یک فایل آزمایش شود.» اگر حذف فایل دیر مشخص می‌شود، بنویسید نسخهٔ سالمِ مربوط به چه زمانی را لازم دارید؛ مثلاً ۱۰ روز قبل. این نیاز جدا از مدت توقف بررسی می‌شود و به معنی تعهد نگهداری ۱۰روزه نیست.</p>",
+  "offline_controls": {
+    "single": true,
+    "rollback": true,
+    "modified": true,
+    "links": true,
+    "specialized_preserved": true,
+    "one_heading_set": true
+  },
+  "rollback": "Restore only exact old fragment after validating editor source.",
+  "caution": "No form submission, price, retention promise, or policy changed."
+}
