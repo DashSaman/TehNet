@@ -1,0 +1,20 @@
+{
+  "status": "prepared_not_published",
+  "post_id": 773,
+  "page": "https://tehnet.ir/services/server-virtualization/#backup-capacity",
+  "checkedAtCycleTehran": "2026-12-20 20:31",
+  "before": "<a href=\"https://tehnet.ir/services/#service-request\">درخواست بررسی زیرساخت</a>",
+  "after": "<a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی ظرفیت پشتیبان</a>",
+  "checks": {
+    "unique": true,
+    "expectedContext": true,
+    "exactInverse": true,
+    "primaryRoutePreserved": true,
+    "destinationAnchor": true,
+    "destinationSelected": true,
+    "noPublishedFormSubmission": true
+  },
+  "scope": "Replace only the backup estimator secondary link and its visible label. Preserve estimator script, retention/max recovery guidance and no-real-file warning, primary server CTA, prices, templates and forms.",
+  "gate": "Resolve the shortcode/widget owner by matching this exact anchor and surrounding help on authorized staging; reconcile with other p773 packages one editor at a time; test mobile, destination and no-save rollback. No form submission or production change.",
+  "rollback": "After active source and baseline export, apply exact inverse only to this CTA."
+}
