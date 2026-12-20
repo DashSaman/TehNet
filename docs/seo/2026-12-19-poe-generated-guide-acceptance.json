@@ -1,11 +1,11 @@
 {
   "owner": 779,
   "target": "https://tehnet.ir/lab/poe-budget-calculator/",
-  "state": "Rendered output verified, installed PHP source location not verified; not deployable",
+  "state": "superseded_do_not_replay",
   "record": "WordPress content contains [tn_poe_budget]; live section data-tn-tool=poe contains current advice. Observed JavaScript assets do not prove which server-side template produced this paragraph.",
   "before": "مصرف واقعی هر دستگاه معمولاً از سقف کلاس کمتر است؛ اگر دیتاشیت دستگاه توان واقعی را اعلام کرده، همان را به‌جای سقف کلاس در «توان سفارشی» وارد کنید.",
   "after": "اگر فقط مصرف خودِ دستگاه را از دیتاشیت دارید، سقف کلاس PoE را نگه دارید. برای «توان سفارشی» از توان تخصیص‌یافته یا رزروشده از سمت پورت سوئیچ استفاده کنید، نه صرفاً وات مصرفیِ دستگاه.",
-  "releaseGate": "Locate exact installed PHP generator, then reconcile both text edits in staging. No changes to calculator math, formula text, or power class numbers; preserve current assets and reconcile earlier route additions.",
+  "releaseGate": "No deployment: current generator and page give the advice correctly. Keep existing core, CSS, example and UPS estimation link.",
   "rollback": "Exact inverse in the original generator and prior editable page paragraph, with DOM and form regression.",
   "checks": {
     "oneRenderedMatch": true,
@@ -13,5 +13,17 @@
     "exactRenderedRollback": true,
     "formAndInputsSame": true,
     "coreAndUiUntouched": true
+  },
+  "currentEvidence": {
+    "cycleTehran": "2026-12-20 19:31",
+    "publicHttp": 200,
+    "checks": {
+      "oldAbsent": true,
+      "exactNewGenerator": true,
+      "independentPageGuidance": true,
+      "separateUpsLink": true,
+      "example": true
+    },
+    "boundary": "Current HTML only; no new runtime test, attribution or production write."
   }
 }
