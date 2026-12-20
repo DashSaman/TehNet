@@ -1,20 +1,36 @@
 {
-  "status": "OFFLINE_VERIFIED_NOT_DEPLOYED",
+  "status": "CURRENT_RENDERED_RECONCILIATION_NOT_DEPLOYED",
   "page": "/services/network-setup-tehran/",
   "post": 33,
-  "modified": "2026-12-07T04:33:10",
-  "field": "content.raw",
-  "before": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
-  "after": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+  "modified": "2026-12-20T14:26:28",
+  "field": "content.rendered preview only; current authenticated raw/renderer unverified",
+  "before": "<p class=\"tn-server-restore-intake wp-block-paragraph\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+  "after": "<p class=\"tn-server-restore-intake wp-block-paragraph\">پیش از ثبت درخواست، <a href=\"/services/server-virtualization/\">دامنهٔ خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
   "rollback": {
-    "before": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
-    "after": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>"
+    "before": "<p class=\"tn-server-restore-intake wp-block-paragraph\">پیش از ثبت درخواست، <a href=\"/services/server-virtualization/\">دامنهٔ خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+    "after": "<p class=\"tn-server-restore-intake wp-block-paragraph\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>"
   },
-  "checks": 8,
-  "note": "The old PR99 full body may overwrite live routes; use this one current-source change only. Existing form CTA remains.",
+  "checks": {
+    "exact": true,
+    "rollback": true,
+    "not_duplicate": true,
+    "request_unchanged": true,
+    "example_preserved": true,
+    "server_target": true,
+    "no_new_form_or_schema": true,
+    "eight_rollback_preview": true
+  },
+  "note": "Current dependency example, form anchor, pricing language preserved. Do not replay older full body; restore exact current editable fragment in Staging only after source check.",
   "stages": [
     "WordPress staging exact scope, active renderer and source modification guard",
     "Desktop/mobile + light/dark; verify target and intact business inquiry routes",
     "Export original content and use exact inverses; PR/CI and scope approval before production"
-  ]
+  ],
+  "prior_raw_evidence": {
+    "modified": "2026-12-07T04:33:10",
+    "before": "<p class=\"tn-server-restore-intake\"><a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+    "after": "<p class=\"tn-server-restore-intake\">برای دیدن دامنهٔ خدمت و معیار تحویل، <a href=\"/services/server-virtualization/\">راهنمای خدمات سرور و مجازی‌سازی</a> را ببینید. <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a>",
+    "commit": "659301570a062af785f39486983c98287ee7cd0e",
+    "instruction": "Historical exact match, do not replay without reading active current edit source."
+  }
 }
