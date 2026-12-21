@@ -1,0 +1,19 @@
+{
+  "postId": 832,
+  "slug": "office-new-internet-acceptance-three-tests",
+  "observedModified": "2026-12-16T03:45:42",
+  "destination": "https://tehnet.ir/services/branch-connectivity/",
+  "before": "برای تغییر برنامه‌ریزی‌شده، <a href=\"https://tehnet.ir/services/network-setup-tehran/\">راهنمای اجرای شبکه و معیارهای تحویل</a> را ببینید.",
+  "after": "برای تغییر برنامه‌ریزی‌شده، <a href=\"https://tehnet.ir/services/network-setup-tehran/\">راهنمای اجرای شبکه و معیارهای تحویل</a> را ببینید. اگر پس از تغییر اینترنت، مسیر بین شعب باید بازطراحی شود، <a href=\"https://tehnet.ir/services/branch-connectivity/\">راهنمای طراحی ارتباط شعب</a> را ببینید.",
+  "offlineChecks": [
+    true,
+    true,
+    true,
+    true,
+    true,
+    true
+  ],
+  "status": "Not staged or published",
+  "rollback": "Restore only the original excerpt and verify original links.",
+  "gate": "Verify editable source, same revision, mobile and desktop preview, rollback and release authorization."
+}
