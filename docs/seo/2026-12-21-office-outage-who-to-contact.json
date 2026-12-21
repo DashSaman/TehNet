@@ -1,0 +1,25 @@
+{
+  "date": "2026-12-21",
+  "status": "offline_verified_not_deployed",
+  "url": "https://tehnet.ir/office-internet-first-fifteen-minutes/",
+  "post": 312,
+  "before": "<p class=\"wp-block-paragraph\">اگر بعد از ثبت وضعیت هنوز اینترنت قطع است، <a href=\"https://tehnet.ir/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>",
+  "after": "<p class=\"wp-block-paragraph\">اگر سرویس‌های داخل دفتر روی دستگاه کابلی و وای‌فای کار می‌کنند ولی هر دو اینترنت ندارند، زمان شروع و محدودهٔ اثر را برای بررسی به اپراتور اینترنت گزارش دهید؛ این نشانه به‌تنهایی علت را ثابت نمی‌کند. اگر سرویس‌های داخل دفتر هم قطع‌اند یا هنوز منشأ قطعی روشن نیست، <a href=\"https://tehnet.ir/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>",
+  "rollback": {
+    "before": "<p class=\"wp-block-paragraph\">اگر سرویس‌های داخل دفتر روی دستگاه کابلی و وای‌فای کار می‌کنند ولی هر دو اینترنت ندارند، زمان شروع و محدودهٔ اثر را برای بررسی به اپراتور اینترنت گزارش دهید؛ این نشانه به‌تنهایی علت را ثابت نمی‌کند. اگر سرویس‌های داخل دفتر هم قطع‌اند یا هنوز منشأ قطعی روشن نیست، <a href=\"https://tehnet.ir/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>",
+    "after": "<p class=\"wp-block-paragraph\">اگر بعد از ثبت وضعیت هنوز اینترنت قطع است، <a href=\"https://tehnet.ir/remote-network-support-vs-onsite/\">ببینید چه زمانی پشتیبانی از راه دور ممکن است و چه زمانی بازدید لازم است</a>.</p>"
+  },
+  "check": {
+    "oneBefore": true,
+    "oneAfter": true,
+    "exactInverse": true,
+    "unchangedLinks": true,
+    "unchangedHeadings": true,
+    "keepsDiagnosticUncertainty": true
+  },
+  "release_gate": [
+    "Confirm native block/revision and coordination with any active staging work.",
+    "Inspect mobile and unchanged links, no support request or outage simulation in production.",
+    "Scoped release approval required."
+  ]
+}
