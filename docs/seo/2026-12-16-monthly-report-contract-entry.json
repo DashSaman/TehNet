@@ -30,5 +30,28 @@
       "relativeAndAbsoluteResolveSame": true
     },
     "warning": "context=view rendered output is evidence, not the source to write. At staging match real editable block and exact snippet in context=edit, then run original release gate. Hold production."
+  },
+  "liveReconciliation": {
+    "checkedAt": "2026-12-21 23:01 Asia/Tehran",
+    "status": "TARGET_LIVE_SOURCE_CTA_STILL_OLD",
+    "guide": {
+      "url": "https://tehnet.ir/network-support-contract-guide/",
+      "matchingLiveLinks": 2,
+      "bothTarget": "/services/?tn_service_context=support-contract#service-request"
+    },
+    "publicForm": {
+      "contractSelected": "support-contract",
+      "contractLabel": "برآورد قرارداد پشتیبانی ماهانه شبکه",
+      "faultSelected": "network-support",
+      "faultLabel": "عیب‌یابی و پشتیبانی شبکه",
+      "anchor": "service-request",
+      "submitted": false
+    },
+    "monthlyReport": {
+      "id": 372,
+      "modified": "2026-12-07T13:01:24",
+      "existingLink": "/services/?tn_service_context=network-support#service-request"
+    },
+    "decision": "Do not replay the older PR106 form or guide fixture merely to create a route now visible live. Reconcile active PHP separately; backend receipt persistence is not verified. Only the already prepared post372 CTA is still a candidate after scoped staging, backup and approval."
   }
 }
