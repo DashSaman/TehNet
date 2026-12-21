@@ -1,10 +1,10 @@
 {
   "status": "prepared_offline_hold_unpublished",
   "targetPage": "https://tehnet.ir/monthly-network-report-nontechnical-manager/",
-  "reason": "The call to action says the report should be part of a contract, but the live form preselects fault troubleshooting. The new route has no contract option yet.",
+  "reason": "Public contract and fault choices are now distinct. This older article still takes the user asking for a monthly-support estimate to fault intake.",
   "before": "<a href=\"https://tehnet.ir/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
   "after": "<a href=\"https://tehnet.ir/services/?tn_service_context=support-contract#service-request\">استعلام قرارداد پشتیبانی ماهانه</a>",
-  "activation": "Only after authorized first release of PR106 and observed public support-contract option selected under exactly one service-request anchor; reconfirm network-support still preselects incident troubleshooting. Obtain separate scoped approval for this page and snapshot raw editable WordPress source. Never submit production forms.",
+  "activation": "Do not replay PR106. Confirm exact current editable revision and a restorable backup, a permitted release path with browser testing on mobile and desktop, and specific permission for this article. Inspect the live destination post-release without submitting forms. Never edit form code, other articles, or index settings.",
   "rollback": "Save exact old link in current editable block before replacing only a one-time match. Swap new to old on rollback and verify other links unaffected.",
   "checks": {
     "nowBlocked": true,
@@ -53,5 +53,24 @@
       "existingLink": "/services/?tn_service_context=network-support#service-request"
     },
     "decision": "Do not replay the older PR106 form or guide fixture merely to create a route now visible live. Reconcile active PHP separately; backend receipt persistence is not verified. Only the already prepared post372 CTA is still a candidate after scoped staging, backup and approval."
+  },
+  "exactEditableSourceTest": {
+    "postId": 372,
+    "verifiedModified": "2026-12-07T13:01:24",
+    "source": "Authenticated WordPress context=edit, raw Gutenberg body; applied in memory only. Full article body not committed.",
+    "before": "<a href=\"/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
+    "after": "<a href=\"/services/?tn_service_context=support-contract#service-request\">استعلام قرارداد پشتیبانی ماهانه</a>",
+    "checks": {
+      "applyExactOnce": true,
+      "byteExactUndo": true,
+      "repeatRejected": true,
+      "duplicateSourceRejected": true,
+      "missingSourceRejected": true,
+      "allOtherContentUnchanged": true,
+      "sameRouteAndFragment": true,
+      "separateIntent": true
+    },
+    "environment": "offline source test, not staging nor production",
+    "status": "WAITING_FOR_SCOPED_APPROVAL_AND_VERIFIED_RELEASE_PATH"
   }
 }
