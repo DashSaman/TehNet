@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-21",
+  "target": "https://tehnet.ir/read-cable-certification-report/",
+  "wpPostId": 288,
+  "observedModified": "2026-12-04T08:32:27",
+  "before": "شرح مسئله و مدارک پاک‌سازی‌شده را از <a href=\"/services/#service-request\">فرم درخواست خدمات</a> مطرح کنید.",
+  "after": "در <a href=\"/services/#service-request\">فرم درخواست خدمات</a> بنویسید چند پریز بررسی شده، چند مورد مردود است و نوع آزمون چه بوده. اگر فایل گزارش دارید، فقط وجودش را ذکر کنید و فایل یا اطلاعات محرمانه را در فرم نفرستید.",
+  "checks": {
+    "singleMatch": true,
+    "rollback": true,
+    "sameLinks": true,
+    "noStandaloneClaim": true,
+    "sameHeadings": true
+  },
+  "nativeForm": "شناسهٔ مقصد یکتا؛ فرم زنده بدون فیلد بارگذاری؛ بدون ارسال آزمایشی.",
+  "publish": "NOT_DEPLOYED. Apply only to exact matching block in approved staging; preserve service-form handler, scope and all links; inspect 375/1280 and light/dark before rollout; rollback exact paragraph sentence.",
+  "measurement": "پس از انتشار، کلیک‌های جست‌وجو برای صفحه/عبارت گزارش تست فلوک و تعداد استعلام‌های مرتبط با اجرای شبکه، نه کلیک دکمه به‌عنوان فروش."
+}
