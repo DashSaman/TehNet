@@ -1,5 +1,5 @@
 {
-  "status": "published_wordpress_exact_readback_public_fresh_verified_canonical_cache_pending",
+  "status": "published_wordpress_exact_readback_canonical_verified",
   "targetPage": "https://tehnet.ir/monthly-network-report-nontechnical-manager/",
   "reason": "Public contract and fault choices are now distinct. This older article still takes the user asking for a monthly-support estimate to fault intake.",
   "before": "<a href=\"https://tehnet.ir/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
@@ -88,7 +88,15 @@
       "fragment": "#service-request",
       "normalCanonicalStillCachedAtCheck": true,
       "cachePurge": false,
-      "formsSubmitted": 0
+      "formsSubmitted": 0,
+      "canonicalConfirmed": {
+        "checkedAt": "2026-12-22 00:01 Asia/Tehran cycle",
+        "normalURLNoQuery": true,
+        "wordpressFrontendHTML": true,
+        "independentBrowserClicked": true,
+        "destinationValue": "support-contract",
+        "noCachePurge": true
+      }
     },
     "rollback": "Use a current drift check before swapping only the new anchor back to the old one; revision 771 independently matched the complete original post body before release. Do not replay or roll back automatic changes elsewhere."
   }
