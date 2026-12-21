@@ -2,7 +2,7 @@
   "date": "2026-12-21",
   "target": "https://tehnet.ir/read-cable-certification-report/",
   "wpPostId": 288,
-  "observedModified": "2026-12-04T08:32:27",
+  "observedModified": "2026-12-21T22:08:33",
   "before": "شرح مسئله و مدارک پاک‌سازی‌شده را از <a href=\"/services/#service-request\">فرم درخواست خدمات</a> مطرح کنید.",
   "after": "در <a href=\"/services/#service-request\">فرم درخواست خدمات</a> بنویسید چند پریز بررسی شده، چند مورد مردود است و نوع آزمون چه بوده. اگر فایل گزارش دارید، فقط وجودش را ذکر کنید و فایل یا اطلاعات محرمانه را در فرم نفرستید.",
   "checks": {
@@ -24,5 +24,23 @@
     "limit": "فرم خدمات عمومی است. رسید یا عنوان درخواست به‌تنهایی انتساب به مقالهٔ فلوک را ثابت نمی‌کند. اگر ثبت واقعی منبع ندارد، منبع نامعلوم است.",
     "rule": "ثبت موفق، سرنخ واجد شرایط و فروش نهایی را جدا بشمارید؛ کلیک یا بازشدن فرم، سرنخ نیست. ادغام فقط با شناسهٔ خصوصی موجود و پس از حذف تکرار. دادهٔ مشتری و آمار خصوصی در مخزن ثبت نشود.",
     "test": "رسید مسیر مشترک ≠ انتساب کنترل؛ فرم بدون رسید ≠ ثبت؛ رسید تکراری ≠ دو سرنخ؛ پذیرش بدون قرارداد/خرید ≠ مشتری. هیچ تگ یا کد Production اضافه نشد."
+  },
+  "rebase": {
+    "checkedAt": "2026-12-22 01:31 Asia/Tehran",
+    "previousObservedModified": "2026-12-04T08:32:27",
+    "currentSource": "Authenticated WordPress raw content is published; its modified stamp matches article's public sitemap lastmod, 2026-12-21T22:08:33+03:30.",
+    "checks": {
+      "id": true,
+      "publishedSource": true,
+      "once": true,
+      "notApplied": true,
+      "onceAfter": true,
+      "exactBack": true,
+      "sameLinks": true,
+      "sameHeadings": true,
+      "noNewMarkup": true
+    },
+    "appliedTo": "Read-only copy only. Exact reverse substitution matched the complete current body. No staging, production, form, or indexing write.",
+    "related": "Public canonical posts sitemap has the exact URL once. Do not duplicate its existing link from the cable cost guide or resubmit the sitemap merely because discovery is incomplete."
   }
 }
