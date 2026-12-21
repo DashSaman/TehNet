@@ -23,5 +23,10 @@
     "Scoped release approval required."
   ],
   "change": "Consolidated single paragraph: keep ISP diagnostic boundary and explainer, add existing fault intake route. Do not replay older paragraph independently.",
-  "observedModified": "2026-12-20T15:39:25"
+  "observedModified": "2026-12-20T15:39:25",
+  "destination_readback": {
+    "date": "2026-12-21",
+    "result": "Public deep URL opened service body; heading and tracking-number submit control present. Exact #service-request appears once in page 8 rendered HTML.",
+    "limitation": "No form submitted. Does not verify dynamic prefill, ticket create, private staging or publication."
+  }
 }
