@@ -1,5 +1,5 @@
 {
-  "status": "prepared_offline_hold_unpublished",
+  "status": "published_wordpress_exact_readback_public_fresh_verified_canonical_cache_pending",
   "targetPage": "https://tehnet.ir/monthly-network-report-nontechnical-manager/",
   "reason": "Public contract and fault choices are now distinct. This older article still takes the user asking for a monthly-support estimate to fault intake.",
   "before": "<a href=\"https://tehnet.ir/services/?tn_service_context=network-support#service-request\">درخواست برآورد پشتیبانی شبکه</a>",
@@ -7,7 +7,7 @@
   "activation": "Do not replay PR106. Confirm exact current editable revision and a restorable backup, a permitted release path with browser testing on mobile and desktop, and specific permission for this article. Inspect the live destination post-release without submitting forms. Never edit form code, other articles, or index settings.",
   "rollback": "Save exact old link in current editable block before replacing only a one-time match. Swap new to old on rollback and verify other links unaffected.",
   "checks": {
-    "nowBlocked": true,
+    "nowBlocked": false,
     "onlyOneAnchor": true,
     "faultPreservationRequired": true,
     "verifiedPositive": true,
@@ -72,5 +72,24 @@
     },
     "environment": "offline source test, not staging nor production",
     "status": "WAITING_FOR_SCOPED_APPROVAL_AND_VERIFIED_RELEASE_PATH"
+  },
+  "productionReceipt": {
+    "modified": "2026-12-21T23:43:42+03:30",
+    "verified": true,
+    "wordPressPost": 372,
+    "backupRevision": 771,
+    "scope": "One anchor label and target only; exact authenticated full body readback matched the planned replacement with no other changes.",
+    "publicCheck": {
+      "freshVariantTestedAtWidths": [
+        375,
+        1280
+      ],
+      "clickSelected": "support-contract",
+      "fragment": "#service-request",
+      "normalCanonicalStillCachedAtCheck": true,
+      "cachePurge": false,
+      "formsSubmitted": 0
+    },
+    "rollback": "Use a current drift check before swapping only the new anchor back to the old one; revision 771 independently matched the complete original post body before release. Do not replay or roll back automatic changes elsewhere."
   }
 }
