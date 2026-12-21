@@ -1,0 +1,23 @@
+{
+  "target": "https://tehnet.ir/dhcp-relay-two-subnets-lab/",
+  "postId": 327,
+  "observedModified": "2026-12-01T18:45:42",
+  "section": "چطور بفهمیم درست کار می‌کند؟",
+  "before": "<p class=\"wp-block-paragraph\">نتیجه‌ای که انتظار داریم دریافت دو آدرس از DHCP با دروازهٔ شبکههای متفاوت و خروجی قابل تکرار در هر دو زیرشبکه است. نتیجه‌های آزمون اجرایی را پس از آزمایش از دستگاه و سرور جمع کنید.</p>",
+  "after": "<p class=\"wp-block-paragraph\"><strong>نمونهٔ فرضی برای لابراتوار:</strong> کلاینت شبکهٔ اول باید آدرسی از 192.0.2.100 تا 192.0.2.119 و دروازهٔ 192.0.2.1 بگیرد. کلاینت شبکهٔ دوم باید آدرسی از 198.51.100.100 تا 198.51.100.119 و دروازهٔ 198.51.100.1 بگیرد. روی هر کلاینت، آدرس و دروازه را یادداشت کنید و با اجارهٔ ثبت‌شده در سرور تطبیق دهید. دریافت یک آدرس به‌تنهایی کافی نیست: اگر دروازه یا محدوده اشتباه است، آزمون قبول نشده است. این آدرس‌ها فقط برای مثال‌اند و نتیجهٔ آزمایش واقعی گزارش نشده است.</p>",
+  "checks": {
+    "oneOriginal": true,
+    "rollbackExact": true,
+    "hrefsUnchanged": true,
+    "valid24Ranges": true,
+    "distinct24": true,
+    "pointsOutNotRun": true
+  },
+  "references": [
+    "https://www.rfc-editor.org/rfc/rfc5737.html",
+    "https://www.rfc-editor.org/rfc/rfc2131.html"
+  ],
+  "status": "Offline copy and arithmetic tested. No network lab or WordPress changes.",
+  "releaseGate": "Match one editable source paragraph and live revision; capture original and preview on staging. Do not change router settings or simulate production requests.",
+  "rollback": "Restore the original paragraph only and compare all links."
+}
