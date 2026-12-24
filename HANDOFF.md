@@ -1214,3 +1214,9 @@ NEXT — ریتست bare لینک دو post 344/362 بعد از propagation؛ UR
 **کش خوشه قبلی تکمیل شد:** recheck عادی مقاله‌های 344 و 362 اکنون هرکدام دقیقاً یک لینک جدید دارند؛ ۵/۵ لینک محتوایی مرحله قبل bare live تأیید شد.
 
 NEXT — ریتست bare wp-sitemap-posts-post-1.xml بعد از propagation برای ID909، بدون انتشار مجدد. بررسی GSC مجاز برای ایندکس واقعی و روند ورودی/تعامل ۳ URL تازه با داده معتبر؛ تصویر شاخص و layout موبایل را بازبینی کن.
+
+
+## 2026-12-25 — موج چهارم، راهنمای خرید NAS یا فایل‌سرور Windows
+**PUBLISHED_AND_PUBLIC_HTTP_VERIFIED / FRESH_SITEMAP_PASS_BARE_CACHE_PENDING** — [NAS یا فایل‌سرور ویندوز برای شرکت؟ راهنمای خرید، ظرفیت و تحویل ذخیره‌سازی](https://tehnet.ir/nas-vs-windows-file-server-buying-guide/) (ID912، 970 کلمه، دسته آموزش شبکه ID18، ۲ جدول و نمونه محاسبه 5.5TB، ۷ لینک داخلی، ۴ منبع رسمی). شکاف مستقل all-status و 114+43 URL؛ slug قبلی 404. [payload پیش از انتشار](seo/2026-12-25-nas-file-server-buying-draft-payload.json) commit `292b1fe7766a858d5c4aa4589ce84d2af139e219`، [رسید و سورس نهایی](seo/2026-12-25-nas-file-server-buying-publication-receipt.fa.md) commit `f6bd34eb75bd986e66aec4b6f10c4dc232451a1c`. WPWriter draft→publish و exact title/body/excerpt؛ HTTP200 bare و fresh، canonical خود، بدون noindex/nofollow، یک H1 DOM، meta description صحیح، OG/ALT فارسی، دو تصویر توضیحی مولد رایگان IDs913/915 هر دو HTTP200؛ با ۲ سهمیهٔ باقی‌مانده اعلامی مصرف شدند (۰ تصویر آزاد بر اساس اعلام ابزار). Fresh sitemap 115 و URL جدید یک‌بار؛ bare 114 و هنوز فاقد 912 (cache). **موج سوم ID909 اکنون در bare sitemap دقیقاً یک‌بار تأیید شد.** No global purge، code/theme/settings، GSC، خرید یا تغییر URLهای قبلی. Google actual index/rank/traffic و visual review موبایل/دسکتاپ هنوز تأیید نشده.
+
+NEXT — ریتست bare sitemap بعد از propagation برای ID912؛ تکرار انتشار ممنوع. بررسی visual و شاخص‌های واقعی Google/AI/lead با دادهٔ معتبر در کار مجاز جداگانه، بدون ادعای ایندکس یا رتبه تضمینی.
