@@ -1,0 +1,23 @@
+.tn-buyer-cost { box-sizing:border-box; max-width:100%; min-width:0; border:1px solid currentColor; border-radius:12px; padding:clamp(12px,3vw,24px); margin-block:1.5rem; direction:rtl; text-align:start; line-height:1.8; }
+.tn-buyer-cost *, .tn-buyer-cost *::before, .tn-buyer-cost *::after { box-sizing:border-box; }
+.tn-buyer-cost [hidden] { display:none !important; }
+.tn-buyer-cost p, .tn-buyer-cost legend, .tn-buyer-cost label, .tn-buyer-cost output { overflow-wrap:anywhere; }
+.tn-buyer-cost .tn-cost-grid { display:grid; gap:1rem; grid-template-columns:repeat(2,minmax(0,1fr)); margin-block:1rem; }
+.tn-buyer-cost .tn-cost-grid--tco { grid-template-columns:repeat(3,minmax(0,1fr)); }
+.tn-buyer-cost fieldset { display:grid; gap:.75rem; min-width:0; margin:0; padding:12px; border:1px solid currentColor; border-radius:8px; }
+.tn-buyer-cost legend { font-weight:700; padding-inline:4px; max-width:100%; }
+.tn-buyer-cost label:not(.tn-cost-check) { display:grid; gap:4px; min-width:0; }
+.tn-buyer-cost .tn-cost-unit { max-width:30rem; margin-block:12px; }
+.tn-buyer-cost input:not([type=checkbox]), .tn-buyer-cost select { display:block; font:inherit; width:100%; min-width:0; min-height:44px; margin:0; padding:8px 10px; border:1px solid currentColor; border-radius:5px; background:Canvas; color:CanvasText; }
+.tn-buyer-cost input:not([type=checkbox]) { text-align:end; direction:ltr; }
+.tn-buyer-cost input[aria-invalid=true] { border:2px solid #bd321f; }
+.tn-buyer-cost .tn-cost-check { display:flex; align-items:flex-start; gap:.5rem; min-height:44px; }
+.tn-buyer-cost .tn-cost-check input { flex:none; margin-block-start:.45em; width:20px; height:20px; }
+.tn-buyer-cost output { font-weight:700; unicode-bidi:isolate; display:inline; }
+.tn-buyer-cost a { text-decoration:underline; text-underline-offset:.2em; }
+.tn-buyer-cost .tn-cost-result { padding:12px; border:1px solid currentColor; border-radius:8px; font-weight:600; }
+.tn-buyer-cost .tn-cost-error:not(:empty) { font-weight:700; border-inline-start:4px solid #bd321f; padding-inline-start:10px; }
+.tn-buyer-cost button { font:inherit; min-height:44px; max-width:100%; padding:8px 16px; border:1px solid currentColor; border-radius:5px; background:ButtonFace; color:ButtonText; cursor:pointer; }
+.tn-buyer-cost :is(input,select,button,a):focus-visible { outline:3px solid Highlight; outline-offset:3px; }
+@media (max-width:760px) { .tn-buyer-cost .tn-cost-grid--tco { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media (max-width:520px) { .tn-buyer-cost .tn-cost-grid, .tn-buyer-cost .tn-cost-grid--tco { grid-template-columns:minmax(0,1fr); } }
