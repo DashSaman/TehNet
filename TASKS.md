@@ -1321,3 +1321,10 @@ NEXT: تمرین immutable با baseline جاری0.2.1، snapshot خصوصی pre
 
 - [x] تشخیص شکاف هدف مستقل، محتوای تازه، انتشار، و QA هر دو مقاله.
 - [ ] بررسی crawl/index واقعی Google و روند impressions/clicks/lead مسیرها با دادهٔ معتبر؛ گزارش محدودیت دسترسی بدون ادعای ایندکس.
+
+
+## 2026-12-25 — تقویت ۵ لینک محتوایی ورودی برای دو مقالهٔ تازه
+**PASS_STORED_AND_FRESH_PUBLIC / BARE_CACHE_PARTIAL**. از مقالات [بازدید شبکه 396](https://tehnet.ir/network-site-survey-deliverables/) و [RSSI/SNR 344](https://tehnet.ir/wifi-rssi-snr-channel-congestion/) به [وای‌فای انبار 897](https://tehnet.ir/warehouse-wifi-barcode-scanner-site-survey/) دو لینک متنی و از [خطای سوئیچ 365](https://tehnet.ir/switch-crc-discard-link-flap/)، [VLAN مدیریت 316](https://tehnet.ir/switch-management-vlan-cutover/) و [برچسب‌گذاری پورت 362](https://tehnet.ir/patch-panel-switch-port-labeling/) به [تعویض سوئیچ 900](https://tehnet.ir/network-switch-replacement-cutover-checklist/) سه لینک متنی ایجاد شد. برای هر source فقط یک پاراگراف Gutenberg به جای درج بی‌ربط/گلوبال؛ متن قبلی، عنوان، URL، excerpt، publish و media بدون تغییر. [قبل/بعد دقیق](seo/2026-12-25-contextual-cluster-links-before-after.json) commit `58b3b74bd73bcfe15dc63382823babd91d66fa82` و [رسید QA](seo/2026-12-25-contextual-cluster-links-receipt.fa.md) commit `1807bcd38902ffbd65b499046c009319ab60ca75`. WPWriter readback ۵/۵ exact؛ کل ۷ URL HTTP200/self-canonical/بدون noindex و sitemap عادی/تازه 113 URL هر هفت یک مرتبه. ۵/۵ لینک fresh HTML و REST درست، ۳/۵ bare درست، 344/362 هنوز کش عادی با متن قبلی؛ no global purge. هیچ پست تازه، هزینه، code/config/permission/SEO global یا title edit در این مرحله. Actual Google indexing/ranking/traffic و موبایل visually هنوز تأیید نشده.
+
+- [x] پنج مسیر ورودی مرتبط با بدنهٔ دقیق و QA تازه افزوده شد.
+- [ ] ریتست bare دو post 344/362 و دادهٔ واقعی crawl/index/organic/conversion در GSC/Analytics.
