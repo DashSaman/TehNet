@@ -1,0 +1,7 @@
+# Tehran Network public-site follow-up — 2026-12-24
+
+- Published Persian privacy notice on the existing privacy page. Both canonical /privacy-policy/ and legacy page link load the same public page HTTP 200. Registration notice localized and ordinary /tn-account/ public output links to the correct page. Original draft rollback snapshot preserved privately. No test accounts, quotes or actual form submissions.
+- Prior four editorial/CTA updates are now visible from ordinary canonical URLs without cache-busting, HTTP 200. No additional cache/settings mutation was necessary.
+- The empty former default post category is absent from the current sitemap index and all its listed child maps. The four linked current child XML endpoints parse successfully (posts, pages, products, product categories). Private operational account/cart/checkout paths are absent in checked child maps. The eliminated taxonomy map's direct old URL is 404 but no longer referenced by the index; no redirect/producer change.
+- Six verified product-category corrections documented separately. No price, SKU, stock, image or inquiry workflow modifications.
+- Retention periods and external processor identities require internal owner/configuration review. No claims of legal compliance, unlimited retention, or processor exclusivity. Search Console recrawl still pending; queue acceptance does not guarantee inclusion/ranking. No unnecessary duplicate search submission.
