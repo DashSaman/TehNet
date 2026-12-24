@@ -1,0 +1,74 @@
+<section class="tn-buyer-cost" dir="rtl" lang="fa" data-tn-cost>
+  <h2>محاسبه و مقایسه هزینه شبکه</h2>
+  <p>مبلغ‌ها را از پیش‌فاکتور یا برآورد خود وارد کنید؛ نرخ بازار یا قیمت تهران نتورک در این ابزار درج نشده است. واحد پول همه گزینه‌ها باید یکسان باشد. مبلغ نامشخص را خالی بگذارید؛ تنها رقم ۰ به معنی بدون هزینه است.</p>
+  <p>اطلاعات واردشده فقط در مرورگر محاسبه می‌شود؛ ابزار هیچ مبلغی را ارسال یا ذخیره نمی‌کند.</p>
+  <noscript><p>برای محاسبه تعاملی JavaScript لازم است. <a href="/cabling-proposal-apples-to-apples/#cabling-offers-comparison-sheet">جدول دستی مقایسه پیشنهادها</a> و <a href="/network-support-contract-guide/#inhouse-outsourced-hybrid-cost">جدول دستی هزینه پشتیبانی</a> بدون JavaScript در دسترس‌اند.</p></noscript>
+  <div data-controls hidden>
+    <label class="tn-cost-unit">واحد همه مبالغ (تغییر واحد مبلغ‌ها را پاک می‌کند)
+      <select data-unit><option value="toman">تومان</option><option value="rial">ریال</option></select>
+    </label>
+    <label class="tn-cost-unit">نوع مقایسه
+      <select data-mode><option value="quote">دو پیش‌فاکتور پروژه (A و B)</option><option value="tco">سه مدل پشتیبانی (TCO)</option></select>
+    </label>
+    <div data-panel="quote">
+      <h3>مقایسه دو پیش‌فاکتور اجرای شبکه</h3>
+      <p>قبل از مقایسه، تعداد نقاط، متراژ، مدل تجهیزات، تست و معیار تحویل را هم‌سطح کنید. برای هر ردیف مبلغ کل همان ردیف را وارد کنید؛ نه نرخ واحد. مالیات یا تخفیف را فقط در صورتی وارد کنید که در سایر ردیف‌ها حساب نشده باشد. مبالغ نهایی پس از تخفیف را به همان ردیف مرتبط وارد کنید.</p>
+      <div class="tn-cost-grid tn-cost-grid--quote">
+        <fieldset data-option="A">
+          <legend>پیشنهاد A</legend>
+          <label>تجهیزات و مصالح<input data-field="materials" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>اجرت اجرا<input data-field="labor" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>تست، تحویل و مستندات<input data-field="testing" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>سایر هزینه‌ها و مالیات<input data-field="other" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <p>جمع: <output data-total>—</output></p>
+        </fieldset>
+        <fieldset data-option="B">
+          <legend>پیشنهاد B</legend>
+          <label>تجهیزات و مصالح<input data-field="materials" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>اجرت اجرا<input data-field="labor" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>تست، تحویل و مستندات<input data-field="testing" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>سایر هزینه‌ها و مالیات<input data-field="other" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <p>جمع: <output data-total>—</output></p>
+        </fieldset>
+      </div>
+      <label class="tn-cost-check"><input type="checkbox" data-equivalent> دامنه کار، اقلام، تست و معیار تحویل دو پیشنهاد را هم‌سطح کرده‌ام.</label>
+      <p><a href="/cabling-proposal-apples-to-apples/#cabling-offers-comparison-sheet">جدول هم‌سطح‌کردن پیش‌فاکتورها</a></p>
+      <p class="tn-cost-result" data-verdict role="status" aria-live="polite">برای مشاهده جمع‌ها همه ردیف‌ها را تکمیل کنید.</p>
+    </div>
+    <div data-panel="tco" hidden>
+      <h3>مقایسه هزینه کل مالکیت پشتیبانی شبکه (TCO)</h3>
+      <p>مدت مقایسه را یکسان بگیرید. هزینه‌های ماهانه مثل حقوق یا قرارداد و هزینه‌های یک‌باره مثل راه‌اندازی، آموزش و ابزار را فقط یک بار در ردیف مربوط حساب کنید. مبلغ مورد انتظار سایر هزینه‌ها در کل دوره (برای مثال بازدیدهای جداگانه یا توقف تخمینی) را خودتان وارد کنید؛ هیچ نرخ یا خسارتی فرض نمی‌شود.</p>
+      <label class="tn-cost-unit">مدت مقایسه به ماه (۱ تا ۱۲۰)<input data-months inputmode="numeric" autocomplete="off" maxlength="3" type="text"></label>
+      <div class="tn-cost-grid tn-cost-grid--tco">
+        <fieldset data-option="inhouse">
+          <legend>تیم داخلی</legend>
+          <label>هزینه یک‌باره<input data-field="setup" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>هزینه ماهانه<input data-field="monthly" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>سایر هزینه‌های کل دوره<input data-field="extra" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <p>جمع دوره: <output data-total>—</output></p>
+        </fieldset>
+        <fieldset data-option="outsourced">
+          <legend>برون‌سپاری</legend>
+          <label>هزینه یک‌باره<input data-field="setup" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>هزینه ماهانه<input data-field="monthly" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>سایر هزینه‌های کل دوره<input data-field="extra" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <p>جمع دوره: <output data-total>—</output></p>
+        </fieldset>
+        <fieldset data-option="hybrid">
+          <legend>مدل ترکیبی</legend>
+          <label>هزینه یک‌باره<input data-field="setup" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>هزینه ماهانه<input data-field="monthly" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <label>سایر هزینه‌های کل دوره<input data-field="extra" inputmode="numeric" autocomplete="off" maxlength="24" type="text"></label>
+          <p>جمع دوره: <output data-total>—</output></p>
+        </fieldset>
+      </div>
+      <label class="tn-cost-check"><input type="checkbox" data-equivalent> پوشش خدمت، ساعات پاسخگویی و مسئولیت‌ها را برای مدل‌ها هم‌سطح کرده‌ام.</label>
+      <p><a href="/network-support-contract-guide/#inhouse-outsourced-hybrid-cost">راهنمای محاسبه TCO و شروط قرارداد</a></p>
+      <p class="tn-cost-result" data-verdict role="status" aria-live="polite">برای مشاهده جمع‌ها همه ردیف‌ها را تکمیل کنید.</p>
+    </div>
+    <p data-input-error role="status" aria-live="polite" class="tn-cost-error"></p>
+    <button type="button" data-reset>پاک کردن مبالغ</button>
+    <p>ارزان‌ترین مبلغ لزوماً بهترین انتخاب نیست. کیفیت، ریسک قطعی، گارانتی، تعهد پاسخگویی، دامنه کار و معیار پذیرش را جداگانه بررسی کنید. محاسبه نتیجه رسمی استعلام یا تضمین قیمت نیست.</p>
+    <p><a href="/network-project-quote-intake-evidence/#network-project-rfq-template">آماده‌سازی درخواست استعلام پروژه</a> · <a href="/services/network-support-tehran/">درخواست بررسی پشتیبانی شبکه</a></p>
+  </div>
+</section>
