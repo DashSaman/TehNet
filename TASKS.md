@@ -1314,3 +1314,10 @@ The broader growth mission continues separately on `feat/tehnet-mytel-seo-202610
 VERIFIED_LOCAL_NATIVE_CHECKER_NOT_DEPLOYED:۱۷TLS200؛ چهار service با Article نامتناسب. RED واقعی۷/۷۴ و GREEN۷۴، اپراتور۲۳PASS/۱SKIP از۲۴، checkerبومی۱۸ بدونDBwrite. metadata0.2.2 فقط یک فایل/هفتguard و scope جدید؛ manifest/checker قدیمی حفظ. یادداشت/متن/عنوان/URL/noindex/فروشگاه/MyTel تغییر نکرده‌اند. رسید service-metadata-role-draft.json و طرح2026-11-01-service-metadata-role.md.
 
 NEXT: تمرین immutable با baseline جاری0.2.1، snapshot خصوصی preview0.2.0، browser1440/375/no-JS، backup/checksum/tamper/repeat/rollback و restore دقیق؛ سپس CI/ادغام عادی/backup و drift تازهٔ تولید و پذیرش عمومی. ID29 برای جلوگیری از هاب هم‌نیت بازنویسی نشده است. انتشارهای پذیرفته‌شده/recovery قبلی را بازپخش نکن؛ writerها serial و قفل‌دار. rotationUNKNOWN/historyNEEDS_APPROVAL/refmapSTALE/originUNDETERMINED، منعforce-push و گزارش LIVE_NOT_FINAL تا۰۸:۰۰ پابرجا.
+
+
+## 2026-12-25 — انتشار تأییدشدهٔ خوشهٔ Wi-Fi انبار و تعویض سوئیچ
+**PUBLISHED_AND_PUBLIC_HTTP_VERIFIED** — درخواست صریح کاربر برای انتشار امروز: [طراحی و عیب‌یابی وای‌فای انبار و بارکدخوان](https://tehnet.ir/warehouse-wifi-barcode-scanner-site-survey/) (post 897، 748 کلمه، یک جدول) و [چک‌لیست تعویض سوئیچ شبکه شرکت](https://tehnet.ir/network-switch-replacement-cutover-checklist/) (post 900، 846 کلمه، دو جدول). [سورس دقیق و رسید آزمون](seo/2026-12-25-warehouse-wifi-switch-cutover-publication.fa.md)؛ commit `0583374038dc5950e10cba7917740836a5acdca2`. WPWriter با تطابق دقیق بدنه/چکیده، HTTP200 هر دو، self-canonical، بدون noindex/nofollow، یک H1 قابل مشاهده، meta description، OG image، CTA و منابع مستقل؛ بازبینی مرورگر دسکتاپ: H1 قابل مشاهده، بدون overflow افقی و ۱/۲ جدول. sitemap عادی HTTP200 اکنون 113 پست و هر URL یک‌بار؛ ایندکس واقعی Google یا رتبه/ورودی/AI citation هنوز تأیید نشده. فقط همان دو پست و سه تصویر توضیحی مولد رایگان ایجاد شدند؛ کد، theme/plugin، تنظیم سراسری و مسیرهای قبلی بدون تغییر.
+
+- [x] تشخیص شکاف هدف مستقل، محتوای تازه، انتشار، و QA هر دو مقاله.
+- [ ] بررسی crawl/index واقعی Google و روند impressions/clicks/lead مسیرها با دادهٔ معتبر؛ گزارش محدودیت دسترسی بدون ادعای ایندکس.
