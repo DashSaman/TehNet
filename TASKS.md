@@ -1328,3 +1328,12 @@ NEXT: تمرین immutable با baseline جاری0.2.1، snapshot خصوصی pre
 
 - [x] پنج مسیر ورودی مرتبط با بدنهٔ دقیق و QA تازه افزوده شد.
 - [ ] ریتست bare دو post 344/362 و دادهٔ واقعی crawl/index/organic/conversion در GSC/Analytics.
+
+
+## 2026-12-25 — راهنمای خرید/تحویل رک شبکه، PDU، UPS و تهویه؛ موج سوم انتشار
+**PUBLISHED_AND_PUBLIC_HTTP_VERIFIED / FRESH_SITEMAP_PASS_BARE_CACHE_PENDING**. [نصب و رک‌آرایی شبکه شرکت؛ چک‌لیست تحویل رک، PDU، UPS و تهویه](https://tehnet.ir/network-rack-installation-acceptance-checklist/) (post 909، 691 کلمه، دسته آموزش شبکه ID18، ۲ جدول و ۷ لینک داخلی مرتبط، CTA و سه منبع رسمی). شکاف مستقل all-status و 113+43 URL؛ slug قبلی 404، محتوای تازه بدون کپی. [سورس قبل از انتشار](seo/2026-12-25-network-rack-acceptance-draft-payload.json) commit `bf612befd6482e86f5532a344f463dd2da96a2f4` و [رسید QA](seo/2026-12-25-network-rack-acceptance-publication-receipt.fa.md) commit `1abb5ce67df5d8335c958ad01e6fb9e090817726`. WPWriter draft→publish و title/body/excerpt exact، HTTP200 bare و fresh، canonical خود، بدون noindex، یک H1 DOM، دو جدول، meta description صحیح، media 910 JPG توضیحی مولد رایگان با ALT فارسی و OG؛ تصویر HTTP200. Fresh sitemap 114 پست و URL جدید یک مرتبه، bare قدیمی 113 و هنوز فاقد URL (cache). No global purge، cost یا changes to code/theme/settings/prior URLs. Google actual index/rank/traffic و موبایل visually تأیید نشده.
+
+**کش خوشه قبلی تکمیل شد:** recheck عادی مقاله‌های 344 و 362 اکنون هرکدام دقیقاً یک لینک جدید دارند؛ ۵/۵ لینک محتوایی مرحله قبل bare live تأیید شد.
+
+- [x] انتشار و تطابق دقیق source 909 و 5/5 ordinary cluster links.
+- [ ] ریتست ordinary sitemap برای ID909 و actual Google index/metric/lead؛ mobile visual.
