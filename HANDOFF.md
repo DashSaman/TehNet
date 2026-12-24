@@ -1,3 +1,6 @@
+## REVIEW NOTE — 2026-12-24: کاندیدای ابزار مقایسه هزینه خرید و پشتیبانی (فقط این شاخه)
+**REVIEW_CANDIDATE_NOT_DEPLOYED** — [رسید و گیت‌های پذیرش](docs/seo/2026-12-24-buyer-cost-calculator-review.fa.md). چهار فایل مستقل MU، محتوای draft پیشنهادی و آزمون‌های مدل/markup/Chromium/native آماده‌اند. ۳۷ assertion مدل و قرارداد markup و syntax JS قبول؛ Chromium و PHP/WP staging اجرا نشده‌اند چون runtime محلی کامل نیست. مسیر پیشنهادی هنوز در production وجود ندارد؛ لینک زنده، انتشار، merge دسته‌ای و بازپخش تغییرات قبلی انجام نشود. اقدام بعدی: آزمون native + مرورگر با theme در preview مستقل و سپس تنها release scoped با rollback؛ این یادداشت وضعیت CURRENT پایین را تغییر نمی‌دهد.
+
 ## CURRENT — 2026-11-08؛ PR94 نسخهٔ دوم: خدمات و مقالات آماده، انتشار ممنوع تا تأیید
 **VERIFIED_STAGING_NOT_DEPLOYED**. [گزارش نهایی](seo/commercial-decision-2026-11-08-v2/report.fa.md)، [رسید](seo/commercial-decision-2026-11-08-v2/verification.json)، [صف کامل](content/commercial-decision-2026-11-08-v2/action-board.json)، [قبل/بعد](content/commercial-decision-2026-11-08-v2/before-after.json). سورس `ec7eb0a0f44305f3064ae7666106a0f4e4031c05`، [cloud42503696771](https://github.com/DashSaman/TehNet/actions/runs/42503696771) پذیرفته شد؛ ادامهٔ پایین این CURRENT سابقه است.
 
