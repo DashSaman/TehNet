@@ -1344,3 +1344,10 @@ NEXT: تمرین immutable با baseline جاری0.2.1، snapshot خصوصی pre
 
 - [x] انتشار و تطابق source ID912، media، HTTP و fresh sitemap؛ ریتست ordinary sitemap ID909.
 - [ ] ریتست ordinary sitemap ID912 و actual Google index/metric/lead و mobile visual.
+
+
+## 2026-12-25 — Morning operational editorial continuation / نوبت صبح
+**PASS_STORED_AND_FRESH / ORDINARY_NEW_ANCHOR_PENDING**. Ordinary https://tehnet.ir/wp-sitemap-posts-post-1.xml now includes 912 NAS guide (earlier pending cache resolved). One free exact patch of published post366 https://tehnet.ir/nas-outage-network-or-storage/ adds a useful decision step and contextual link to https://tehnet.ir/nas-vs-windows-file-server-buying-guide/. 211→252 saved words; authenticated raw readback equals exact planned full after; only one intended paragraph replaced. Independent public REST shows exact anchor once; rendered markup differs in formatting from raw, not claimed normalized exact. Ordinary initial exact new anchor absent, fresh ?morning-qa=20261225 present once; both source/target HTTP200 canonical self, one raw H1, no noindex/X-Robots-Tag and source+target in ordinary XML. No cache purge requested; do not replay, only ordinary verification after propagation. Backup [before/after](seo/2026-12-25-morning-nas-guide-contextual-link-before-after.json) commit 9a009c0b46d553383fcb067347b14f478a238274 and [verification](seo/2026-12-25-morning-nas-guide-contextual-link-receipt.json) commit cee1741b6cacfd55a3ef529c3aa74517f77c7ffb. No new post, changes to metadata/theme/forms/permissions/price, purchase, or native index request. Actual indexing/rank/lead and visual mobile QA not confirmed. Next: recheck normal anchor, verify actual indexing under permitted native quota, avoid unrelated production gates.
+
+- [x] ID912 ordinary sitemap visibility and post366 single exact free patch + authenticated/fresh QA.
+- [ ] Verify ordinary new anchor without re-save; native index and mobile QA.
