@@ -1,0 +1,397 @@
+{
+  "date": "2026-12-25",
+  "requested": 20,
+  "scope": "Owner-requested 20 additional distinct organic growth items for Tehran Network; 3 new source-backed original article bodies, 17 targeted copy modules for existing URLs. All OFFLINE PREPARED, not live publications.",
+  "status": "BLOCKED_HOST_HTTP_502",
+  "newPosts": [
+    {
+      "id": "TN01",
+      "slug": "business-fiber-interbuilding-link-acceptance",
+      "title": "اجرای فیبر نوری بین دو ساختمان؛ راهنمای انتخاب مسیر، استعلام تجهیزات و تحویل لینک",
+      "excerpt": "قبل از خرید کابل و ماژول فیبر برای ارتباط دو ساختمان، نقشه مسیر، نوع فیبر، بودجه افت نوری و آزمون تحویل را به زبان قابل استعلام مشخص کنید.",
+      "intent": "اجرا و قیمت فیبر نوری بین ساختمان‌ها و کارخانه؛ فیوژن و تست لینک",
+      "sources": [
+        "https://www.thefoa.org/tech/ref/basic/design.html",
+        "https://www.thefoa.org/tech/guides/INSTL.pdf"
+      ],
+      "content": "<p><strong>برای اتصال دو ساختمان با فیبر نوری، قبل از خرید کابل یا SFP باید مسیر واقعی، محیط نصب، سرعت موردنیاز، نوع فیبر و حداکثر افت قابل قبول را مشخص کنید.</strong> سفارش «چند متر کابل فیبر و دو ماژول» بدون این اطلاعات ممکن است در تحویل، زمان و هزینه اضافه ایجاد کند. این راهنما برای مدیر شبکه، مسئول خرید و کارفرمای پروژه است؛ انتخاب نهایی محصولات باید با مشخصات سازنده و بازدید مسیر تأیید شود.</p>\n<h2>چه زمانی فیبر مناسب است؟</h2><p>برای ارتباطی که از یک ساختمان به ساختمان دیگر می‌رود، طول و وضعیت مسیر، ریسک اختلاف پتانسیل و تداخل الکترومغناطیسی و ظرفیت آینده مهم‌اند. اگر مسیر زمینی، هوایی یا بین فضاهای با شرایط نصب متفاوت است، انتخاب کابل و حفاظت مکانیکی باید بر اساس همان محیط و الزامات پروژه انجام شود. این راهنما جایگزین طراحی عمرانی، تأیید برق، مجوز حفاری یا اجرای ایمن نیست. قبل از خرید، از مجری بخواهید مسیر و نقاط پایان را روی نقشه مشخص کند. اگر پروژه فقط بین دو رک در یک ساختمان است، ابتدا <a href=\"https://tehnet.ir/cat6-fiber-dac-between-racks/\">مقایسه کابل مسی، فیبر و DAC بین رک‌ها</a> را ببینید.</p>\n<h2>چه اطلاعاتی در استعلام ثبت کنیم؟</h2><table><thead><tr><th>پارامتر</th><th>پاسخ لازم از مجری</th><th>دلیل</th></tr></thead><tbody><tr><td>مسیر و طول</td><td>طول اندازه‌گیری‌شده، نقاط ورود و خروج، مسیر رزرو و شرایط محیط</td><td>برآورد کابل و اجرا</td></tr><tr><td>ظرفیت</td><td>سرعت فعلی، رشد پیش‌بینی‌شده و پورت موجود</td><td>انتخاب ماژول و سوئیچ سازگار</td></tr><tr><td>نوع فیبر</td><td>رده کابل، نوع مد، تعداد تار، کانکتور و استاندارد سازگار</td><td>تطابق تجهیزات دو سر</td></tr><tr><td>پایان‌بندی</td><td>پنل، پچ‌کورد، اتصال، برچسب و حفاظت</td><td>سرویس و توسعه آسان</td></tr><tr><td>تحویل</td><td>گزارش پیوستگی، افت درج و در صورت نیاز OTDR، آزمون سرویس</td><td>اثبات کیفیت فراتر از روشن بودن لینک</td></tr></tbody></table>\n<p>برای انتخاب Single-mode یا Multi-mode صرفاً به متراژ اسمی کابل تکیه نکنید. نوع ماژول، طول موج، نرخ داده، رده فیبر و محدودیت سازنده باید با هم تطبیق داشته باشند. در پروژه ترکیبی، فهرست تجهیزات در هر دو سمت را بخواهید؛ یک ماژول یا پچ‌کورد ناسازگار می‌تواند کل لینک را بلااستفاده کند. <a href=\"https://tehnet.ir/sfp-fiber-link-compatibility/\">چک‌لیست سازگاری SFP و فیبر</a> نیز برای بررسی تجهیزات به کار می‌آید.</p>\n<h2>مثال آموزشی بودجه افت نوری</h2><p>بودجه توان نوری بیان می‌کند تجهیز با چه میزان افت میان فرستنده و گیرنده امکان کار دارد. برای مثال فرض کنید طبق دیتاشیت واقعی دو تجهیز، بودجه نوری مجاز ۸ دسی‌بل و حاشیه مصوب پروژه ۲ دسی‌بل باشد؛ حداکثر افت طراحی برای مسیر ۶ دسی‌بل است. اگر افت برآوردی همه قسمت‌های مسیر (کابل، کانکتورها و اتصال‌ها) ۳٫۲ دسی‌بل و افت درج اندازه‌گیری‌شده پس از نصب ۳٫۹ دسی‌بل باشد، از این حد طراحی عبور نکرده است. این اعداد فقط برای توضیح روش‌اند؛ برای هر محصول باید بودجه، حساسیت و حد بیشینه توان دریافتی واقعی و استاندارد آزمون کنترل شود. صرفاً داشتن حاشیه مثبت به معنی قبولی کامل نصب نیست.</p>\n<table><thead><tr><th>نمونه محاسبه</th><th>عدد فرضی</th></tr></thead><tbody><tr><td>بودجه مجاز تجهیزات</td><td>۸ dB</td></tr><tr><td>حاشیه طراحی</td><td>۲ dB</td></tr><tr><td>حد افت طراحی</td><td>۶ dB</td></tr><tr><td>افت اندازه‌گیری</td><td>۳٫۹ dB</td></tr><tr><td>اختلاف تا حد طراحی</td><td>۲٫۱ dB</td></tr></tbody></table>\n<h2>تحویل پروژه فقط با روشن شدن چراغ لینک کامل نمی‌شود</h2><ol><li>نقشه مسیر نهایی، شماره و مقصد تارها و برچسب پنل‌ها تحویل شود؛ تارهای رزرو نیز مشخص باشند.</li><li>تطابق نوع کانکتور، رده فیبر، ماژول و طول موج مستند شود و آزمون توسط فرد صلاحیت‌دار انجام گیرد. اتصال فعال نوری را با چشم بررسی نکنید.</li><li>گزارش آزمون افت درج با منبع و توان‌سنج مناسب، طول موج و روش مرجع توافق‌شده ارائه شود؛ نتیجه با سقف طراحی مقایسه شود.</li><li>اگر در قرارداد OTDR لازم است، فایل خروجی و تفسیر رخدادها تحویل شود. OTDR برای مکان‌یابی رخداد و بررسی مسیر مفید است اما به‌تنهایی جای اندازه‌گیری افت درج توافق‌شده را نمی‌گیرد.</li><li>آزمون سرویس (سرعت و خطا در مسیر مشخص، VLANهای مجاز، ارتباط برنامه‌های موردنیاز و مانیتورینگ) در زمان هماهنگ انجام شود. قبل از آزمون ظرفیت روی شبکه فعال، محدوده و زمان تست را تعیین کنید.</li></ol>\n<h2>چطور پیشنهاد قیمت‌ها را مقایسه کنیم؟</h2><p>قیمت کابل متری را جدا از هزینه مسیر، آماده‌سازی، پایان‌بندی، اتصال، تجهیزات دو سر، آزمون و مستندسازی ببینید. دو پیش‌فاکتور تنها زمانی قابل مقایسه‌اند که دامنه و معیار پذیرش یکسانی داشته باشند. هزینه مسیرهای دشوار، قطعات رزرو و خدمات پس از نصب نیز باید صریح باشد. برای پروژه بزرگ‌تر، <a href=\"https://tehnet.ir/cabling-proposal-apples-to-apples/\">روش مقایسه پیشنهاد کابل‌کشی</a> و <a href=\"https://tehnet.ir/network-site-survey-deliverables/\">مدارک بازدید اولیه شبکه</a> را مطالعه کنید.</p>\n<h2>استعلام و برنامه تحویل</h2><p>برای برآورد و طراحی شبکه در تهران، نقشه ساده دو ساختمان، طول تقریبی، سرعت فعلی و هدف، اطلاعات سوئیچ دو سر و محدودیت توقف سرویس را آماده کنید. <a href=\"https://tehnet.ir/services/network-setup-tehran/\">خدمات راه‌اندازی شبکه تهران نتورک</a> مسیر بررسی پروژه است. اگر فقط سرعت لینک یا قطعی موجود را بررسی می‌کنید، <a href=\"https://tehnet.ir/services/network-support-tehran/\">خدمات پشتیبانی شبکه</a> و <a href=\"https://tehnet.ir/iperf3-lan-speed-test/\">روش آزمون ظرفیت شبکه</a> مفیدند. اطلاعات محرمانه یا رمزها را در فرم عمومی ارسال نکنید.</p>\n<h2>منابع فنی</h2><ul><li><a href=\"https://www.thefoa.org/tech/ref/basic/design.html\">Fiber Optic Association: طراحی و تحلیل افت نوری</a></li><li><a href=\"https://www.thefoa.org/tech/guides/INSTL.pdf\">FOA: راهنمای نصب و آزمون کابل فیبر</a></li></ul>",
+      "status": "offline_draft_pending_live_QA"
+    },
+    {
+      "id": "TN02",
+      "slug": "business-file-server-backup-restore-acceptance",
+      "title": "راه‌اندازی بکاپ سازمانی و تست بازیابی فایل‌سرور؛ چک‌لیست تحویل به مدیر شرکت",
+      "excerpt": "روش تعریف RPO و RTO، نگهداری نسخه مستقل، آزمایش بازیابی فایل‌ها و مجوزها و مقایسه پیشنهادهای بکاپ سازمانی با یک مثال آموزشی.",
+      "intent": "راه‌اندازی بکاپ سازمانی، بازیابی اطلاعات فایل‌سرور، استعلام قرارداد بکاپ",
+      "sources": [
+        "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf"
+      ],
+      "content": "<p><strong>بکاپ سازمانی زمانی قابل اتکا است که یک نسخه موردنیاز را بتوان در محیط کنترل‌شده بازیابی کرد و فایل باز شود، مجوز دسترسی درست باشد و زمان بازیابی ثبت شود.</strong> پیام موفقیت نرم‌افزار به‌تنهایی اثبات نمی‌کند شرکت پس از خرابی یا حذف فایل می‌تواند دوباره کار کند. این چک‌لیست برای طراحی دامنه خدمات، دریافت پیشنهاد و پذیرش پروژه است و هیچ درصد تضمینی برای بازیابی اعلام نمی‌کند.</p>\n<h2>چه داده‌هایی باید در برنامه پشتیبان باشند؟</h2><p>از مالک هر سرویس فهرست دارایی‌ها را دریافت کنید: پوشه مشترک، اطلاعات مالی یا برنامه سازمانی، مجوزهای دسترسی و تنظیمات لازم برای بازگرداندن سرویس. فایل‌های عادی و پایگاه داده یکسان نیستند؛ پشتیبان‌گیری و بازیابی داده برنامه باید با سازنده نرم‌افزار سازگار باشد. فقط یک کپی از پوشه فعال در همان دستگاه به معنی نسخه مستقل نیست. اگر هنوز برای ذخیره‌سازی در حال خرید هستید، <a href=\"https://tehnet.ir/nas-vs-windows-file-server-buying-guide/\">مقایسه NAS و فایل‌سرور ویندوز</a> را هم بخوانید.</p>\n<table><thead><tr><th>مدرک برنامه بکاپ</th><th>اطلاعات لازم</th></tr></thead><tbody><tr><td>مالک و دامنه</td><td>نام نقش سازمانی، پوشه/سرویس، نوع داده، وابستگی</td></tr><tr><td>زمان‌بندی</td><td>زمان مجاز کار، حداکثر فاصله نسخه‌ها، مدت نگهداری</td></tr><tr><td>محل نسخه‌ها</td><td>محل مستقل، محدودیت دسترسی، حفاظت، نسخه خارج از محیط عملیاتی مطابق طرح</td></tr><tr><td>کنترل موفقیت</td><td>هشدار شکست، مالک بررسی، ثبت نسخه و نتیجه آزمون</td></tr><tr><td>سناریوی بازیابی</td><td>یک فایل، پوشه و مجوزها یا سرویس کامل؛ معیار زمان و صحت</td></tr></tbody></table>\n<h2>RPO و RTO را با کسب‌وکار تعریف کنیم</h2><p>RPO مقدار زمانی از داده اخیر است که کسب‌وکار قبول می‌کند در رخداد از دست برود. RTO زمان هدف تا راه‌اندازی مجدد سرویس است. این دو باید قبل از خرید ذخیره‌ساز و نرم‌افزار مشخص شوند، نه پس از وقوع قطعی. مثلاً اگر نسخه سازگار در ۱۰:۰۰ ثبت شده و در ۱۳:۴۵ حذف ناخواسته روی داده زنده رخ دهد، آخرین نقطه بازیابی موجود ۳ ساعت و ۴۵ دقیقه قبل از رخداد است. اگر هدف RPO برابر دو ساعت بوده باشد، این سناریو به هدف نرسیده است. اگر آزمون بازیابی محیط کنترل ۷۰ دقیقه زمان بگیرد و هدف RTO دو ساعت باشد، فقط این سناریوی آزموده‌شده از منظر زمان اولیه در هدف است؛ زمان تشخیص رخداد، تصمیم، انتقال، بررسی و راه‌اندازی کامل نیز باید در تعریف توافقی RTO لحاظ شود.</p>\n<h2>نمونه برآورد اولیه ظرفیت</h2><p>فرض کنید داده پایه ۸۰۰ گیگابایت است و هر روز متوسط ۲۰ گیگابایت تغییر داریم. برای ۱۴ نقطه نسخه روزانه (نسخه پایه و ۱۳ تغییر بعدی)، یک تخمین ساده بدون سربار و بدون فشرده‌سازی ۸۰۰ + ۱۳ × ۲۰ = ۱۰۶۰ گیگابایت است. این محاسبه تنها برای مقایسه و برنامه‌ریزی اولیه است، نه خرید قطعی. نگهداری چند نسخه کامل، تغییر واقعی روزانه، حذف فایل‌ها، سربار، روش نرم‌افزار و فضای رزرو می‌تواند نیاز نهایی را تغییر دهد. برای تخمین زمان انتقال داده نیز <a href=\"https://tehnet.ir/file-transfer-time-calculation/\">محاسبه زمان انتقال فایل</a> را بررسی کنید؛ سرعت انتقال، جای زمان کامل بازیابی و کنترل صحت را نمی‌گیرد.</p>\n<h2>آزمون تحویل در محیط جدا؛ مرحله‌به‌مرحله</h2><ol><li>یک مجموعه فایل آزمایشی بدون اطلاعات محرمانه تعریف کنید: اسناد نماینده، فایل بزرگ، زیرپوشه، حساب آزمون مجاز و غیرمجاز.</li><li>نقطه زمانی نسخه را ثبت کنید. مالک سرویس تعیین کند کدام داده باید برگردد و نتیجه قابل قبول چیست.</li><li>به جای بازنویسی داده تولید، مقصد آزمایشی مجزا تعریف کنید. دسترسی مقصد و شبکه را به حد ضرورت محدود کنید.</li><li>با مسئول مجاز سرویس بازیابی را انجام دهید و زمان شروع، پایان، خطا و وابستگی‌ها را ثبت کنید.</li><li>نمونه فایل را باز کنید، اندازه/هش یا صحت مناسب را کنترل کنید و آزمون مثبت و منفی مجوزها را انجام دهید.</li><li>نتیجه عدم موفقیت را پنهان نکنید؛ اقدام اصلاحی، مسئول و تاریخ آزمون مجدد ثبت شود.</li></ol>\n<table><thead><tr><th>سناریو</th><th>معیار پذیرش توافقی</th><th>رسید</th></tr></thead><tbody><tr><td>فایل حذف‌شده آزمایشی</td><td>نسخه تاریخ مشخص قابل بازشدن است.</td><td>تاریخ نسخه و نتیجه بازکردن</td></tr><tr><td>پوشه و دسترسی</td><td>حساب مجاز دسترسی لازم دارد، غیرمجاز ندارد.</td><td>ماتریس آزمون</td></tr><tr><td>اختلال ذخیره‌سازی</td><td>یک نسخه مستقل با مسیر بازیابی مستند در دسترس است.</td><td>شماره سناریو و زمان آزمون</td></tr><tr><td>شکست عملیات بکاپ</td><td>هشدار به نقش مسئول برسد.</td><td>زمان رخداد و دریافت</td></tr></tbody></table>\n<h2>نسخه مستقل؛ تکمیل‌کننده RAID و Snapshot</h2><p>RAID برای بعضی خرابی‌های دیسک طراحی می‌شود، اما حذف ناخواسته یا تخریب داده را لزوماً برنمی‌گرداند. Snapshot در همان سامانه نیز با نسخه مستقل به یک معنا نیست. طراحی چندلایه، نسخه آفلاین یا جدا از محیط عملیاتی مطابق ریسک، محافظت از داده و آزمون دوره‌ای بازیابی را در نظر بگیرید. دسترسی به مخزن نسخه‌ها را محدود کنید و رمزها و کلیدها را فقط به روش سازمانی مجاز نگهداری کنید. اگر در حال مقایسه ظرفیت دیسک هستید، <a href=\"https://tehnet.ir/raid-capacity-calculation/\">راهنمای محاسبه ظرفیت RAID</a> مفید است.</p>\n<h2>برای استعلام خدمات بکاپ چه بخواهیم؟</h2><p>در پیشنهاد، نرم‌افزار و مجوز، ظرفیت ذخیره، انتقال اولیه، زمان‌بندی، حفاظت نسخه، مانیتورینگ هشدار، آزمون بازیابی و مستندسازی را جدا بخواهید. معلوم باشد آیا هزینه صرفاً نصب است یا آزمون دوره‌ای و پیگیری شکست را هم شامل می‌شود. از فروشنده بخواهید روش سازگاری با برنامه مالی یا پایگاه داده را مستند کند؛ روی سرور تولید آزمایش غیرهماهنگ انجام ندهید. برای بررسی زیرساخت و دامنه پشتیبانی به <a href=\"https://tehnet.ir/services/server-virtualization/\">راه‌اندازی سرور و مجازی‌سازی</a> و <a href=\"https://tehnet.ir/services/network-support-tehran/\">خدمات پشتیبانی شبکه تهران نتورک</a> مراجعه کنید. فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>\n<h2>منبع فنی</h2><p><a href=\"https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf\">راهنمای CISA و MS-ISAC درباره آمادگی و نسخه‌های پشتیبان مستقل و آزمون بازیابی</a>.</p>",
+      "status": "offline_draft_pending_live_QA"
+    },
+    {
+      "id": "TN03",
+      "slug": "business-mikrotik-router-purchase-sizing",
+      "title": "خرید روتر میکروتیک برای شرکت؛ چگونه ظرفیت واقعی، پورت و VPN را قبل از سفارش بسنجیم؟",
+      "excerpt": "راهنمای انتخاب روتر سازمانی بدون تکیه بر تعداد کاربر یا سرعت اسمی پورت؛ کاربرگ ترافیک، فایروال، اتصال شعب و آزمون پذیرش.",
+      "intent": "خرید و انتخاب روتر میکروتیک سازمانی، ظرفیت روتر برای شرکت و شعبه",
+      "sources": [
+        "https://mikrotik.com/product/hex_s_2025",
+        "https://mikrotik.com/product/rbm33g"
+      ],
+      "content": "<p><strong>برای خرید روتر میکروتیک سازمانی، تعداد پورت و سرعت گیگابیتی روی بدنه کافی نیست؛ ظرفیت پردازش مسیریابی با قوانین شبکه، ترافیک هم‌زمان، تونل‌های مجاز و رشد شرکت باید بررسی شود.</strong> تعداد کاربران یک شاخص اولیه است، نه معیار نهایی انتخاب مدل. قبل از درخواست قیمت، نوع اتصال، سرویس و معیار تحویل را ثبت کنید.</p>\n<h2>تفاوت روتر، سوئیچ و اکسس‌پوینت</h2><p>روتر عبور بسته‌ها میان شبکه‌ها و مسیرهای خروجی را مدیریت می‌کند؛ سوئیچ معمولاً اتصال تجهیزات داخل شبکه محلی و AP پوشش وای‌فای را فراهم می‌کند. بعضی محصولات ترکیبی‌اند، اما نباید از تعداد پورت دستگاه نتیجه گرفت که برای همه نقش‌ها ظرفیت لازم را دارد. اگر پروژه شما نیازمند مقایسه روتر مستقل با وای‌فای یکپارچه است، <a href=\"https://tehnet.ir/wired-router-vs-integrated-office-wifi/\">راهنمای روتر سیمی در برابر روتر وای‌فای مجتمع</a> را بخوانید. برای تعداد پورت داخلی نیز <a href=\"https://tehnet.ir/twenty-seat-office-switch-sizing/\">محاسبه ظرفیت سوئیچ دفتر</a> مناسب است.</p>\n<h2>کاربرگ انتخاب روتر قبل از استعلام</h2><table><thead><tr><th>شاخص</th><th>چیزی که مشخص می‌کنیم</th><th>اثر خرید</th></tr></thead><tbody><tr><td>اینترنت و مسیر جایگزین</td><td>سرعت هم‌زمان واقعی، نوع اتصال، تعداد ارتباط WAN</td><td>ظرفیت و نوع پورت ورودی</td></tr><tr><td>مسیریابی بین شبکه‌ها</td><td>رفتار VLAN و بار بین بخش‌ها</td><td>ظرفیت پردازش بسته و مسیرها</td></tr><tr><td>فایروال و NAT</td><td>نوع قواعد موردنیاز و تعداد اتصال‌های مورد انتظار</td><td>پردازش و حافظه در سناریوی واقعی</td></tr><tr><td>شعبه و کاربر مجاز از راه دور</td><td>نوع ارتباط امن، ترافیک و تعداد نشست‌های هم‌زمان</td><td>ظرفیت پردازش رمزنگاری</td></tr><tr><td>زیرساخت</td><td>پورت مسی/فیبر، رک، منبع تغذیه، به‌روزرسانی و قطعه جایگزین</td><td>سازگاری و هزینه نگهداری</td></tr></tbody></table>\n<h2>چگونه برگه مشخصات را بخوانیم؟</h2><p>در صفحه برخی محصولات MikroTik، نتیجه آزمون‌های Ethernet و IPsec با اندازه‌های متفاوت بسته و سناریوهای مشخص درج شده است. این نتایج، مثال آزمایشگاهی از بیشینه عملکرد تحت همان شرایط‌اند. سرعت پورت یا نتیجه آزمون بدون قواعد را معادل سرعت قابل‌تضمین با تنظیمات سازمان خود نگیرید. برای مقایسه، ستون اندازه بسته، سناریوی Routing در مقابل Bridging، نوع فیلتر و رمزنگاری (در صورت استفاده) را بررسی و مدل و نسخه آزمون را ثبت کنید. دو محصول تنها وقتی قابل مقایسه‌اند که شرایط مرتبط با نیاز واقعی شما هم‌ارز باشد؛ اگر داده‌ای در دیتاشیت نیست از فروشنده آزمون یا سند مناسب بخواهید.</p>\n<h2>مثال آموزشی؛ ظرفیت شرکت ۴۰ نفره</h2><p>فرض کنید اینترنت اصلی ۳۰۰ مگابیت‌برثانیه و برنامه شبکه شعبه در بازه شلوغ ۸۰ مگابیت‌برثانیه مصرف دارد. اگر مسیر اندازه‌گیری و طراحی نشان دهد این دو بار از روتر هم‌زمان در جهت مشخص عبور می‌کنند، مجموع بودجه ترافیکی همان مسیر در مثال ۳۸۰ مگابیت‌برثانیه است. با حاشیه برنامه‌ریزی ۲۵ درصد انتخابی پروژه، هدف اولیه آزمون ۴۷۵ مگابیت‌برثانیه می‌شود. این اعداد به معنای تضمین انتخاب مدل نیستند: جهت‌ها، بار رمزنگاری، فایروال، نرخ بسته، ترافیک بین VLAN و نوع لینک باید جدا سنجیده شود؛ همچنین یک عبور واحد بسته را دوبار جمع نزنید. اگر شعبه دارید، <a href=\"https://tehnet.ir/interbranch-link-decision/\">تصمیم‌گیری ارتباط بین شعب</a> معیارهای مسیر را روشن می‌کند.</p>\n<h2>تجهیز را در برابر سناریوهای واقعی تحویل بگیرید</h2><table><thead><tr><th>آزمون</th><th>شرط پذیرش توافقی</th></tr></thead><tbody><tr><td>دسترسی پایه</td><td>شبکه‌ها و سرویس‌های مجاز طبق نقشه عمل کنند؛ شبکه‌های غیرمجاز از هم ایزوله باشند.</td></tr><tr><td>ظرفیت</td><td>در تست کنترل‌شده با تنظیمات مصوب، به هدف سرعت، تأخیر و خطای توافقی برسد.</td></tr><tr><td>ارتباط امن شعبه</td><td>سرویس‌های لازم برقرار باشند و عملکرد در سناریوی هم‌زمان بررسی شود.</td></tr><tr><td>مسیر جایگزین</td><td>اگر در قرارداد هست، قطع مسیر و بازگشت در پنجره مجاز آزمایش و ثبت شود.</td></tr><tr><td>نگهداری</td><td>نسخه و فهرست پورت، پشتیبان امن، مسئول نگهداری و مسیر بازگشت تحویل شود.</td></tr></tbody></table>\n<p>تست سنگین روی شبکه تولید بدون هماهنگی مناسب نیست. ابتدا محدوده، تجهیزات تست، زمان و حد توقف کار را توافق کنید. <a href=\"https://tehnet.ir/office-failover-link-up-internet-down/\">آزمون قطعی واقعی اینترنت هنگام فعال بودن لینک</a> و <a href=\"https://tehnet.ir/office-spare-router-acceptance/\">پذیرش روتر جایگزین</a> می‌توانند بخش‌های دیگر تحویل را پوشش دهند.</p>\n<h2>چگونه هزینه روتر را مقایسه کنیم؟</h2><p>در پیش‌فاکتور مدل دقیق و نسخه، تجهیزات جانبی و ماژول، بخش تغذیه، پیکربندی، نصب، آزمون، مستندسازی و پشتیبانی را جدا بخواهید. قیمت ارزان‌تر بدون ظرفیت و معیار تحویل ممکن است به معنی مدل نامناسب یا صرفاً دامنه کمتر خدمات باشد. قبل از استعلام، یک فهرست از مسیرها، سرعت‌ها و تجهیزات موجود تهیه کنید؛ نام کاربری، رمز و کلید اتصال شعب را در فرم عمومی درج نکنید. برای طراحی و ارزیابی انتخاب، <a href=\"https://tehnet.ir/services/network-setup-tehran/\">خدمات راه‌اندازی شبکه تهران نتورک</a> و <a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه تهران</a> مسیر مناسب بررسی است.</p>\n<h2>منابع فنی برای خواندن جدول آزمون</h2><ul><li><a href=\"https://mikrotik.com/product/hex_s_2025\">MikroTik: نمونه صفحه مشخصات و آزمون Ethernet محصول hEX S (2025)</a></li><li><a href=\"https://mikrotik.com/product/rbm33g\">MikroTik: نمونه جدول آزمون IPsec و محدودیت شرایط آزمایش</a></li></ul><p>این دو لینک نمونه خواندن داده سازنده‌اند و توصیه خرید یا موجودی قطعی هیچ مدل محسوب نمی‌شوند.</p>",
+      "status": "offline_draft_pending_live_QA"
+    }
+  ],
+  "existingContentProposals": [
+    {
+      "id": "TN04",
+      "kind": "existing-content-improvement",
+      "title": "گواهی تست کابل شبکه و تفاوت Permanent Link با Channel",
+      "url": "https://tehnet.ir/read-cable-certification-report/",
+      "proposed_html": "<p><strong>پیشنهاد چک پذیرش:</strong> قبل از مقایسه دو گزارش، نام آزمون، حدود رده و شناسه مسیر را کنار هم قرار دهید. آزمون Permanent Link معمولاً بخش ثابت کابل‌کشی را ارزیابی می‌کند، درحالی‌که Channel شامل اجزای مسیر کانال از جمله پچ‌کوردها طبق پیکربندی آزمون است؛ بنابراین نتیجه PASS آن‌ها را بدون تطبیق روش و حدود آزمون معادل نگیرید. برای هر لینک، شناسه دو سر، نوع آزمون، حد استاندارد انتخابی، نتیجه و فایل خروجی ابزار را در صورت‌جلسه تحویل بیاورید. مهلت اصلاح موارد FAIL و آزمون مجدد را هم مشخص کنید.</p>",
+      "reference": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
+      "gate": "Authenticate exact raw before content, check whether distinction and example already present; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN05",
+      "kind": "existing-content-improvement",
+      "title": "قیمت کابل‌کشی شبکه؛ چهار قلم خارج از طول کابل",
+      "url": "https://tehnet.ir/network-cabling-cost-scope-guide/",
+      "proposed_html": "<p><strong>نمونه برگه استعلام:</strong> برای ۲۴ خروجی فرضی، فقط تعداد خروجی و طول را ندهید. چهار ردیف جدا برای مسیر و حفاظت کابل، اقلام پایان‌بندی، آزمون و برچسب، و نقشه و تحویل نهایی درخواست کنید. در همان برگه بنویسید چه تجهیزات یا عملیات ساختمانی از دامنه پیمانکار خارج است. پیشنهاد «ارزان‌تر به ازای هر متر» را تا زمانی که این اقلام و نوع آزمون در هر دو پیشنهاد یکسان نیستند رتبه‌بندی نکنید؛ هیچ مبلغی در این مثال فرض نشده است.</p>",
+      "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+      "gate": "Authenticate exact raw before content, add if pricing scope example not present; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN06",
+      "kind": "existing-content-improvement",
+      "title": "چک‌لیست تحویل وای‌فای اداری؛ ماتریس برنامه‌ها",
+      "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "proposed_html": "<p>جدول تحویل را با مشاهده برنامه واقعی تکمیل کنید: برای اتاق کار، تماس تصویری یا صوتی آزمایشی؛ برای اتاق جلسه، تعداد دستگاه‌های هم‌زمان توافقی؛ برای فضای مهمان، دسترسی اینترنتی و عدم دسترسی به شبکه داخلی. زمان و دستگاه آزمون، شبکه استفاده‌شده، نقطه اندازه‌گیری و نتیجه کسب‌وکار ثبت شود. عدد RSSI به‌تنهایی معیار تحویل همه برنامه‌ها نیست؛ حد RSSI/SNR یا زمان قطعی باید به توافق طراحی و نیاز کاربری وابسته باشد.</p>",
+      "reference": "https://tehnet.ir/wifi-rssi-snr-channel-congestion/",
+      "gate": "Authenticate exact raw before content, add if app acceptance matrix is absent; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN07",
+      "kind": "existing-content-improvement",
+      "title": "محاسبه زمان UPS برای شبکه؛ بار واقعی و منحنی سازنده",
+      "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "proposed_html": "<p>در نمونه فرضی، روتر ۱۵ وات، سوئیچ با وضعیت عادی PoE برابر ۵۰ وات و NAS برابر ۳۵ وات مصرف دارند؛ بار اولیه ۱۰۰ وات است. برای خرید UPS باید وضعیت شروع و اوج بار نیز ثبت شود. زمان کار باتری را از منحنی یا ابزار مدل دقیق سازنده در همین بار به‌دست آورید؛ تقسیم ساده ظرفیت اسمی باتری بر وات، بازده، فرسودگی و شرایط قطع را پوشش نمی‌دهد. برای NAS مشخص کنید خاموش‌شدن مدیریت‌شده چگونه به‌صورت غیرمخرب و با اجازه مسئول سرویس آزموده خواهد شد.</p>",
+      "reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "gate": "Authenticate exact raw before content, ensure no duplicate example; no live power test; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN08",
+      "kind": "existing-content-improvement",
+      "title": "مهاجرت VLAN شرکت؛ ماتریس پیش از تغییر و بازگشت",
+      "url": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "proposed_html": "<p>برای هر بخش چهار شاهد پیش از تغییر آماده کنید: نمونه وضعیت DHCP، دسترسی به سرویس مجاز، عدم دسترسی به مقصد ممنوع و مسیر مدیریت مجاز. پس از تغییر دقیقاً همان چهار آزمون را تکرار کنید و تفاوت را ثبت کنید. اگر دسترسی مدیریتی یا سرویس حیاتی از بین رفت، به‌جای ادامه تغییرات، طبق برنامه بازگشت تأییدشده و پنجره مجاز عمل کنید. مهاجرت ابتدا روی محدوده کوچک و غیرحیاتی بررسی شود؛ این برنامه نباید روی شبکه تولید بدون مجوز اجرا گردد.</p>",
+      "reference": "https://tehnet.ir/switch-management-vlan-cutover/",
+      "gate": "Authenticate exact raw before content, no exact source yet; add only if rollback test matrix missing; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN09",
+      "kind": "existing-content-improvement",
+      "title": "انتخاب سوئیچ مدیریتی؛ برگه شمارش پورت آینده",
+      "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "proposed_html": "<p>مثال آموزشی: ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ AP به ۱۰ پورت دسترسی نیاز دارند؛ ۲ مسیر Uplink یا تجهیزات مدیریت را فقط در صورتی به حساب جدا اضافه کنید که واقعاً یک پورت جدا مصرف می‌کنند. حتی بدون حاشیه، سوئیچ ۸ پورت کافی نیست. در سوئیچ ۱۶ پورت هنوز باید پورت‌های رزرو، وضعیت PoE، سرعت Uplink و ظرفیت تجهیزات آینده را بررسی کنید. اگر تلفن و رایانه از یک مسیر مشترک استفاده می‌کنند، دوباره شماری نکنید.</p>",
+      "reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+      "gate": "Authenticate exact raw before content, add if a distinct small-office port example missing; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN10",
+      "kind": "existing-content-improvement",
+      "title": "توان PoE؛ مقایسه توان مجاز SW و توان دستگاه",
+      "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "proposed_html": "<p>بودجه کل PoE و حداکثر توان هر پورت دو محدودیت مستقل‌اند. مثال فرضی: چهار دوربین ۹ وات و دو اکسس‌پوینت ۲۲ وات در مجموع حدود ۸۰ وات بار برآوردی دارند. حتی اگر سوئیچ بودجه ۱۲۰ وات داشته باشد، هر پورت باید با استاندارد و توان دستگاه خود سازگار باشد؛ فعال شدن همه تجهیزات و بار اوج نیز در پذیرش کنترل شود. برآورد مصرف، مشخصات حداکثر دستگاه و مقادیر اندازه‌گیری‌شده را در جدول جدا نگه دارید.</p>",
+      "reference": "https://tehnet.ir/active-passive-poe-compatibility/",
+      "gate": "Authenticate exact raw before content, do not substitute active/passive standard; test real specs; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN11",
+      "kind": "existing-content-improvement",
+      "title": "آزمون سرعت لینک اداری؛ تفکیک دستگاه، مقصد و زمان",
+      "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "proposed_html": "<p>در گزارش ظرفیت لینک، برای هر آزمون مشخص کنید مبدأ و مقصد کدام‌اند، مسیر سیمی است یا وای‌فای، و آزمون در ساعت کاری یا پنجره مجاز انجام شده است. اگر iPerf3 داخلی خوب است ولی سرعت اینترنت کم، هنوز نتیجه درباره عامل اینترنت یا سرویس‌دهنده قطعی نیست؛ بار هم‌زمان، مقصد و زمان را کنترل کنید. اگر آزمون داخلی هم ضعیف است، قبل از سفارش اینترنت سریع‌تر، مسیر LAN و ظرفیت دستگاه‌ها بررسی شود. یک عدد سرعت‌سنج بدون اطلاعات مسیر را به‌عنوان معیار پذیرش نپذیرید.</p>",
+      "reference": "https://tehnet.ir/iperf3-lan-speed-test/",
+      "gate": "Authenticate exact raw before content, check for overlap with three test article; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN12",
+      "kind": "existing-content-improvement",
+      "title": "تحویل لینک پشتیبان اینترنت؛ جدول آزمایش خرابی و بازگشت",
+      "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+      "proposed_html": "<p>سه سناریوی مجزا برای پذیرش در پنجره مجاز تعریف کنید: خرابی فیزیکی مسیر اول، برقرار بودن لینک فیزیکی اما غیرقابل دسترس شدن مقصدهای مورد توافق، و بازگشت پایدار مسیر اول. در هر سه، نتیجه سرویس نمونه، زمان تشخیص، تغییر مسیر و بازیابی کاربر ثبت شود. قطع و وصل عمدی لینک تولید تنها با دستور کار مصوب انجام می‌شود. بدون این آزمایش‌ها وجود دو اینترنت به‌تنهایی حق ادعای failover موفق را نمی‌دهد.</p>",
+      "reference": "https://tehnet.ir/routeros-route-distance-failover-lab/",
+      "gate": "Authenticate exact raw before content, if acceptance matrix not already present; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN13",
+      "kind": "existing-content-improvement",
+      "title": "تحویل شبکه از پیمانکار قبلی؛ ثبت دارایی و دسترسی مجاز",
+      "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+      "proposed_html": "<p>به‌جای درخواست ارسال رمزها در پیام‌رسان، دفترچه انتقال را با نام نقشِ مالک، تجهیز یا سامانه، سطح دسترسی مجاز و وضعیت تحویل ثبت کنید. برای هر دسترسی، مسئول سازمان وضعیت انتقال، نیاز به تغییر رمز با هماهنگی مالک و امکان بازیابی اضطراری را مشخص کند؛ خود دفترچه عمومی نباید رمز، کلید یا داده شخصی داشته باشد. سرویس‌های درحال بهره‌برداری و تغییرات باز را هم قبل از پذیرش به مالک تحویل دهید.</p>",
+      "reference": "https://tehnet.ir/network-change-followup-5-30-120/",
+      "gate": "Authenticate exact raw before content, verify actual scope; never edit account permissions; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN14",
+      "kind": "existing-content-improvement",
+      "title": "کندی فایل‌سرور؛ نمونه آزمون کنترل‌شده SMB",
+      "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "proposed_html": "<p>برای تفکیک شبکه از ذخیره‌سازی در مثال آموزشی، ابتدا یک فایل آزمون غیرمحرمانه با حجم مشخص و کاربر مجاز انتخاب کنید؛ زمان عملیات از یک میز کار و سپس نقطه نزدیک به سرور ثبت شود. تست داخلی ظرفیت شبکه را مستقل از عمل فایل‌خوانی اجرا کنید و بار CPU/دیسک و زمان‌های آزمون را کنار نتیجه بخوانید. اگر تست شبکه خوب ولی عملیات SMB کند است، دلیل صرفاً ظرفیت لینک نیست. از تغییر تنظیمات فایل‌سرور یا فشار آزمایشی بر تولید بدون اعلام و اجازه مسئول اجتناب کنید.</p>",
+      "reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "gate": "Authenticate exact raw before content, different from outage post; source check existing diagnostic sequence; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN15",
+      "kind": "existing-content-improvement",
+      "title": "DNS داخلی شرکت؛ آزمون نام و نشانی سرور دامنه",
+      "url": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "proposed_html": "<p>اگر نشانی IP یک سرویس پاسخ می‌دهد ولی نام داخلی آن حل نمی‌شود، در دستگاه نمونه نشانی DNS تنظیم‌شده، نام کامل سرویس، پاسخ DNS و VLAN کاربر را ثبت کنید. در محیط دامنه، ساختار DNS سازمان و سازگاری آن با سرویس دامنه را از مسئول مجاز بررسی کنید؛ جایگزین‌کردن DNS همه کاربران با DNS عمومی ممکن است نام‌های داخلی و عملکرد دامنه را مختل کند. ابتدا از آزمون خواندنی روی یک رایانه مجاز و شواهد پاسخ نام استفاده کنید، نه تغییر عمومی تنظیمات.</p>",
+      "reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+      "gate": "Authenticate exact raw before content, verify exact source and no repetition; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN16",
+      "kind": "existing-content-improvement",
+      "title": "پشتیبانی حضوری و راه‌دور؛ ماتریس ارجاع خرابی",
+      "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+      "proposed_html": "<p><strong>نمونه معیار ارجاع:</strong> اگر فقط یک برنامه روی یک رایانه مشکل دارد و کاربر دسترسی همکاری و ارتباط امن دارد، بررسی اولیه می‌تواند از راه دور باشد. اگر چند کاربر یک ناحیه هم‌زمان قطع‌اند، دسترسی راه دور وجود ندارد یا خرابی فیزیکی محتمل است، احتمال نیاز به حضور در محل بیشتر است. در قرارداد زمان پاسخ اولیه، زمان شروع بررسی و هدف حل رخداد را جدا بنویسید؛ هیچ زمان ثابت یا تضمینی بدون دامنه توافقی اعلام نکنید.</p>",
+      "reference": "https://tehnet.ir/network-support-contract-guide/",
+      "gate": "Authenticate exact raw before content, verify contractual text and remote/onsite territory; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN17",
+      "kind": "existing-content-improvement",
+      "title": "بازسازی شبکه یا اجرای مجدد؛ نمونه ماتریس هزینه و ریسک",
+      "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+      "proposed_html": "<p>برای هر بخش چهار گزینه «نگهداری»، «آزمون و تأیید»، «تعویض مرحله‌ای» و «بازطراحی» را بررسی کنید. مثلاً کابل دارای گواهی آزمون معتبر و ظرفیت مناسب ممکن است حفظ شود، اما مسیر بدون نقشه یا نتیجه FAIL باید پیش از پذیرش تعیین تکلیف گردد. هزینه تعویض تنها قیمت تجهیز نیست؛ زمان قطعی، مهاجرت، آزمون، آموزش و هزینه بازگشت را جدا در پیشنهاد ثبت کنید. این ماتریس، تصمیم را بر مبنای شواهد همان شبکه نگه می‌دارد.</p>",
+      "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+      "gate": "Authenticate exact raw before content, do not duplicate existing decision criteria; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN18",
+      "kind": "existing-content-improvement",
+      "title": "استعلام قیمت راه‌اندازی شبکه؛ فرم داده بدون اطلاعات محرمانه",
+      "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "proposed_html": "<p>برای مقایسه دو برآورد، یک خلاصه شامل تعداد کاربر و تجهیزات در هر محل، نقشه مسیر و رک، سرعت اتصال اینترنت/بین نقاط، نیاز وای‌فای و تلفن و محدودیت زمان قطع آماده کنید. وضعیت اقلام و مدارک موجود و اقلامی که باید خریداری شود جدا باشد. رمز، فایل مشتری یا نقشه دارای داده محرمانه را در فرم عمومی بارگذاری نکنید؛ مدارک ضروری فقط با کانال مجاز و پس از مشخص‌شدن دامنه ارسال شود.</p>",
+      "reference": "https://tehnet.ir/network-site-survey-deliverables/",
+      "gate": "Authenticate exact raw before content, add only if this exact intake matrix absent; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN19",
+      "kind": "existing-content-improvement",
+      "title": "صورت‌جلسه تحویل شبکه؛ دسته‌بندی ایراد و معیار رفع",
+      "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "proposed_html": "<p>در صورت‌جلسه، موارد باز را بر اساس اثر کسب‌وکار دسته‌بندی کنید: ایراد مانع بهره‌برداری، ایراد قابل قبول موقت با محدودیت مشخص و مورد مستندسازی/تکمیلی. برای هر ردیف، معیار پذیرش، مسئول اقدام، تاریخ توافقی و مدرک آزمون مجدد بنویسید. اگر ایراد حیاتی باز است، عبارت «تحویل کامل بدون نقص» به کار نبرید؛ تصمیم استفاده محدود و پذیرش نهایی باید جدا و با تأیید مسئولان پروژه باشد.</p>",
+      "reference": "https://tehnet.ir/office-network-handoff-test-owners/",
+      "gate": "Authenticate exact raw before content, confirm actual original acceptance content; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    },
+    {
+      "id": "TN20",
+      "kind": "existing-content-improvement",
+      "title": "مانیتورینگ شبکه؛ تحویل هشدار قابل تکرار",
+      "url": "https://tehnet.ir/small-office-monitoring-signals/",
+      "proposed_html": "<p>برای تحویل مانیتورینگ فقط سبز بودن داشبورد را قبول نکنید. یک رخداد آزمایشی کنترل‌شده و غیرمخرب تعریف کنید، مثلاً تغییر وضعیت هدف آزمایشی مجاز؛ زمان مشاهده، رسیدن پیام به مسئول و تأیید بازگشت ثبت شود. برای سیگنال‌های مهم نوع شاخص، زمان نمونه‌برداری، حد هشدار و مسئول رسیدگی مشخص باشد. دسترسی مانیتورینگ به تجهیزات طبق اصل حداقل دسترسی باشد؛ در محیط واقعی اطلاعات اتصال یا کلیدها در گزارش عمومی درج نشود.</p>",
+      "reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
+      "gate": "Authenticate exact raw before content, avoid alert threshold invented numbers or actual monitoring setting change; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+    }
+  ],
+  "public_sitemap": {
+    "http": 200,
+    "count": 115,
+    "allExistingCandidateURLsPresent": true,
+    "newCandidateSlugsNotPresent": true,
+    "page_sitemap": "XML parse reported mismatched tag; not relied upon"
+  },
+  "source_authority": {
+    "FOA": "https://www.thefoa.org/tech/ref/basic/design.html",
+    "CISA": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf",
+    "MikroTik": "https://mikrotik.com/product/hex_s_2025"
+  },
+  "competitorIntentEvidence": [
+    {
+      "query": "اجرای فیبر نوری بین ساختمان کارخانه فیوژن تست افت لینک هزینه فیبر ایران",
+      "source": "https://hiktejarat.com/%D8%AE%D8%AF%D9%85%D8%A7%D8%AA-%D8%B7%D8%B1%D8%A7%D8%AD%DB%8C-%D8%A7%D8%AC%D8%B1%D8%A7-%D9%88-%D9%81%DB%8C%D9%88%DA%98%D9%86-%D9%81%DB%8C%D8%A8%D8%B1-%D9%86%D9%88%D8%B1%DB%8C/",
+      "insight": "Competitor addresses factory, multiple building blocks, fiber/fusion and OTDR. Use an original acceptance worksheet, not copied services/prices."
+    },
+    {
+      "query": "راه اندازی سیستم بکاپ سازمانی و تست بازیابی فایل سرور قرارداد پشتیبانی شبکه تهران",
+      "source": "https://itamoz.ir/",
+      "insight": "Backup and server support are explicit purchase/installation intents; original decision and recovery acceptance criteria are differentiated."
+    },
+    {
+      "query": "استعلام خرید روتر میکروتیک شبکه سازمانی ایران ظرفیت روتر پشتیبانی شبکه قیمت",
+      "source": "https://www.cisco-shabake.com/product-category/router/mikrotic-routers/",
+      "insight": "Commercial listing targets equipment; differentiated buyer worksheet for real routing capacity instead of prices or unverified inventory."
+    }
+  ],
+  "blocker": {
+    "connector": "WPWriter list_posts twice and get_post_content(912) returned HTTP 502; search failed/refused. No writes attempted following errors. WPWriter connected, free post credits 3, free small patch available; no payment or limit bypass.",
+    "publicInternalLinks": [
+      {
+        "url": "https://tehnet.ir/cat6-fiber-dac-between-racks/",
+        "http": 502,
+        "final": "https://tehnet.ir/cat6-fiber-dac-between-racks/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/sfp-fiber-link-compatibility/",
+        "http": 502,
+        "final": "https://tehnet.ir/sfp-fiber-link-compatibility/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+        "http": 502,
+        "final": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/network-site-survey-deliverables/",
+        "http": 502,
+        "final": "https://tehnet.ir/network-site-survey-deliverables/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/services/network-setup-tehran/",
+        "http": 502,
+        "final": "https://tehnet.ir/services/network-setup-tehran/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/services/network-support-tehran/",
+        "http": 502,
+        "final": "https://tehnet.ir/services/network-support-tehran/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/iperf3-lan-speed-test/",
+        "http": 502,
+        "final": "https://tehnet.ir/iperf3-lan-speed-test/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "http": 200,
+        "final": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "canonical": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "robots": "max-image-preview:large",
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/file-transfer-time-calculation/",
+        "http": 502,
+        "final": "https://tehnet.ir/file-transfer-time-calculation/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/raid-capacity-calculation/",
+        "http": 502,
+        "final": "https://tehnet.ir/raid-capacity-calculation/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/services/server-virtualization/",
+        "http": 502,
+        "final": "https://tehnet.ir/services/server-virtualization/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/wired-router-vs-integrated-office-wifi/",
+        "http": 502,
+        "final": "https://tehnet.ir/wired-router-vs-integrated-office-wifi/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+        "http": 502,
+        "final": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/interbranch-link-decision/",
+        "http": 502,
+        "final": "https://tehnet.ir/interbranch-link-decision/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+        "http": 502,
+        "final": "https://tehnet.ir/office-failover-link-up-internet-down/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      },
+      {
+        "url": "https://tehnet.ir/office-spare-router-acceptance/",
+        "http": 502,
+        "final": "https://tehnet.ir/office-spare-router-acceptance/",
+        "canonical": null,
+        "robots": null,
+        "xrobots": null
+      }
+    ],
+    "publicHttp200": 1,
+    "publicHttp502": 15,
+    "notes": "Public sitemap HTTP200; most article and primary service pages failed HTTP502. Standalone NAS article HTTP200. Diagnosis is not established (possible cached pages); no server or security settings inspected/changed. No repeat request after failure confirmed."
+  },
+  "recovery": [
+    "Confirm a hosting repair or restored authorized source; check ordinary current homepage/service targets and connector health at a later legitimate run, not retry during incident.",
+    "Run duplicate-check for 3 intended new slugs on live pages/posts plus fresh index; verify all intended links HTTP200, canonical self, no noindex/X-Robots-Tag. Validate sources as needed; previous public sitemap only partial evidence.",
+    "Use WPWriter draft create only when 3 free credits still available, exact raw readback before publishing, no payments; verify publish status, HTTP200 self canonical/no noindex, sitemap and exact copy.",
+    "For each prewritten improvement, get exact current source. If material already covered, skip or revise; save exact before/after and allowed patch target in branch before a single free patch. Re-read exact raw and verify fresh and ordinary public links/canonical/sitemap; no cache purge/replay.",
+    "No new URLs/articles or updates counted as published by preparation. After real QA document exact IDs and URLs; submit normal native approved GSC index checks if quota allows; no guarantee."
+  ],
+  "stats": {
+    "newArticlesPrepared": 3,
+    "existingImprovementModulesPrepared": 17,
+    "liveWrites": 0,
+    "wordpressDraftsCreated": 0,
+    "creditsConsumed": 0
+  }
+}
