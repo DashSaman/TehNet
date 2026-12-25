@@ -1,0 +1,335 @@
+{
+  "date": "2026-12-25",
+  "scope": "TehNet organic queue prioritization: 20 primary offline prepared items, 3 reserve articles. Public nonconfidential; no MyTel, private GSC data, or sensitive account/host information.",
+  "rankingMethod": "Editorial qualitative buyer/implementation/support intent, existing-page value and freshness, minimal scope/free quota, competitor intent and source evidence retained in prior payload. No fresh native page×query or demand data; rank is a work priority not search ranking or traffic projection.",
+  "status": "ORDERED_BLOCKED_NATIVE_REST_HTTP_502",
+  "currentCheck": {
+    "officialWordPress": {
+      "method": "authenticated WPWriter list_posts(status:any,limit:100)",
+      "result": "WordPress REST query failed (502): HTML error page instead of WordPress REST JSON response",
+      "sourceAccessible": false
+    },
+    "publicNormalURL": {
+      "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "http": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalURL": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "note": "Read-only normal URL result, no query-string bypass. Does not prove complete site health or authenticated source; canonical/index/sitemap not tested because no write."
+    },
+    "freeNewPostsRemaining": 3,
+    "creditUsed": 0,
+    "wordpressDrafts": 0,
+    "liveWrites": 0,
+    "indexRequests": 0,
+    "rootCause": "UNKNOWN; do not infer entire site outage. Prior wave 15/16 public links HTTP502 and 1/16 200, today native connector remains blocked and one public URL 200. No retry loop."
+  },
+  "p0": "Restore authorized native source availability through normal hosting/connector support; no DNS/CDN/host/account/security or settings changes, no costs. If source unavailable, stop writes; one check in a later ordinary run after genuine recovery.",
+  "nextAllowedBatch": [
+    "TN18",
+    "TN16",
+    "TN01"
+  ],
+  "queue": [
+    {
+      "rank": 1,
+      "id": "TN18",
+      "title": "استعلام قیمت راه‌اندازی شبکه؛ فرم داده بدون اطلاعات محرمانه",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "priority": "فوری",
+      "reason_fa": "استعلام دقیق پروژه و تبدیل بازدیدکننده به درخواست؛ URL عادی نمونه همین نوبت 200 بود، ولی متن احراز هویت‌شده در دسترس نیست.",
+      "distinctness_gate_fa": "اگر این ماتریس داده در بدنه موجود است، بازنویسی نکنید.",
+      "reference": "https://tehnet.ir/network-site-survey-deliverables/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 2,
+      "id": "TN16",
+      "title": "پشتیبانی حضوری و راه‌دور؛ ماتریس ارجاع خرابی",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/remote-network-support-vs-onsite/",
+      "priority": "فوری",
+      "reason_fa": "نیت انتخاب پیمانکار پشتیبانی حضوری یا راه‌دور و قرارداد تکرارشونده؛ تغییر کوچک در صفحه موجود.",
+      "distinctness_gate_fa": "محدوده واقعی قرارداد و شهر را تأیید کنید؛ قول زمان یا SLA جدید ندهید.",
+      "reference": "https://tehnet.ir/network-support-contract-guide/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 3,
+      "id": "TN01",
+      "title": "اجرای فیبر نوری بین دو ساختمان؛ راهنمای انتخاب مسیر، استعلام تجهیزات و تحویل لینک",
+      "action": "new-article-candidate",
+      "target": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "priority": "فوری",
+      "reason_fa": "پروژه اجرای فیبر و استعلام تجهیزات/تحویل بین ساختمان‌ها؛ شواهد رقبا و منبع اصلی FOA؛ مقاله متمایز.",
+      "distinctness_gate_fa": "همپوشانی با مقایسه فیبر بین رک و خدمات نصب را حذف؛ همه لینک‌های مقاله ابتدا 200.",
+      "reference": [
+        "https://www.thefoa.org/tech/ref/basic/design.html",
+        "https://www.thefoa.org/tech/guides/INSTL.pdf"
+      ],
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "1 free post only after confirmed healthy"
+    },
+    {
+      "rank": 4,
+      "id": "TN05",
+      "title": "قیمت کابل‌کشی شبکه؛ چهار قلم خارج از طول کابل",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/network-cabling-cost-scope-guide/",
+      "priority": "نوبت دوم",
+      "reason_fa": "نیت قیمت کابل‌کشی و مقایسه واقعی پیشنهادها؛ نمونه استعلام بدون قیمت جعلی.",
+      "distinctness_gate_fa": "نمونه برگه ۲۴ خروجی نباید تکراری باشد.",
+      "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 5,
+      "id": "TN02",
+      "title": "راه‌اندازی بکاپ سازمانی و تست بازیابی فایل‌سرور؛ چک‌لیست تحویل به مدیر شرکت",
+      "action": "new-article-candidate",
+      "target": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "priority": "نوبت دوم",
+      "reason_fa": "نیت راه‌اندازی بکاپ سازمانی و قرارداد؛ آزمون بازیابی فایل‌سرور به‌جای وعده فروش.",
+      "distinctness_gate_fa": "همپوشانی با NAS، RAID و سه مقاله تکمیلی را کنترل کنید.",
+      "reference": [
+        "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf"
+      ],
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "1 free post only after confirmed healthy"
+    },
+    {
+      "rank": 6,
+      "id": "TN03",
+      "title": "خرید روتر میکروتیک برای شرکت؛ چگونه ظرفیت واقعی، پورت و VPN را قبل از سفارش بسنجیم؟",
+      "action": "new-article-candidate",
+      "target": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+      "priority": "نوبت دوم",
+      "reason_fa": "نیت خرید روتر میکروتیک برای شرکت و انتخاب ظرفیت؛ نه فهرست قیمت.",
+      "distinctness_gate_fa": "مشخصات سازنده را به روز و مدل/موجودی/قیمت را بدون شاهد اعلام نکنید.",
+      "reference": [
+        "https://mikrotik.com/product/hex_s_2025",
+        "https://mikrotik.com/product/rbm33g"
+      ],
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "1 free post only after confirmed healthy"
+    },
+    {
+      "rank": 7,
+      "id": "TN17",
+      "title": "بازسازی شبکه یا اجرای مجدد؛ نمونه ماتریس هزینه و ریسک",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+      "priority": "پس از فوری",
+      "reason_fa": "تصمیم بازسازی یا اجرای مجدد شبکه؛ موقعیت فروش پروژه واقعی.",
+      "distinctness_gate_fa": "معیار هزینه/ریسک موجود را دوباره ننویسید.",
+      "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 8,
+      "id": "TN13",
+      "title": "تحویل شبکه از پیمانکار قبلی؛ ثبت دارایی و دسترسی مجاز",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/network-takeover-previous-contractor/",
+      "priority": "پس از فوری",
+      "reason_fa": "تحویل از پیمانکار قبلی؛ احتمال تبدیل به قرارداد پشتیبانی.",
+      "distinctness_gate_fa": "هیچ تنظیم حساب یا دسترسی را تغییر ندهید.",
+      "reference": "https://tehnet.ir/network-change-followup-5-30-120/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 9,
+      "id": "TN06",
+      "title": "چک‌لیست تحویل وای‌فای اداری؛ ماتریس برنامه‌ها",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "priority": "پس از فوری",
+      "reason_fa": "پذیرش وای‌فای اداری و نیاز نصب؛ ماتریس برنامه‌ها قابل عمل.",
+      "distinctness_gate_fa": "آستانه و تست واقعی را بر اساس شرایط توافقی بیان کنید.",
+      "reference": "https://tehnet.ir/wifi-rssi-snr-channel-congestion/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 10,
+      "id": "TN12",
+      "title": "تحویل لینک پشتیبان اینترنت؛ جدول آزمایش خرابی و بازگشت",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/office-failover-link-up-internet-down/",
+      "priority": "پس از فوری",
+      "reason_fa": "ارتباط اینترنت پشتیبان و کاهش وقفه؛ نیاز طراحی/تحویل.",
+      "distinctness_gate_fa": "آزمون خرابی فقط فرضی/برنامه‌ریزی و در پنجره مجاز، نه تغییر زنده.",
+      "reference": "https://tehnet.ir/routeros-route-distance-failover-lab/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 11,
+      "id": "TN09",
+      "title": "انتخاب سوئیچ مدیریتی؛ برگه شمارش پورت آینده",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "priority": "پس از فوری",
+      "reason_fa": "انتخاب سوئیچ، استعلام تجهیزات و شمارش ظرفیت.",
+      "distinctness_gate_fa": "همپوشانی با صفحه سایز سوئیچ موجود.",
+      "reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 12,
+      "id": "TN10",
+      "title": "توان PoE؛ مقایسه توان مجاز SW و توان دستگاه",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "priority": "پس از فوری",
+      "reason_fa": "انتخاب PoE دوربین، تلفن و AP؛ تصحیح بودجه واقعی خرید.",
+      "distinctness_gate_fa": "جدا بودن توان پورت/کل و مشخصات سازنده را رعایت کنید.",
+      "reference": "https://tehnet.ir/active-passive-poe-compatibility/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 13,
+      "id": "TN04",
+      "title": "گواهی تست کابل شبکه و تفاوت Permanent Link با Channel",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/read-cable-certification-report/",
+      "priority": "پس از فوری",
+      "reason_fa": "گواهی تست کابل، تفسیر تحویل پیمانکار و کیفیت پروژه.",
+      "distinctness_gate_fa": "تعاریف استاندارد و مثال باید با منبع و متن موجود سازگار باشد.",
+      "reference": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 14,
+      "id": "TN19",
+      "title": "صورت‌جلسه تحویل شبکه؛ دسته‌بندی ایراد و معیار رفع",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "priority": "پس از فوری",
+      "reason_fa": "صورتجلسه تحویل شبکه؛ نیاز مدیر پروژه و پذیرش کار.",
+      "distinctness_gate_fa": "تکرار محتوای تحویل شبکه ممنوع.",
+      "reference": "https://tehnet.ir/office-network-handoff-test-owners/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 15,
+      "id": "TN14",
+      "title": "کندی فایل‌سرور؛ نمونه آزمون کنترل‌شده SMB",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "priority": "پس از فوری",
+      "reason_fa": "رفع کندی فایل‌سرور؛ قصد خدمات پشتیبانی و عیب‌یابی.",
+      "distinctness_gate_fa": "عدم تکرار پست NAS، تست LAN یا اختلال ذخیره.",
+      "reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 16,
+      "id": "TN07",
+      "title": "محاسبه زمان UPS برای شبکه؛ بار واقعی و منحنی سازنده",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "priority": "پس از فوری",
+      "reason_fa": "تصمیم ظرفیت UPS تجهیزات شبکه؛ نیت خرید تخصصی.",
+      "distinctness_gate_fa": "بدون تست واقعی برق، نمودار زمان کار سازنده را مبنا قرار دهید.",
+      "reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 17,
+      "id": "TN20",
+      "title": "مانیتورینگ شبکه؛ تحویل هشدار قابل تکرار",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/small-office-monitoring-signals/",
+      "priority": "پس از فوری",
+      "reason_fa": "پایش شبکه و هشدار قابل تکرار؛ ارتباط با قرارداد مانیتورینگ.",
+      "distinctness_gate_fa": "هیچ هشدار یا تنظیم مانیتورینگ زنده تغییر نکند.",
+      "reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 18,
+      "id": "TN08",
+      "title": "مهاجرت VLAN شرکت؛ ماتریس پیش از تغییر و بازگشت",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "priority": "پس از فوری",
+      "reason_fa": "مهاجرت VLAN شرکت؛ اجرای خدمات طراحی و کاهش اختلال.",
+      "distinctness_gate_fa": "فقط کاربرگ آزمون؛ بدون اجرای دستورات زنده.",
+      "reference": "https://tehnet.ir/switch-management-vlan-cutover/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 19,
+      "id": "TN11",
+      "title": "آزمون سرعت لینک اداری؛ تفکیک دستگاه، مقصد و زمان",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "priority": "پس از فوری",
+      "reason_fa": "آزمون سرعت لینک اداری، قصد عیب‌یابی، نسبت به استعلام مستقیم پایین‌تر.",
+      "distinctness_gate_fa": "همپوشانی با iPerf3 و راهنمای سه آزمون حذف شود.",
+      "reference": "https://tehnet.ir/iperf3-lan-speed-test/",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    },
+    {
+      "rank": 20,
+      "id": "TN15",
+      "title": "DNS داخلی شرکت؛ آزمون نام و نشانی سرور دامنه",
+      "action": "exact-body-only-improvement",
+      "target": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "priority": "پس از فوری",
+      "reason_fa": "DNS داخلی، قصد رفع خطا، نسبت به استعلام مستقیم پایین‌تر.",
+      "distinctness_gate_fa": "تغییر DNS واقعی ممنوع و متن موجود/مرجع بررسی شود.",
+      "reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "quota": "small patch free, never replace whole body if no need"
+    }
+  ],
+  "reserves": [
+    {
+      "rank": 1,
+      "sourceSlug": "active-directory-system-state-backup-recovery-acceptance",
+      "title": "پشتیبان System State اکتیو دایرکتوری؛ چک‌لیست تحویل بکاپ و بازیابی کنترل‌شده Domain Controller",
+      "intent": "Domain controller recovery, not generic file server recovery or NAS procurement",
+      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+    },
+    {
+      "rank": 2,
+      "sourceSlug": "hyperv-checkpoint-vs-backup-vm-restore-acceptance",
+      "title": "Checkpoint در Hyper-V جای بکاپ ماشین مجازی است؟ کاربرگ تست بازگردانی سرور شرکت",
+      "intent": "VM recovery plan and checkpoint limitations; not file backup/AD recovery",
+      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+    },
+    {
+      "rank": 3,
+      "sourceSlug": "windows-file-server-smb-ntfs-permissions-acceptance-matrix",
+      "title": "تنظیم دسترسی پوشه‌های مشترک شرکت؛ جدول مجوز SMB و NTFS و تست پذیرش فایل‌سرور",
+      "intent": "File access acceptance/roles, not NAS selection or backup",
+      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+    }
+  ],
+  "releaseGate": [
+    "Read live complete current posts/pages plus sitemap and exact source; reject slug/title/intent duplicate, including draft duplication.",
+    "For existing: preview exact current raw text and confirm fresh proposed material adds value; store exact before/after source backup and preserve metadata; minimal single patch only. Skip if already present.",
+    "For new: source and competitor claim verification, internal ordinary URLs HTTP200/self-canonical/indexability, relevant existing CTA; verify current free quota before draft, save only distinct high-quality article, native draft readback, publish once.",
+    "After any valid change: authenticated exact readback, ordinary HTTP200, canonical self, no noindex/X-Robots-Tag, visible body/links, sitemap inclusion; if stale cached variant, document without replay or purge.",
+    "No actual publication while native REST 502; no index request now; no ranking/traffic/lead claims."
+  ]
+}
