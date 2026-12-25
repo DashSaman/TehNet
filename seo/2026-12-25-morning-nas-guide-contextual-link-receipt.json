@@ -1,0 +1,53 @@
+{
+  "date": "2026-12-25",
+  "scope": "Single published article contextual patch to NAS buying guide; no private data",
+  "backup": "9a009c0b46d553383fcb067347b14f478a238274",
+  "update": "WPWriter free edit, one exact paragraph replacement, 211→252 words; re-read complete raw equals planned after",
+  "verification": {
+    "id": 366,
+    "url": "https://tehnet.ir/nas-outage-network-or-storage/",
+    "target": {
+      "http": 200,
+      "canonical": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "robots": "max-image-preview:large",
+      "xrobots": null,
+      "h1": 1,
+      "cache": null,
+      "exact_count": 0
+    },
+    "rest": {
+      "http": 200,
+      "same_normalized": false,
+      "sha256": "28ba9d21cecde9610dd3e612af1e0a86f87714befe48544f85e188e9903c0380",
+      "status": "publish",
+      "modified": "2026-12-25T08:32:35",
+      "featured_media": 529,
+      "meta_unchanged": null,
+      "exact_count": 1
+    },
+    "ordinary": {
+      "http": 200,
+      "canonical": "https://tehnet.ir/nas-outage-network-or-storage/",
+      "robots": "max-image-preview:large",
+      "xrobots": null,
+      "h1": 1,
+      "cache": null,
+      "exact_count": 0
+    },
+    "fresh": {
+      "http": 200,
+      "canonical": "https://tehnet.ir/nas-outage-network-or-storage/",
+      "robots": "max-image-preview:large",
+      "xrobots": null,
+      "h1": 1,
+      "cache": null,
+      "exact_count": 1
+    },
+    "sitemap": {
+      "http": 200,
+      "source_in": true,
+      "target_in": true
+    }
+  },
+  "note": "WPWriter raw read-back exact, rendered REST anchor exact once; normalized REST formatting diff not asserted as exact. Ordinary initial no new anchor, fresh exact once, no duplicate or cache purge. Previous NAS guide 912 now in ordinary sitemap. Source and target 200 self canonical/no noindex, no X-Robots-Tag. No index request/actual index proof."
+}
