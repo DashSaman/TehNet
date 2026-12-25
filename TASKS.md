@@ -1358,3 +1358,5 @@ NEXT: تمرین immutable با baseline جاری0.2.1، snapshot خصوصی pre
 
 - [x] 20 candidate items written, inventory dedupe on known post sitemap, 502 fail-closed and exact recovery gates recorded.
 - [ ] After hosting restoration and real source checks publish up to approved 3 free drafts; improve existing content only when exact raw and QA confirms no duplication. No cost or bypass.
+
+**Supplemental publication alternatives:** An additional 3 complete source-backed candidate articles, not counted as new live changes or extra items in the primary 20-workboard: AD System State backup/recovery acceptance, Hyper-V checkpoints versus independent backup, SMB/NTFS permissions matrix. [Offline candidate drafts](seo/2026-12-25-20item-wave-3-supplemental-offline-drafts.json), commit `a6ea93e11673e04c924bcedce5a4d66853223cbe`. Total available offline full article candidates = 6; primary board remains 3 articles + 17 written paragraph candidates. Select at most 3 new drafts within WPWriter verified free quota only after restored live duplicate/source/link QA. No publication or WordPress credit consumption; current host 502 remains blocking.
