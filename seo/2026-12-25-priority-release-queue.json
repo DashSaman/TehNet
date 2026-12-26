@@ -2,31 +2,29 @@
   "date": "2026-12-25",
   "scope": "TehNet organic queue prioritization: 20 primary offline prepared items, 3 reserve articles. Public nonconfidential; no MyTel, private GSC data, or sensitive account/host information.",
   "rankingMethod": "Editorial qualitative buyer/implementation/support intent, existing-page value and freshness, minimal scope/free quota, competitor intent and source evidence retained in prior payload. No fresh native page×query or demand data; rank is a work priority not search ranking or traffic projection.",
-  "status": "SIX_ARTICLES_PUBLIC_VERIFIED_GSC_REQUESTS_ACCEPTED_TWO_COMMERCIAL_NATIVE_PATCHES_QA_PENDING",
+  "status": "EIGHT_PRIOR_PUBLIC_GSC_REQUESTS_ACCEPTED_TWO_NEW_ARTICLES_PUBLISHED_SITEMAP_QA_PENDING",
   "currentCheck": {
     "date": "2026-12-26",
-    "timeAsiaTehran": "17:17+",
     "officialWordPress": "Active",
-    "priorSixPublicQa": "TN16/TN17/TN13/TN12/TN01/TN06 fully ordinary public verified and included in post sitemap",
-    "nativeGscRequests": "6 previously accepted individual requests, not actual indexed; no repeat",
+    "priorEightNativeGsc": "Eight distinct requests accepted, not actual indexing; do not repeat",
     "latestRound": {
-      "currentPublishedExistingBodyWrites": 2,
-      "publicNewMarkersVisible": 0,
-      "pendingCacheQa": true,
-      "normalHttp200": 2,
-      "selfCanonical": 2,
-      "sitemapIncluded": 2,
-      "freeCreditsUsed": 0,
-      "indexRequestsForCurrentTwo": 0,
-      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json",
-      "receiptCommit": "fbf06587c919b571d6da128bf098cbffb1f69f6f"
+      "newPostsPublished": 2,
+      "publicNewArticleVisible": 2,
+      "commercialPriorPublicQa": 2,
+      "postSitemapPending": 2,
+      "freeCreditsUsed": 2,
+      "freeCreditsRemaining": 0,
+      "indexRequestsAcceptedForPriorCommercial": 2,
+      "paidActions": 0,
+      "receipt": "seo/2026-12-26-round4-publication-receipt.json",
+      "receiptCommit": "d7d73d26303b882740604af9ec907e753ea388ed"
     }
   },
   "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
-    "VERIFY_BRANCH_SERVICE_AND_B2B_ORDINARY_MARKERS_NO_REWRITE",
-    "TN02",
-    "TN03"
+    "VERIFY_TN02_TN03_NORMAL_HTTP_AND_POST_SITEMAP_AFTER_NATURAL_EXPIRY_NO_REWRITE",
+    "GSC_TN02_TN03_ONLY_IF_FULL_QA_AND_QUOTA",
+    "NEXT_FREE_EXISTING_BODY_PATCH_AFTER_DISTINCTNESS_GATE"
   ],
   "queue": [
     {
@@ -149,8 +147,25 @@
       "reference": [
         "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf"
       ],
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "1 free post only after confirmed healthy"
+      "status": "NATIVE_PUBLISHED_ORDINARY_VISIBLE_SITEMAP_QA_PENDING",
+      "quota": "1 free post only after confirmed healthy",
+      "lastAction": {
+        "date": "2026-12-26",
+        "postId": 927,
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryBrowserVisible": true,
+        "canonicalSelf": true,
+        "robots": "max-image-preview:large",
+        "sitemap": false,
+        "httpStatusNotIndependentlyCaptured": true,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-26-round4-publication-receipt.json"
+      },
+      "nativeIndexRequest": {
+        "accepted": false,
+        "status": "NOT_REQUESTED_QA_PENDING"
+      }
     },
     {
       "rank": 6,
@@ -165,8 +180,25 @@
         "https://mikrotik.com/product/hex_s_2025",
         "https://mikrotik.com/product/rbm33g"
       ],
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "1 free post only after confirmed healthy"
+      "status": "NATIVE_PUBLISHED_ORDINARY_VISIBLE_SITEMAP_QA_PENDING",
+      "quota": "1 free post only after confirmed healthy",
+      "lastAction": {
+        "date": "2026-12-26",
+        "postId": 928,
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryBrowserVisible": true,
+        "canonicalSelf": true,
+        "robots": "max-image-preview:large",
+        "sitemap": false,
+        "httpStatusNotIndependentlyCaptured": true,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-26-round4-publication-receipt.json"
+      },
+      "nativeIndexRequest": {
+        "accepted": false,
+        "status": "NOT_REQUESTED_QA_PENDING"
+      }
     },
     {
       "rank": 7,
@@ -471,7 +503,8 @@
     "2026-12-26 checkpoint: four exact public-source saves are done; do not re-apply, including if ordinary cache remains stale. For any future action, verify normal public content marker and link/CTA first, and use only actual owner-approved cache support if required. TN18/TN05 skipped as already covered.",
     "2026-12-26 round 2: four earlier updates were confirmed on expired normal cache, never replay. TN01 new article visible but not yet enumerated in advertised post sitemap; reason unknown, no duplicate publication, no indexing request. TN06 native exact, ordinary marker still HIT; verify later. Dependent branch service patch held per sitemap gate.",
     "2026-12-26 native GSC requests accepted for TN16/TN17/TN13/TN12 only after public QA. Do not equate acceptance with indexing or retry. TN01 sitemap and TN06 ordinary marker gates remain open.",
-    "2026-12-26 round 3: TN01/TN06 normal public and post sitemap verified; two native GSC requests accepted without index guarantee or repeats. Branch service and B2B exact native published minimal patches; public HIT marker absent, do not replay, no indexing request pending visible QA."
+    "2026-12-26 round 3: TN01/TN06 normal public and post sitemap verified; two native GSC requests accepted without index guarantee or repeats. Branch service and B2B exact native published minimal patches; public HIT marker absent, do not replay, no indexing request pending visible QA.",
+    "2026-12-26 round 4: prior two commercial public markers and links verified in normal browser with canonical and sitemap; both official GSC requests accepted, do not repeat. TN02/TN03 exact native publish and ordinary browser visible; sitemap enumeration and independent HTTP code recheck pending, do not re-publish or request indexing now. Free post credits exhausted; no paid actions."
   ],
   "previousCheck": {
     "officialWordPress": {
@@ -562,22 +595,43 @@
     {
       "id": "TN01-SERVICE-LINK",
       "url": "https://tehnet.ir/services/branch-connectivity/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED_GSC_REQUEST_ACCEPTED",
       "postId": 777,
       "sourceDependency": "TN01 verified in sitemap and visible article",
       "noRepeat": true,
-      "indexRequest": "NOT_REQUESTED_QA_PENDING",
-      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json"
+      "indexRequest": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEX_CONFIRMED",
+      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json",
+      "latestReceipt": "seo/2026-12-26-round4-publication-receipt.json"
     },
     {
       "id": "B2B-QUOTE-COMPARABILITY",
       "url": "https://tehnet.ir/b2b/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED_GSC_REQUEST_ACCEPTED",
       "postId": 194,
       "scope": "separate from primary 20; commercial existing body only",
       "noRepeat": true,
-      "indexRequest": "NOT_REQUESTED_QA_PENDING",
-      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json"
+      "indexRequest": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEX_CONFIRMED",
+      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json",
+      "latestReceipt": "seo/2026-12-26-round4-publication-receipt.json"
     }
-  ]
+  ],
+  "priorRoundCheck3": {
+    "date": "2026-12-26",
+    "timeAsiaTehran": "17:17+",
+    "officialWordPress": "Active",
+    "priorSixPublicQa": "TN16/TN17/TN13/TN12/TN01/TN06 fully ordinary public verified and included in post sitemap",
+    "nativeGscRequests": "6 previously accepted individual requests, not actual indexed; no repeat",
+    "latestRound": {
+      "currentPublishedExistingBodyWrites": 2,
+      "publicNewMarkersVisible": 0,
+      "pendingCacheQa": true,
+      "normalHttp200": 2,
+      "selfCanonical": 2,
+      "sitemapIncluded": 2,
+      "freeCreditsUsed": 0,
+      "indexRequestsForCurrentTwo": 0,
+      "receipt": "seo/2026-12-26-round3-commercial-patches-receipt.json",
+      "receiptCommit": "fbf06587c919b571d6da128bf098cbffb1f69f6f"
+    }
+  }
 }
