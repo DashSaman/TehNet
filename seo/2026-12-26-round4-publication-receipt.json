@@ -1,0 +1,106 @@
+{
+  "date": "2026-12-26",
+  "scope": "Public nonconfidential TehNet editorial QA and release, no private GSC data",
+  "prepublicationCheckpoint": {
+    "path": "seo/2026-12-26-round4-prepublication-checkpoint.json",
+    "commit": "3b67b477d5afa74772a2c0e42ffd30a8f8fe6019"
+  },
+  "availability": {
+    "nativeWPWriter": "Active",
+    "robots": "ordinary readable, advertised wp-sitemap.xml",
+    "sitemapPageIncludesBothCommercial": true,
+    "sitemapPostCount": 116,
+    "freePostCreditsBefore": 2,
+    "freePostCreditsAfter": 0,
+    "paidActions": 0
+  },
+  "priorCommercial": [
+    {
+      "id": "TN01-SERVICE-LINK",
+      "postId": 777,
+      "url": "https://tehnet.ir/services/branch-connectivity/",
+      "ordinaryNewMarker": true,
+      "canonicalSelf": true,
+      "h1": 1,
+      "robots": "max-image-preview:large",
+      "newArticleLinkVisible": true,
+      "serviceCtaVisible": true,
+      "sitemapIncluded": true,
+      "gsc": {
+        "requestAccepted": true,
+        "actualIndexNotConfirmed": true,
+        "noRepeat": true
+      }
+    },
+    {
+      "id": "B2B-QUOTE-COMPARABILITY",
+      "postId": 194,
+      "url": "https://tehnet.ir/b2b/",
+      "ordinaryNewMarker": true,
+      "canonicalSelf": true,
+      "h1": 1,
+      "robots": "max-image-preview:large",
+      "quoteWorkflowVisible": true,
+      "shopLinkVisible": true,
+      "sitemapIncluded": true,
+      "gsc": {
+        "requestAccepted": true,
+        "actualIndexNotConfirmed": true,
+        "noRepeat": true
+      }
+    }
+  ],
+  "newPosts": [
+    {
+      "id": "TN02",
+      "postId": 927,
+      "url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "words": 759,
+      "nativeDraftReadExact": true,
+      "nativePublished": true,
+      "nativePublishedReadExact": true,
+      "ordinaryBrowserVisible": true,
+      "canonicalSelf": true,
+      "h1": 1,
+      "robots": "max-image-preview:large",
+      "tables": 2,
+      "markerExample": true,
+      "serviceLink": true,
+      "sitemapIncluded": false,
+      "httpStatusNotIndependentlyCaptured": true,
+      "indexRequest": "HELD_PENDING_SITEMAP_AND_HTTP_QA",
+      "noReplay": true
+    },
+    {
+      "id": "TN03",
+      "postId": 928,
+      "url": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+      "words": 690,
+      "nativeDraftReadExact": true,
+      "nativePublished": true,
+      "nativePublishedReadExact": true,
+      "ordinaryBrowserVisible": true,
+      "canonicalSelf": true,
+      "h1": 1,
+      "robots": "max-image-preview:large",
+      "tables": 2,
+      "markerExample": true,
+      "quoteLink": true,
+      "serviceLink": true,
+      "sitemapIncluded": false,
+      "httpStatusNotIndependentlyCaptured": true,
+      "indexRequest": "HELD_PENDING_SITEMAP_AND_HTTP_QA",
+      "noReplay": true
+    }
+  ],
+  "newFeaturedImages": 0,
+  "limitations": [
+    "Both new articles rendered on ordinary public URLs and exact native publish readback; HTTP status code not independently captured in browser and advertised post sitemap still had 116 entries without the two new URLs. Recheck after normal expiry, no duplicate publication or forced purge. No request on new articles yet.",
+    "No growth or conversion claim. WPWriter free publication allowance exhausted; no purchases. No sensitive data."
+  ],
+  "next": [
+    "Recheck ordinary status + sitemap for both articles once after natural cache expiry, then only authorized individual GSC if clean and quota.",
+    "No replays of 8 previously accepted requests.",
+    "Use small free existing-body patches for high-intent pages only following additional evidence, with backups and QA."
+  ]
+}
