@@ -72,6 +72,13 @@
         "timeAsiaTehran": "14:50",
         "canonicalSelf": true,
         "indexable": true
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": true,
+        "status": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEXED_CONFIRMED",
+        "noAutomaticRetry": true,
+        "receipt": "seo/2026-12-26-native-gsc-indexing-request-receipt.json"
       }
     },
     {
@@ -102,6 +109,11 @@
         "sitemap": false,
         "noRepeat": true,
         "receipt": "seo/2026-12-26-round2-publication-receipt.json"
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": false,
+        "status": "NOT_REQUESTED_QA_PENDING"
       }
     },
     {
@@ -178,6 +190,13 @@
         "timeAsiaTehran": "14:50",
         "canonicalSelf": true,
         "indexable": true
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": true,
+        "status": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEXED_CONFIRMED",
+        "noAutomaticRetry": true,
+        "receipt": "seo/2026-12-26-native-gsc-indexing-request-receipt.json"
       }
     },
     {
@@ -205,6 +224,13 @@
         "timeAsiaTehran": "14:50",
         "canonicalSelf": true,
         "indexable": true
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": true,
+        "status": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEXED_CONFIRMED",
+        "noAutomaticRetry": true,
+        "receipt": "seo/2026-12-26-native-gsc-indexing-request-receipt.json"
       }
     },
     {
@@ -232,6 +258,11 @@
         "sitemap": true,
         "noRepeat": true,
         "receipt": "seo/2026-12-26-round2-publication-receipt.json"
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": false,
+        "status": "NOT_REQUESTED_QA_PENDING"
       }
     },
     {
@@ -259,6 +290,13 @@
         "timeAsiaTehran": "14:50",
         "canonicalSelf": true,
         "indexable": true
+      },
+      "nativeIndexRequest": {
+        "date": "2026-12-26",
+        "accepted": true,
+        "status": "REQUEST_ACCEPTED_PRIORITY_CRAWL_QUEUE_NOT_INDEXED_CONFIRMED",
+        "noAutomaticRetry": true,
+        "receipt": "seo/2026-12-26-native-gsc-indexing-request-receipt.json"
       }
     },
     {
@@ -425,7 +463,8 @@
     "After any valid change: authenticated exact readback, ordinary HTTP200, canonical self, no noindex/X-Robots-Tag, visible body/links, sitemap inclusion; if stale cached variant, document without replay or purge.",
     "No actual publication while native REST 502; no index request now; no ranking/traffic/lead claims.",
     "2026-12-26 checkpoint: four exact public-source saves are done; do not re-apply, including if ordinary cache remains stale. For any future action, verify normal public content marker and link/CTA first, and use only actual owner-approved cache support if required. TN18/TN05 skipped as already covered.",
-    "2026-12-26 round 2: four earlier updates were confirmed on expired normal cache, never replay. TN01 new article visible but not yet enumerated in advertised post sitemap; reason unknown, no duplicate publication, no indexing request. TN06 native exact, ordinary marker still HIT; verify later. Dependent branch service patch held per sitemap gate."
+    "2026-12-26 round 2: four earlier updates were confirmed on expired normal cache, never replay. TN01 new article visible but not yet enumerated in advertised post sitemap; reason unknown, no duplicate publication, no indexing request. TN06 native exact, ordinary marker still HIT; verify later. Dependent branch service patch held per sitemap gate.",
+    "2026-12-26 native GSC requests accepted for TN16/TN17/TN13/TN12 only after public QA. Do not equate acceptance with indexing or retry. TN01 sitemap and TN06 ordinary marker gates remain open."
   ],
   "previousCheck": {
     "officialWordPress": {
@@ -472,5 +511,18 @@
     "backupCommit": "728a0889e6dfac34d785c77f438595274cfbf47f",
     "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
     "receiptCommit": "d26efb4c08e6accc9b76c660a3851191390b8df7"
+  },
+  "nativeGscFollowup": {
+    "date": "2026-12-26",
+    "operator": "authorized coordinating operator",
+    "receipt": "seo/2026-12-26-native-gsc-indexing-request-receipt.json",
+    "commit": "2f10bc348effc9c8ad7def1b48ff141729f3c343",
+    "requestsAccepted": 4,
+    "retries": 0,
+    "indexStatus": "NOT_CONFIRMED_BY_REQUEST",
+    "pendingQaNoRequests": [
+      "TN01",
+      "TN06"
+    ]
   }
 }
