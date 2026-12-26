@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-26",
+  "timeAsiaTehran": "14:55",
+  "scope": "Second bounded real editorial round after prior four public QA passed. Two independent high-intent actions; one dependent service improvement held. No private GSC data, no infrastructure, form, pricing, security or settings changes.",
+  "previous4": {
+    "status": "ALL_4_PUBLIC_VERIFIED",
+    "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+    "commit": "3166fd9c6773e6c40d12a1f9c2b7426c6a553b64"
+  },
+  "backup": {
+    "file": "seo/2026-12-26-round2-publication-backup.json",
+    "commit": "ebf1175ca3e91484a75e988450ffcedde5ef6350"
+  },
+  "items": [
+    {
+      "id": "TN01",
+      "wpPostId": 922,
+      "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "status": "PUBLISHED_PUBLIC_VISIBLE_SITEMAP_PENDING",
+      "nativeDraftExact": true,
+      "nativePublishedExact": true,
+      "nativePublished": true,
+      "bodyWords": 748,
+      "category": "آموزش شبکه",
+      "featuredImage": false,
+      "freePostUnitsUsed": 1,
+      "publicQa": {
+        "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+        "http": 200,
+        "final": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+        "canonicalSelf": true,
+        "robots": "<meta name='robots' content='max-image-preview:large' />",
+        "xrobots": null,
+        "cache": "MISS",
+        "marker": true,
+        "cta": true,
+        "sources": true,
+        "tableCount": 2,
+        "h1Count": 1
+      },
+      "sitemapIncluded": false,
+      "evidence": "Official FOA design/install references; targeted all-status inventory shows adjacent SFP and interfloor pages but no interbuilding procurement/acceptance guide. Official public REST slug query returned []. Two competitor service pages informed intent only; no copying. Both sources and all eight internal destination URLs passed current check; actual form anchor confirmed. Public text/CTA/sources/H1 confirmed on normal MISS. Sitemap inclusion absent at first post-publish and later independent TN06 sitemap QA; no assumption about cause, no replays or purges.",
+      "next": "Inspect advertised sitemap policy via approved read-only source / support and verify next ordinary inclusion; request indexing only after gate per owner."
+    },
+    {
+      "id": "TN06",
+      "wpPostId": 310,
+      "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "nativePublishedExact": true,
+      "nativePublished": true,
+      "beforeWords": 194,
+      "afterWords": 285,
+      "freePostUnitsUsed": 0,
+      "publicQa": {
+        "http": 200,
+        "final": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+        "canonicalSelf": true,
+        "robots": "<meta name='robots' content='max-image-preview:large' />",
+        "xrobots": null,
+        "cache": "HIT",
+        "marker": false,
+        "cta": true,
+        "contextualLinks": true
+      },
+      "sitemapIncluded": true,
+      "next": "One ordinary URL check after natural cache expiry only; do not repeat."
+    },
+    {
+      "id": "TN01-SERVICE-LINK",
+      "url": "https://tehnet.ir/services/branch-connectivity/",
+      "status": "HELD_DEPENDENT_SITEMAP_GATE_NO_WRITE",
+      "reason": "Exact source backup and one proposed paragraph ready. New dependent article public marker/canonical passed but sitemap inclusion absent; do not link until confirmed per gate."
+    }
+  ],
+  "commerceIndexabilityReadOnly": [
+    {
+      "url": "https://tehnet.ir/shop/",
+      "http": 200,
+      "canonicalSelf": true,
+      "noNoindex": true
+    },
+    {
+      "url": "https://tehnet.ir/b2b/",
+      "http": 200,
+      "canonicalSelf": true,
+      "noNoindex": true
+    }
+  ],
+  "sitemapAfter": {
+    "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "http": 200,
+    "count": 115,
+    "cache": "BYPASS",
+    "note": "New post not listed; existing TN06 retained. Indexability isn't index status."
+  },
+  "freePostsRemaining": 2,
+  "paidActions": 0,
+  "indexRequests": 0,
+  "repeatWrites": 0,
+  "sourceImageNote": "Free provider images exhausted; no images purchased, no key/account change. No featured image yet.",
+  "next": "Do not replay any changes. Verify TN06 ordinary marker. Read sitemap source/policy through official authorized access; confirm TN01 inclusion in next normal check. Hold dependent service link until complete. Existing four QA-passed URLs are eligible for standard authorized GSC inspection within actual quota."
+}
