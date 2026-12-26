@@ -1,3 +1,7 @@
+## CURRENT SEO INDEXING REQUEST CHECKPOINT — 2026-12-26
+
+پس از QA عمومی چهار URL مجاز TN16/TN17/TN13/TN12، اپراتور هماهنگ‌کننده در Google Search Console رسمی برای هر URL یک درخواست ایندکس ثبت کرد؛ هر چهار دیالوگ پذیرش «Indexing requested / URL was added to a priority crawl queue» دریافت شدند. **این پذیرش، ایندکس واقعی یا تضمین رتبه/زمان خزش نیست.** هیچ تکرار خودکاری انجام نشد. TN01 به‌دلیل sitemap معلق و TN06 به‌دلیل marker نسخه عادی معلق، درخواست نداشتند؛ سایر کارها و گیت‌ها تغییر نکردند. [رسید عمومی عملیاتی](seo/2026-12-26-native-gsc-indexing-request-receipt.json) · [صف فعلی](seo/2026-12-25-priority-release-queue.json). گزارش و ارقام خصوصی GSC منتشر نشده‌اند. قدم بعد: تکمیل QA همین دو مورد و پایش وضعیت واقعی ایندکس طبق سهمیه و برنامه؛ نه تکرار درخواست پذیرفته‌شده.
+
 ## CURRENT SEO OPERATIONAL CHECKPOINT — 2026-12-26 14:55 Tehran
 
 شاخه رشد ارگانیک: در 14:50 چهار انتشار TN16/TN17/TN13/TN12 بعد از انقضای طبیعی کش در URL عادی کاملاً تأیید شدند (متن، لینک/CTA، 200، canonical، robots و sitemap)؛ تکرار ممنوع. [رسید QA عمومی](seo/2026-12-26-priority-4-public-qa-followup.json).
