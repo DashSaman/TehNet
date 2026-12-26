@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-26",
+  "scope": "Public nonconfidential operational receipt of authorized native Google Search Console requests made by the coordinating operator after ordinary public QA. No private GSC performance report, account details, coverage figures or screenshots.",
+  "priorQa": "seo/2026-12-26-priority-4-public-qa-followup.json",
+  "priorQaCommit": "3166fd9c6773e6c40d12a1f9c2b7426c6a553b64",
+  "result": "4/4 requests accepted individually; no retries.",
+  "requests": [
+    {
+      "queue_id": "TN16",
+      "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+      "method": "official Google Search Console URL Inspection / Request Indexing",
+      "accepted": true,
+      "dialog": "Indexing requested / URL was added to a priority crawl queue",
+      "indexStatus": "NOT_CONFIRMED_BY_REQUEST"
+    },
+    {
+      "queue_id": "TN17",
+      "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+      "method": "official Google Search Console URL Inspection / Request Indexing",
+      "accepted": true,
+      "dialog": "Indexing requested / URL was added to a priority crawl queue",
+      "indexStatus": "NOT_CONFIRMED_BY_REQUEST"
+    },
+    {
+      "queue_id": "TN13",
+      "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+      "method": "official Google Search Console URL Inspection / Request Indexing",
+      "accepted": true,
+      "dialog": "Indexing requested / URL was added to a priority crawl queue",
+      "indexStatus": "NOT_CONFIRMED_BY_REQUEST"
+    },
+    {
+      "queue_id": "TN12",
+      "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+      "method": "official Google Search Console URL Inspection / Request Indexing",
+      "accepted": true,
+      "dialog": "Indexing requested / URL was added to a priority crawl queue",
+      "indexStatus": "NOT_CONFIRMED_BY_REQUEST"
+    }
+  ],
+  "notRequested": [
+    {
+      "queue_id": "TN01",
+      "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "reason": "Sitemap inclusion QA pending."
+    },
+    {
+      "queue_id": "TN06",
+      "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "reason": "Ordinary public content marker / cache QA pending."
+    }
+  ],
+  "note": "A priority crawl request does not guarantee indexing, crawl timing, discoverability, ranking, traffic, or leads. No additional live action or retry. Verify actual Google index status later through authorized native access as quota and schedule permit."
+}
