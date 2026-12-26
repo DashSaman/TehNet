@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-26",
+  "scope": "Public nonconfidential receipt from authorized coordinating operator for two independently accepted official native Google Search Console requests after full ordinary QA. No private GSC reports, metrics, accounts, or screenshots.",
+  "priorQa": "seo/2026-12-26-round2-public-qa-followup.json",
+  "priorQaCommit": "a817a1f02280cf3d3ab33976836db89c5dc46fcd",
+  "requests": [
+    {
+      "queue_id": "TN01",
+      "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "accepted": true,
+      "method": "official native Google Search Console URL Inspection / Request Indexing",
+      "dialog": "URL was added to a priority crawl queue",
+      "indexStatus": "INDEXING_NOT_CONFIRMED_BY_REQUEST"
+    },
+    {
+      "queue_id": "TN06",
+      "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "accepted": true,
+      "method": "official native Google Search Console URL Inspection / Request Indexing",
+      "dialog": "URL was added to a priority crawl queue",
+      "indexStatus": "INDEXING_NOT_CONFIRMED_BY_REQUEST"
+    }
+  ],
+  "retries": 0,
+  "previousFour": "Prior four acceptance receipts already recorded; no repeat.",
+  "qualitativeCrawlObservation": "Coordinating operator observed recent host-level robots fetching / connectivity failures; DNS acceptable and robots files valid in settings. This is a qualitative operational concern, not a causal ranking diagnosis; no private figures or exact report published. Current ordinary HTTP QA passed, continued stability monitoring remains important.",
+  "notRequested": [
+    "https://tehnet.ir/services/branch-connectivity/",
+    "https://tehnet.ir/b2b/"
+  ],
+  "reasonNotRequested": "Current newly patched pages await ordinary public marker QA after natural cache expiry.",
+  "note": "Accepted priority crawl request does not establish indexed status, crawl timing, ranking, or leads. No retries, no extra requests."
+}
