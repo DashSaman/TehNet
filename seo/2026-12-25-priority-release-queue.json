@@ -2,37 +2,29 @@
   "date": "2026-12-25",
   "scope": "TehNet organic queue prioritization: 20 primary offline prepared items, 3 reserve articles. Public nonconfidential; no MyTel, private GSC data, or sensitive account/host information.",
   "rankingMethod": "Editorial qualitative buyer/implementation/support intent, existing-page value and freshness, minimal scope/free quota, competitor intent and source evidence retained in prior payload. No fresh native page×query or demand data; rank is a work priority not search ranking or traffic projection.",
-  "status": "PARTIAL_NATIVE_PUBLISHED_PUBLIC_CACHE_QA_PENDING",
+  "status": "FOUR_PUBLIC_VERIFIED_TWO_NEW_NATIVE_PUBLISHED_QA_PARTIAL",
   "currentCheck": {
     "date": "2026-12-26",
-    "timeAsiaTehran": "14:35",
-    "officialWordPress": {
-      "method": "official WPWriter get_site_status plus scoped exact patch and readback",
-      "result": "Active; four existing published posts changed and exact full-body readback passed",
-      "sourceAccessible": true
-    },
-    "publicNormalURLs": {
-      "http200": 4,
-      "selfCanonical": 4,
-      "indexableWithoutNoindexNofollow": 4,
-      "sitemapIncluded": 4,
-      "newTextVisible": 0,
-      "cacheHITCaptured": 3,
-      "reason": "normal cached variant still lacks new marker; no replays or purges; public new-text QA pending"
-    },
-    "creditUsed": 0,
-    "wordpressDrafts": 0,
-    "existingPublishedBodyWrites": 4,
-    "newPosts": 0,
+    "timeAsiaTehran": "14:55",
+    "currentAvailability": "home, REST and official WPWriter active; ordinary targets and article HTTP200",
+    "priorFourNowFullyVerified": true,
+    "priorFourReceipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+    "newPostsPublished": 1,
+    "publishedExistingBodyWrites": 1,
+    "newPublicVisibleTextCount": 1,
+    "newArticleSitemapPending": true,
+    "existingBodyMarkerPending": true,
+    "dependentServiceChangeHeld": 1,
     "indexRequests": 0,
-    "backupCommit": "728a0889e6dfac34d785c77f438595274cfbf47f",
-    "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
-    "receiptCommit": "d26efb4c08e6accc9b76c660a3851191390b8df7"
+    "paidActions": 0,
+    "freePostsRemaining": 2,
+    "receipt": "seo/2026-12-26-round2-publication-receipt.json",
+    "receiptCommit": "c7f8b0968ab8cc090850ca6233771ff6cd290de9"
   },
   "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
-    "VERIFY_PUBLIC_TN16_TN17_TN13_TN12_BEFORE_REPLAY_NONE",
-    "TN01",
+    "VERIFY_TN01_SITEMAP_AND_TN06_ORDINARY_MARKER_NO_REWRITE",
+    "TN01-SERVICE-LINK_IF_TN01_SITEMAP_PASS",
     "TN02",
     "TN03"
   ],
@@ -65,7 +57,7 @@
       "reason_fa": "نیت انتخاب پیمانکار پشتیبانی حضوری یا راه‌دور و قرارداد تکرارشونده؛ تغییر کوچک در صفحه موجود.",
       "distinctness_gate_fa": "محدوده واقعی قرارداد و شهر را تأیید کنید؛ قول زمان یا SLA جدید ندهید.",
       "reference": "https://tehnet.ir/network-support-contract-guide/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED",
       "quota": "small patch free, never replace whole body if no need",
       "lastAction": {
         "date": "2026-12-26",
@@ -73,10 +65,13 @@
         "nativeReadbackExact": true,
         "published": true,
         "ordinaryHttp": 200,
-        "publicMarker": false,
+        "publicMarker": true,
         "sitemap": true,
-        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
-        "noRepeat": true
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "noRepeat": true,
+        "timeAsiaTehran": "14:50",
+        "canonicalSelf": true,
+        "indexable": true
       }
     },
     {
@@ -92,8 +87,22 @@
         "https://www.thefoa.org/tech/ref/basic/design.html",
         "https://www.thefoa.org/tech/guides/INSTL.pdf"
       ],
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "1 free post only after confirmed healthy"
+      "status": "PUBLISHED_PUBLIC_VISIBLE_SITEMAP_PENDING",
+      "quota": "1 free post only after confirmed healthy",
+      "lastAction": {
+        "date": "2026-12-26",
+        "postId": 922,
+        "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": true,
+        "canonicalSelf": true,
+        "indexable": true,
+        "sitemap": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-26-round2-publication-receipt.json"
+      }
     },
     {
       "rank": 4,
@@ -154,7 +163,7 @@
       "reason_fa": "تصمیم بازسازی یا اجرای مجدد شبکه؛ موقعیت فروش پروژه واقعی.",
       "distinctness_gate_fa": "معیار هزینه/ریسک موجود را دوباره ننویسید.",
       "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED",
       "quota": "small patch free, never replace whole body if no need",
       "lastAction": {
         "date": "2026-12-26",
@@ -162,10 +171,13 @@
         "nativeReadbackExact": true,
         "published": true,
         "ordinaryHttp": 200,
-        "publicMarker": false,
+        "publicMarker": true,
         "sitemap": true,
-        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
-        "noRepeat": true
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "noRepeat": true,
+        "timeAsiaTehran": "14:50",
+        "canonicalSelf": true,
+        "indexable": true
       }
     },
     {
@@ -178,7 +190,7 @@
       "reason_fa": "تحویل از پیمانکار قبلی؛ احتمال تبدیل به قرارداد پشتیبانی.",
       "distinctness_gate_fa": "هیچ تنظیم حساب یا دسترسی را تغییر ندهید.",
       "reference": "https://tehnet.ir/network-change-followup-5-30-120/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED",
       "quota": "small patch free, never replace whole body if no need",
       "lastAction": {
         "date": "2026-12-26",
@@ -186,10 +198,13 @@
         "nativeReadbackExact": true,
         "published": true,
         "ordinaryHttp": 200,
-        "publicMarker": false,
+        "publicMarker": true,
         "sitemap": true,
-        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
-        "noRepeat": true
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "noRepeat": true,
+        "timeAsiaTehran": "14:50",
+        "canonicalSelf": true,
+        "indexable": true
       }
     },
     {
@@ -202,8 +217,22 @@
       "reason_fa": "پذیرش وای‌فای اداری و نیاز نصب؛ ماتریس برنامه‌ها قابل عمل.",
       "distinctness_gate_fa": "آستانه و تست واقعی را بر اساس شرایط توافقی بیان کنید.",
       "reference": "https://tehnet.ir/wifi-rssi-snr-channel-congestion/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "postId": 310,
+        "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": false,
+        "canonicalSelf": true,
+        "indexable": true,
+        "sitemap": true,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-26-round2-publication-receipt.json"
+      }
     },
     {
       "rank": 10,
@@ -215,7 +244,7 @@
       "reason_fa": "ارتباط اینترنت پشتیبان و کاهش وقفه؛ نیاز طراحی/تحویل.",
       "distinctness_gate_fa": "آزمون خرابی فقط فرضی/برنامه‌ریزی و در پنجره مجاز، نه تغییر زنده.",
       "reference": "https://tehnet.ir/routeros-route-distance-failover-lab/",
-      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "status": "NATIVE_PUBLISHED_AND_ORDINARY_PUBLIC_VERIFIED",
       "quota": "small patch free, never replace whole body if no need",
       "lastAction": {
         "date": "2026-12-26",
@@ -223,10 +252,13 @@
         "nativeReadbackExact": true,
         "published": true,
         "ordinaryHttp": 200,
-        "publicMarker": false,
+        "publicMarker": true,
         "sitemap": true,
-        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
-        "noRepeat": true
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "noRepeat": true,
+        "timeAsiaTehran": "14:50",
+        "canonicalSelf": true,
+        "indexable": true
       }
     },
     {
@@ -392,7 +424,8 @@
     "For new: source and competitor claim verification, internal ordinary URLs HTTP200/self-canonical/indexability, relevant existing CTA; verify current free quota before draft, save only distinct high-quality article, native draft readback, publish once.",
     "After any valid change: authenticated exact readback, ordinary HTTP200, canonical self, no noindex/X-Robots-Tag, visible body/links, sitemap inclusion; if stale cached variant, document without replay or purge.",
     "No actual publication while native REST 502; no index request now; no ranking/traffic/lead claims.",
-    "2026-12-26 checkpoint: four exact public-source saves are done; do not re-apply, including if ordinary cache remains stale. For any future action, verify normal public content marker and link/CTA first, and use only actual owner-approved cache support if required. TN18/TN05 skipped as already covered."
+    "2026-12-26 checkpoint: four exact public-source saves are done; do not re-apply, including if ordinary cache remains stale. For any future action, verify normal public content marker and link/CTA first, and use only actual owner-approved cache support if required. TN18/TN05 skipped as already covered.",
+    "2026-12-26 round 2: four earlier updates were confirmed on expired normal cache, never replay. TN01 new article visible but not yet enumerated in advertised post sitemap; reason unknown, no duplicate publication, no indexing request. TN06 native exact, ordinary marker still HIT; verify later. Dependent branch service patch held per sitemap gate."
   ],
   "previousCheck": {
     "officialWordPress": {
@@ -413,5 +446,31 @@
     "liveWrites": 0,
     "indexRequests": 0,
     "rootCause": "UNKNOWN; do not infer entire site outage. Prior wave 15/16 public links HTTP502 and 1/16 200, today native connector remains blocked and one public URL 200. No retry loop."
+  },
+  "priorRoundCheck": {
+    "date": "2026-12-26",
+    "timeAsiaTehran": "14:35",
+    "officialWordPress": {
+      "method": "official WPWriter get_site_status plus scoped exact patch and readback",
+      "result": "Active; four existing published posts changed and exact full-body readback passed",
+      "sourceAccessible": true
+    },
+    "publicNormalURLs": {
+      "http200": 4,
+      "selfCanonical": 4,
+      "indexableWithoutNoindexNofollow": 4,
+      "sitemapIncluded": 4,
+      "newTextVisible": 0,
+      "cacheHITCaptured": 3,
+      "reason": "normal cached variant still lacks new marker; no replays or purges; public new-text QA pending"
+    },
+    "creditUsed": 0,
+    "wordpressDrafts": 0,
+    "existingPublishedBodyWrites": 4,
+    "newPosts": 0,
+    "indexRequests": 0,
+    "backupCommit": "728a0889e6dfac34d785c77f438595274cfbf47f",
+    "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+    "receiptCommit": "d26efb4c08e6accc9b76c660a3851191390b8df7"
   }
 }
