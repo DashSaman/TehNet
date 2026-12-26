@@ -2,32 +2,39 @@
   "date": "2026-12-25",
   "scope": "TehNet organic queue prioritization: 20 primary offline prepared items, 3 reserve articles. Public nonconfidential; no MyTel, private GSC data, or sensitive account/host information.",
   "rankingMethod": "Editorial qualitative buyer/implementation/support intent, existing-page value and freshness, minimal scope/free quota, competitor intent and source evidence retained in prior payload. No fresh native page×query or demand data; rank is a work priority not search ranking or traffic projection.",
-  "status": "ORDERED_BLOCKED_NATIVE_REST_HTTP_502",
+  "status": "PARTIAL_NATIVE_PUBLISHED_PUBLIC_CACHE_QA_PENDING",
   "currentCheck": {
+    "date": "2026-12-26",
+    "timeAsiaTehran": "14:35",
     "officialWordPress": {
-      "method": "authenticated WPWriter list_posts(status:any,limit:100)",
-      "result": "WordPress REST query failed (502): HTML error page instead of WordPress REST JSON response",
-      "sourceAccessible": false
+      "method": "official WPWriter get_site_status plus scoped exact patch and readback",
+      "result": "Active; four existing published posts changed and exact full-body readback passed",
+      "sourceAccessible": true
     },
-    "publicNormalURL": {
-      "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
-      "http": 200,
-      "contentType": "text/html; charset=UTF-8",
-      "finalURL": "https://tehnet.ir/network-project-quote-intake-evidence/",
-      "note": "Read-only normal URL result, no query-string bypass. Does not prove complete site health or authenticated source; canonical/index/sitemap not tested because no write."
+    "publicNormalURLs": {
+      "http200": 4,
+      "selfCanonical": 4,
+      "indexableWithoutNoindexNofollow": 4,
+      "sitemapIncluded": 4,
+      "newTextVisible": 0,
+      "cacheHITCaptured": 3,
+      "reason": "normal cached variant still lacks new marker; no replays or purges; public new-text QA pending"
     },
-    "freeNewPostsRemaining": 3,
     "creditUsed": 0,
     "wordpressDrafts": 0,
-    "liveWrites": 0,
+    "existingPublishedBodyWrites": 4,
+    "newPosts": 0,
     "indexRequests": 0,
-    "rootCause": "UNKNOWN; do not infer entire site outage. Prior wave 15/16 public links HTTP502 and 1/16 200, today native connector remains blocked and one public URL 200. No retry loop."
+    "backupCommit": "728a0889e6dfac34d785c77f438595274cfbf47f",
+    "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+    "receiptCommit": "d26efb4c08e6accc9b76c660a3851191390b8df7"
   },
-  "p0": "Restore authorized native source availability through normal hosting/connector support; no DNS/CDN/host/account/security or settings changes, no costs. If source unavailable, stop writes; one check in a later ordinary run after genuine recovery.",
+  "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
-    "TN18",
-    "TN16",
-    "TN01"
+    "VERIFY_PUBLIC_TN16_TN17_TN13_TN12_BEFORE_REPLAY_NONE",
+    "TN01",
+    "TN02",
+    "TN03"
   ],
   "queue": [
     {
@@ -40,8 +47,13 @@
       "reason_fa": "استعلام دقیق پروژه و تبدیل بازدیدکننده به درخواست؛ URL عادی نمونه همین نوبت 200 بود، ولی متن احراز هویت‌شده در دسترس نیست.",
       "distinctness_gate_fa": "اگر این ماتریس داده در بدنه موجود است، بازنویسی نکنید.",
       "reference": "https://tehnet.ir/network-site-survey-deliverables/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "reason": "Current published RFQ template covers proposed fields and existing request CTA/survey link. Replaying would be redundant.",
+        "noRepeat": true
+      }
     },
     {
       "rank": 2,
@@ -53,8 +65,19 @@
       "reason_fa": "نیت انتخاب پیمانکار پشتیبانی حضوری یا راه‌دور و قرارداد تکرارشونده؛ تغییر کوچک در صفحه موجود.",
       "distinctness_gate_fa": "محدوده واقعی قرارداد و شهر را تأیید کنید؛ قول زمان یا SLA جدید ندهید.",
       "reference": "https://tehnet.ir/network-support-contract-guide/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": false,
+        "sitemap": true,
+        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+        "noRepeat": true
+      }
     },
     {
       "rank": 3,
@@ -69,7 +92,7 @@
         "https://www.thefoa.org/tech/ref/basic/design.html",
         "https://www.thefoa.org/tech/guides/INSTL.pdf"
       ],
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "1 free post only after confirmed healthy"
     },
     {
@@ -82,8 +105,13 @@
       "reason_fa": "نیت قیمت کابل‌کشی و مقایسه واقعی پیشنهادها؛ نمونه استعلام بدون قیمت جعلی.",
       "distinctness_gate_fa": "نمونه برگه ۲۴ خروجی نباید تکراری باشد.",
       "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "reason": "Existing 1251-word guide covers 4 categories, excluded costs, hypothetical 26-link office, and links to comparator. Do not duplicate example.",
+        "noRepeat": true
+      }
     },
     {
       "rank": 5,
@@ -97,7 +125,7 @@
       "reference": [
         "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf"
       ],
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "1 free post only after confirmed healthy"
     },
     {
@@ -113,7 +141,7 @@
         "https://mikrotik.com/product/hex_s_2025",
         "https://mikrotik.com/product/rbm33g"
       ],
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "1 free post only after confirmed healthy"
     },
     {
@@ -126,8 +154,19 @@
       "reason_fa": "تصمیم بازسازی یا اجرای مجدد شبکه؛ موقعیت فروش پروژه واقعی.",
       "distinctness_gate_fa": "معیار هزینه/ریسک موجود را دوباره ننویسید.",
       "reference": "https://tehnet.ir/cabling-proposal-apples-to-apples/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": false,
+        "sitemap": true,
+        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+        "noRepeat": true
+      }
     },
     {
       "rank": 8,
@@ -139,8 +178,19 @@
       "reason_fa": "تحویل از پیمانکار قبلی؛ احتمال تبدیل به قرارداد پشتیبانی.",
       "distinctness_gate_fa": "هیچ تنظیم حساب یا دسترسی را تغییر ندهید.",
       "reference": "https://tehnet.ir/network-change-followup-5-30-120/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": false,
+        "sitemap": true,
+        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+        "noRepeat": true
+      }
     },
     {
       "rank": 9,
@@ -152,7 +202,7 @@
       "reason_fa": "پذیرش وای‌فای اداری و نیاز نصب؛ ماتریس برنامه‌ها قابل عمل.",
       "distinctness_gate_fa": "آستانه و تست واقعی را بر اساس شرایط توافقی بیان کنید.",
       "reference": "https://tehnet.ir/wifi-rssi-snr-channel-congestion/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -165,8 +215,19 @@
       "reason_fa": "ارتباط اینترنت پشتیبان و کاهش وقفه؛ نیاز طراحی/تحویل.",
       "distinctness_gate_fa": "آزمون خرابی فقط فرضی/برنامه‌ریزی و در پنجره مجاز، نه تغییر زنده.",
       "reference": "https://tehnet.ir/routeros-route-distance-failover-lab/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "quota": "small patch free, never replace whole body if no need",
+      "lastAction": {
+        "date": "2026-12-26",
+        "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+        "nativeReadbackExact": true,
+        "published": true,
+        "ordinaryHttp": 200,
+        "publicMarker": false,
+        "sitemap": true,
+        "receipt": "seo/2026-12-26-priority-4-publication-receipt.json",
+        "noRepeat": true
+      }
     },
     {
       "rank": 11,
@@ -178,7 +239,7 @@
       "reason_fa": "انتخاب سوئیچ، استعلام تجهیزات و شمارش ظرفیت.",
       "distinctness_gate_fa": "همپوشانی با صفحه سایز سوئیچ موجود.",
       "reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -191,7 +252,7 @@
       "reason_fa": "انتخاب PoE دوربین، تلفن و AP؛ تصحیح بودجه واقعی خرید.",
       "distinctness_gate_fa": "جدا بودن توان پورت/کل و مشخصات سازنده را رعایت کنید.",
       "reference": "https://tehnet.ir/active-passive-poe-compatibility/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -204,7 +265,7 @@
       "reason_fa": "گواهی تست کابل، تفسیر تحویل پیمانکار و کیفیت پروژه.",
       "distinctness_gate_fa": "تعاریف استاندارد و مثال باید با منبع و متن موجود سازگار باشد.",
       "reference": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -217,7 +278,7 @@
       "reason_fa": "صورتجلسه تحویل شبکه؛ نیاز مدیر پروژه و پذیرش کار.",
       "distinctness_gate_fa": "تکرار محتوای تحویل شبکه ممنوع.",
       "reference": "https://tehnet.ir/office-network-handoff-test-owners/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -230,7 +291,7 @@
       "reason_fa": "رفع کندی فایل‌سرور؛ قصد خدمات پشتیبانی و عیب‌یابی.",
       "distinctness_gate_fa": "عدم تکرار پست NAS، تست LAN یا اختلال ذخیره.",
       "reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -243,7 +304,7 @@
       "reason_fa": "تصمیم ظرفیت UPS تجهیزات شبکه؛ نیت خرید تخصصی.",
       "distinctness_gate_fa": "بدون تست واقعی برق، نمودار زمان کار سازنده را مبنا قرار دهید.",
       "reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -256,7 +317,7 @@
       "reason_fa": "پایش شبکه و هشدار قابل تکرار؛ ارتباط با قرارداد مانیتورینگ.",
       "distinctness_gate_fa": "هیچ هشدار یا تنظیم مانیتورینگ زنده تغییر نکند.",
       "reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -269,7 +330,7 @@
       "reason_fa": "مهاجرت VLAN شرکت؛ اجرای خدمات طراحی و کاهش اختلال.",
       "distinctness_gate_fa": "فقط کاربرگ آزمون؛ بدون اجرای دستورات زنده.",
       "reference": "https://tehnet.ir/switch-management-vlan-cutover/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -282,7 +343,7 @@
       "reason_fa": "آزمون سرعت لینک اداری، قصد عیب‌یابی، نسبت به استعلام مستقیم پایین‌تر.",
       "distinctness_gate_fa": "همپوشانی با iPerf3 و راهنمای سه آزمون حذف شود.",
       "reference": "https://tehnet.ir/iperf3-lan-speed-test/",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     },
     {
@@ -295,7 +356,7 @@
       "reason_fa": "DNS داخلی، قصد رفع خطا، نسبت به استعلام مستقیم پایین‌تر.",
       "distinctness_gate_fa": "تغییر DNS واقعی ممنوع و متن موجود/مرجع بررسی شود.",
       "reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
-      "status": "BLOCKED_NATIVE_SOURCE_HTTP_502",
+      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
       "quota": "small patch free, never replace whole body if no need"
     }
   ],
@@ -330,6 +391,27 @@
     "For existing: preview exact current raw text and confirm fresh proposed material adds value; store exact before/after source backup and preserve metadata; minimal single patch only. Skip if already present.",
     "For new: source and competitor claim verification, internal ordinary URLs HTTP200/self-canonical/indexability, relevant existing CTA; verify current free quota before draft, save only distinct high-quality article, native draft readback, publish once.",
     "After any valid change: authenticated exact readback, ordinary HTTP200, canonical self, no noindex/X-Robots-Tag, visible body/links, sitemap inclusion; if stale cached variant, document without replay or purge.",
-    "No actual publication while native REST 502; no index request now; no ranking/traffic/lead claims."
-  ]
+    "No actual publication while native REST 502; no index request now; no ranking/traffic/lead claims.",
+    "2026-12-26 checkpoint: four exact public-source saves are done; do not re-apply, including if ordinary cache remains stale. For any future action, verify normal public content marker and link/CTA first, and use only actual owner-approved cache support if required. TN18/TN05 skipped as already covered."
+  ],
+  "previousCheck": {
+    "officialWordPress": {
+      "method": "authenticated WPWriter list_posts(status:any,limit:100)",
+      "result": "WordPress REST query failed (502): HTML error page instead of WordPress REST JSON response",
+      "sourceAccessible": false
+    },
+    "publicNormalURL": {
+      "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "http": 200,
+      "contentType": "text/html; charset=UTF-8",
+      "finalURL": "https://tehnet.ir/network-project-quote-intake-evidence/",
+      "note": "Read-only normal URL result, no query-string bypass. Does not prove complete site health or authenticated source; canonical/index/sitemap not tested because no write."
+    },
+    "freeNewPostsRemaining": 3,
+    "creditUsed": 0,
+    "wordpressDrafts": 0,
+    "liveWrites": 0,
+    "indexRequests": 0,
+    "rootCause": "UNKNOWN; do not infer entire site outage. Prior wave 15/16 public links HTTP502 and 1/16 200, today native connector remains blocked and one public URL 200. No retry loop."
+  }
 }
