@@ -1,5 +1,5 @@
 # 2026-12-26 — P0 availability incident (public, nonconfidential)
-**Status: BLOCKED — no live edits, drafts, indexing requests, spend, or infrastructure changes.** This is a timed public observation, not an uptime statistic, a root-cause finding, or a claim that the entire site was inaccessible to everyone.
+**Current status: initial P0 recovery verified at 14:06 Asia/Tehran; stability monitoring remains required before editorial publication.** Earlier samples below were blocked. No live editorial changes, drafts, indexing requests or spend; the existing failed web service was started. Timed checks are not an uptime statistic or proof of historical ranking impact.
 
 Normal unauthenticated GET sample at 01:32:32–33 Asia/Tehran (2026-12-25 22:02:32–33 UTC):
 - https://tehnet.ir/ → HTTP 502
@@ -28,3 +28,14 @@ Next four conditional service conversion priorities, subject to confirming the e
 
 ## Authenticated CDN diagnosis — Dec 26 (public nonconfidential)
 Owner-authorized panel read established that both domains use active proxied CDN records targeting a single shared configured origin. No origin address or private account details disclosed. Plan dashboard showed CDN service active, traffic below cap, but detailed logs unavailable without paid upgrade. No verified source-server access through this panel. Shared origin is a material dependency; not proof of exact root cause or confirmed constant downtime. No DNS/CDN/SSL/security changes, direct origin probing, cache purge, restart, costs or publication. Next verify owner-authorized origin management access and investigate exact web/reverse proxy/application/database health and logs before any rollback-safe scoped correction. Continue queue only after verified ordinary public HTTP200, JSON REST, XML sitemap and supported authenticated source read.
+
+## P0 recovery receipt — 2026-12-26 14:06 Asia/Tehran (public, nonconfidential)
+Owner-authorized origin diagnosis established that the shared Nginx web service had failed to start because an external download upstream hostname did not resolve during its startup configuration test. The next configuration test passed; only the existing failed Nginx service was started, and its active state was verified. No server-wide reboot, CDN/DNS change, origin-address exposure, security change, spend, or editorial publication.
+
+One normal unauthenticated GET per endpoint beginning approximately 2026-12-26 10:36 UTC confirmed **4/4 HTTP 200** with unchanged final URLs:
+- https://tehnet.ir/ — HTTP 200.
+- https://tehnet.ir/services/network-support-tehran/ — HTML, correct self-canonical and page title.
+- https://tehnet.ir/wp-json/wp/v2/posts?per_page=1 — JSON.
+- https://tehnet.ir/wp-sitemap-posts-post-1.xml — XML sitemap URL set.
+
+The supported authenticated WPWriter live status read also succeeded. This is an initial recovery pass at the sampled time, not evidence that all routes are healthy or that the underlying external DNS failure cannot recur. Monitor normal public availability and the targeted web service's stability, repeat the ordinary HTTP/REST/sitemap and authenticated-source gate before any editorial change, and preserve the existing distinct release queue. If 502 recurs, pause publishing, collect evidence, and address the confirmed cause through owner-authorized means; do not bypass the CDN, change DNS, or retry writes blindly. No editorial actions counted in this receipt.
