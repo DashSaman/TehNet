@@ -1,0 +1,80 @@
+{
+  "date": "2026-12-26",
+  "timeAsiaTehran": "17:17",
+  "scope": "Follow-up normal public GET once per target and advertised sitemap, native WordPress Active. No GSC request, purge, replay, or live write during this QA.",
+  "items": [
+    {
+      "id": "TN06",
+      "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "http": 200,
+      "canonicalSelf": true,
+      "robots": "<meta name='robots' content='max-image-preview:large' />",
+      "xrobots": null,
+      "cache": "EXPIRED",
+      "marker": true,
+      "title": "چک‌لیست تحویل Wi-Fi دفتر به تفکیک اتاق، پوشش و رومینگ &#8211; تهران نتورک | TehNet",
+      "descriptionPresent": true,
+      "cta": true,
+      "related": true,
+      "h1count": 1,
+      "robotsIndexFollow": true,
+      "sitemapIncluded": true,
+      "status": "NATIVE_AND_ORDINARY_PUBLIC_VERIFIED"
+    },
+    {
+      "id": "TN01",
+      "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "http": 200,
+      "canonicalSelf": true,
+      "robots": "<meta name='robots' content='max-image-preview:large' />",
+      "xrobots": null,
+      "cache": "EXPIRED",
+      "marker": true,
+      "title": "اجرای فیبر نوری بین دو ساختمان؛ راهنمای انتخاب مسیر، استعلام تجهیزات و تحویل لینک &#8211; تهران نتورک | TehNet",
+      "descriptionPresent": true,
+      "cta": true,
+      "related": null,
+      "h1count": 1,
+      "robotsIndexFollow": true,
+      "sitemapIncluded": true,
+      "status": "NATIVE_AND_ORDINARY_PUBLIC_VERIFIED"
+    }
+  ],
+  "actualSitemaps": {
+    "post": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "postsCount": 116,
+    "postHttp": 200,
+    "previouslyOmittedTN01NowIncluded": true,
+    "page": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+    "pageHttp": 200,
+    "pageXmlValid": true,
+    "pageCount": 43,
+    "pageInclusion": {
+      "https://tehnet.ir/shop/": true,
+      "https://tehnet.ir/b2b/": true,
+      "https://tehnet.ir/services/branch-connectivity/": true
+    }
+  },
+  "previous4Gsc": "Already accepted as individual native priority crawl requests, do not repeat; no actual index confirmation.",
+  "commerceReadOnly": [
+    {
+      "url": "https://tehnet.ir/shop/",
+      "http": 200,
+      "canonicalSelf": true,
+      "robots": "no noindex or nofollow",
+      "descriptionPresent": true,
+      "h1Count": 1,
+      "contentObservation": "Rendered product and category catalog, quote workflow, category and product links. Native body short but rendered page substantial; do not infer thinness from raw body alone."
+    },
+    {
+      "url": "https://tehnet.ir/b2b/",
+      "http": 200,
+      "canonicalSelf": true,
+      "robots": "no noindex or nofollow",
+      "descriptionPresent": true,
+      "h1Count": 1,
+      "contentObservation": "Rendered purchase/quote intake and supporting paragraphs, specific product code/quantity info, valid service and catalog links."
+    }
+  ],
+  "conclusion": "TN01 sitemap inclusion recovered in normal check; cause of prior delayed inclusion unknown, no policy or infrastructure intervention. TN06 marker recovered with expired cache. Current commercial page sitemap contains shop and b2b; no structural indexing blocker shown by these checks. Google may still choose not to index."
+}
