@@ -1,3 +1,9 @@
+## CURRENT SEO OPERATIONAL CHECKPOINT — 2026-12-26 14:35 Tehran
+
+فقط شاخه رشد ارگانیک: مسیر عادی سایت، REST و sitemap رسمی بازیابی و ۴ تغییر کمینه بدنه مقالات TN16/TN17/TN13/TN12 از طریق WPWriter انجام شدند؛ وضعیت native `publish` و بازخوانی دقیق هر چهار محتوا موفق. هر چهار URL عادی 200/self-canonical/indexable و حاضر در sitemap هستند اما متن تازه در نمونه عادی هنوز دیده نشد (سه HIT ثبت شد)؛ **QA نمایش عمومی معلق، تکرار متن/purge/درخواست ایندکس ممنوع.** TN18/TN05 به دلیل پوشش قبلی متن تکرار نشدند. هیچ مقاله تازه، هزینه، تغییر فرم/پوسته/امنیت/CDN/DNS یا ادعای رتبه رخ نداده.
+
+[صف به‌روز](seo/2026-12-25-priority-release-queue.json) · [رسید واقعی](seo/2026-12-26-priority-4-publication-receipt.json) · [پشتیبان و rollback دقیق](seo/2026-12-26-priority-4-body-patch-backup.json). قدم بعد: یک بررسی عادی در چرخه بعد برای marker/لینک و CTA چهار URL بدون نوشتن دوباره؛ سپس احراز شکاف TN01/02/03 با موجودی و سهمیه. گیت‌های مستقل PRهای تاریخی و دیگر کارهای پروژه هیچ تغییری نکرده‌اند.
+
 ## CURRENT — 2026-11-08؛ PR94 نسخهٔ دوم: خدمات و مقالات آماده، انتشار ممنوع تا تأیید
 **VERIFIED_STAGING_NOT_DEPLOYED**. [گزارش نهایی](seo/commercial-decision-2026-11-08-v2/report.fa.md)، [رسید](seo/commercial-decision-2026-11-08-v2/verification.json)، [صف کامل](content/commercial-decision-2026-11-08-v2/action-board.json)، [قبل/بعد](content/commercial-decision-2026-11-08-v2/before-after.json). سورس `ec7eb0a0f44305f3064ae7666106a0f4e4031c05`، [cloud42503696771](https://github.com/DashSaman/TehNet/actions/runs/42503696771) پذیرفته شد؛ ادامهٔ پایین این CURRENT سابقه است.
 
