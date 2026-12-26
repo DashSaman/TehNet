@@ -1,0 +1,149 @@
+{
+  "date": "2026-12-26",
+  "timeTehran": "14:35",
+  "scope": "Four independent body-only improvements on existing TehNet posts; no new posts/pages, no metadata/title changes, no form/theme/infrastructure changes; public nonconfidential.",
+  "p0": {
+    "home": 200,
+    "officialRest": 200,
+    "robots": 200,
+    "sitemapActual": "https://tehnet.ir/wp-sitemap.xml",
+    "sitemapActualHttp": 200,
+    "unadvertisedSitemapIndexXml": 404,
+    "wordpressConnection": "official WPWriter active",
+    "note": "robots points to wp-sitemap.xml; /sitemap_index.xml is not advertised, no change."
+  },
+  "backup": {
+    "path": "seo/2026-12-26-priority-4-body-patch-backup.json",
+    "commit": "728a0889e6dfac34d785c77f438595274cfbf47f"
+  },
+  "objective": "Improve high-intent support, renovation, contractor handoff, failover acceptance with examples/workbook, CTA and verified reference links. No native page-by-query or conversion data used.",
+  "items": [
+    {
+      "id": "TN16",
+      "postId": "395",
+      "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+      "nativeStatus": "publish",
+      "wordpressPatchReplacements": 1,
+      "bodyExactReadback": true,
+      "newMarkerInNative": true,
+      "wordCountBefore": 181,
+      "wordCountAfter": 252,
+      "publicNormal": {
+        "http": 200,
+        "canonicalSelf": true,
+        "robotsMeta": "max-image-preview:large (no noindex/nofollow)",
+        "xRobotsTag": null,
+        "visibleNewMarker": false,
+        "ctaVisibleInCurrentCachedVariant": true,
+        "newLinkPresentInCurrentCachedVariant": null,
+        "cacheStatus": "not captured",
+        "sitemapIncluded": true
+      },
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "note": "Do not write again. Public normal variant does not include new marker yet; wait for normal cache expiry and recheck in next ordinary run. No cache invalidation/bypass."
+    },
+    {
+      "id": "TN17",
+      "postId": "394",
+      "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+      "nativeStatus": "publish",
+      "wordpressPatchReplacements": 1,
+      "bodyExactReadback": true,
+      "newMarkerInNative": true,
+      "wordCountBefore": 169,
+      "wordCountAfter": 241,
+      "publicNormal": {
+        "http": 200,
+        "canonicalSelf": true,
+        "robotsMeta": "max-image-preview:large (no noindex/nofollow)",
+        "xRobotsTag": null,
+        "visibleNewMarker": false,
+        "ctaVisibleInCurrentCachedVariant": true,
+        "newLinkPresentInCurrentCachedVariant": false,
+        "cacheStatus": "HIT",
+        "sitemapIncluded": true
+      },
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "note": "Do not write again. Public normal variant does not include new marker yet; wait for normal cache expiry and recheck in next ordinary run. No cache invalidation/bypass."
+    },
+    {
+      "id": "TN13",
+      "postId": "400",
+      "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+      "nativeStatus": "publish",
+      "wordpressPatchReplacements": 1,
+      "bodyExactReadback": true,
+      "newMarkerInNative": true,
+      "wordCountBefore": 206,
+      "wordCountAfter": 282,
+      "publicNormal": {
+        "http": 200,
+        "canonicalSelf": true,
+        "robotsMeta": "max-image-preview:large (no noindex/nofollow)",
+        "xRobotsTag": null,
+        "visibleNewMarker": false,
+        "ctaVisibleInCurrentCachedVariant": true,
+        "newLinkPresentInCurrentCachedVariant": false,
+        "cacheStatus": "HIT",
+        "sitemapIncluded": true
+      },
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "note": "Do not write again. Public normal variant does not include new marker yet; wait for normal cache expiry and recheck in next ordinary run. No cache invalidation/bypass."
+    },
+    {
+      "id": "TN12",
+      "postId": "336",
+      "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+      "nativeStatus": "publish",
+      "wordpressPatchReplacements": 1,
+      "bodyExactReadback": true,
+      "newMarkerInNative": true,
+      "wordCountBefore": 152,
+      "wordCountAfter": 258,
+      "publicNormal": {
+        "http": 200,
+        "canonicalSelf": true,
+        "robotsMeta": "max-image-preview:large (no noindex/nofollow)",
+        "xRobotsTag": null,
+        "visibleNewMarker": false,
+        "ctaVisibleInCurrentCachedVariant": false,
+        "newLinkPresentInCurrentCachedVariant": true,
+        "cacheStatus": "HIT",
+        "sitemapIncluded": true
+      },
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CONTENT_QA_PENDING",
+      "note": "Do not write again. Public normal variant does not include new marker yet; wait for normal cache expiry and recheck in next ordinary run. No cache invalidation/bypass."
+    }
+  ],
+  "alreadyCovered": [
+    {
+      "id": "TN18",
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "evidence": "Current published RFQ template covers proposed fields and existing request CTA/survey link. Replaying would be redundant."
+    },
+    {
+      "id": "TN05",
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "evidence": "Existing 1251-word guide covers 4 categories, excluded costs, hypothetical 26-link office, and links to comparator. Do not duplicate example."
+    }
+  ],
+  "sitemapAfter": {
+    "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "http": 200,
+    "count": 115,
+    "fourURLsPresent": true
+  },
+  "newPosts": 0,
+  "paidActions": 0,
+  "indexRequests": 0,
+  "publicNewTextFullyVerified": 0,
+  "limitations": [
+    "All four authenticated exact saves succeeded and remained publish; public content marker not present on ordinary cached variants, so full live-text QA pending — no claim that users can see new text yet.",
+    "No GSC rank/click/conversion data; no claim of traffic or ranking improvement.",
+    "No access to owner's standalone watcher status; no overlap found in current native bodies/queue, no concurrent writes to other targets."
+  ],
+  "next": [
+    "At next normal cycle, verify marker/new link/CTA on the four ordinary URLs; if still stale, record and use approved cache support rather than replaying.",
+    "Do not repeat TN18/TN05; review TN01 distinct fiber interbuilding content with full live/draft inventory, only after QA and capacity."
+  ]
+}
