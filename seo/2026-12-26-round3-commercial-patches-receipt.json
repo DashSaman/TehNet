@@ -1,0 +1,116 @@
+{
+  "date": "2026-12-26",
+  "timeAsiaTehran": "17:17+",
+  "scope": "Two independent minimal existing commercial body-only edits after actual gap and QA. No new posts, forms, shortcodes, catalog, checkout, price, security, settings, CDN/DNS edits or costs.",
+  "backup": {
+    "path": "seo/2026-12-26-round3-commercial-patches-backup.json",
+    "commit": "facdcdc5ae26584c452421314805e75535559c9b"
+  },
+  "priorQa": {
+    "path": "seo/2026-12-26-round2-public-qa-followup.json",
+    "commit": "a817a1f02280cf3d3ab33976836db89c5dc46fcd"
+  },
+  "priorIndexRequests": {
+    "acceptedTwoReceipt": "seo/2026-12-26-round2-native-gsc-indexing-request-receipt.json",
+    "commit": "df6157bb040e37305318d84c59ecee1a9d22d3df",
+    "note": "Coordinating operator accepted requests on two previously fully QA-verified articles. No request on these two new cache-pending pages."
+  },
+  "items": [
+    {
+      "id": "TN01-SERVICE-LINK",
+      "postId": 777,
+      "url": "https://tehnet.ir/services/branch-connectivity/",
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "oldWords": 849,
+      "newWords": 937,
+      "nativePublished": true,
+      "bodyExact": true,
+      "newNativeMarker": true,
+      "existingCTA": true,
+      "publicOrdinary": {
+        "http": 200,
+        "final": "https://tehnet.ir/services/branch-connectivity/",
+        "canonicalSelf": true,
+        "robots": "<meta name='robots' content='max-image-preview:large' />",
+        "xrobots": null,
+        "cache": "HIT",
+        "marker": false,
+        "newArticleLink": false,
+        "renderedServiceCtas": [
+          "/services/?tn_service_context=branch-design#service-request",
+          "/services/?tn_service_context=branch-fault#service-request"
+        ],
+        "h1count": 1
+      },
+      "sitemapIncluded": true,
+      "renderedCTAChecks": [
+        {
+          "url": "https://tehnet.ir/services/?tn_service_context=branch-design#service-request",
+          "http": 200,
+          "formAnchor": true
+        },
+        {
+          "url": "https://tehnet.ir/services/?tn_service_context=branch-fault#service-request",
+          "http": 200,
+          "formAnchor": true
+        }
+      ],
+      "note": "Prior dependent TN01 article now fully QA verified and present in sitemap, so previous exact source plan applied once. New marker and article link absent on normal HIT; continue ordinary check after natural expiry, no replay."
+    },
+    {
+      "id": "B2B-QUOTE-COMPARABILITY",
+      "postId": 194,
+      "url": "https://tehnet.ir/b2b/",
+      "status": "WP_PUBLISHED_EXACT_PUBLIC_CACHE_PENDING",
+      "oldWords": 276,
+      "newWords": 375,
+      "nativePublished": true,
+      "bodyExact": true,
+      "newNativeMarker": true,
+      "formShortcodeUnchanged": true,
+      "existingShopLink": true,
+      "publicOrdinary": {
+        "http": 200,
+        "url": "https://tehnet.ir/b2b/",
+        "canonical": "<link rel=\"canonical\" href=\"https://tehnet.ir/b2b/\" />",
+        "robots": "<meta name='robots' content='max-image-preview:large' />",
+        "xrobots": null,
+        "cache": "HIT",
+        "marker": false,
+        "quoteFormText": true,
+        "shopLink": true,
+        "serviceFormAnchor": false,
+        "h1count": 1
+      },
+      "sitemapIncluded": true,
+      "note": "Copyable equipment quote row distinguishes internal item code/manufacturer part number, declared-source technical data, packaging and substitution; no edits to quote form or product data. Old normal cached form text and shop link present; new marker HIT pending, no replay."
+    }
+  ],
+  "shopDiagnostic": {
+    "url": "https://tehnet.ir/shop/",
+    "http": 200,
+    "canonicalSelf": true,
+    "indexable": true,
+    "sitemapIncluded": true,
+    "action": "No edit: actual rendered category/product catalog and inquiry workflow substantially richer than short native body. No proven structural indexing blocker in current public checks."
+  },
+  "sitemapPageAfter": {
+    "url": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+    "http": 200,
+    "count": 43,
+    "inclusion": {
+      "https://tehnet.ir/b2b/": true,
+      "https://tehnet.ir/services/branch-connectivity/": true,
+      "https://tehnet.ir/shop/": true
+    }
+  },
+  "existingBodyWrites": 2,
+  "newPosts": 0,
+  "paidActions": 0,
+  "indexRequestsForCurrentTwo": 0,
+  "limitations": [
+    "Both current new markers are not yet visible on ordinary page variants, despite exact native publish. Do not equate native save with finished public QA.",
+    "No proof of commerce conversion or rank improvement; crawling/actual index status is a separate Google decision."
+  ],
+  "next": "One ordinary URL check for new markers and contextual link/CTA after natural cache expiry, then only authorized native index request if full QA and quota. No retries/purge. Keep store and form intact."
+}
