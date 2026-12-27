@@ -7,9 +7,9 @@
     "existingBodyIntentAlreadyCoveredNoDuplicate": 9,
     "offlineExactAnchorCandidates": 4,
     "currentRunLiveChanges": 4,
-    "publicQAConfirmed": 0
+    "publicQAConfirmed": 4
   },
-  "evidence": "Official WPWriter published list and individual authenticated full post reads, exact public permalinks for three published posts returned by search; no public 200 verified in this run. No new posts, patch or index requests. Published state not equivalent to public accessibility or Google indexing. Subsequent same-date run: 4 exact existing-published-post patches, stored/read-back precisely; public HTTP 200 self-canonical and sitemap remain, new paragraphs absent from ordinary response. No duplicate or index request. Four other candidate patches remain offline.",
+  "evidence": "Official WPWriter published list and individual authenticated full post reads, exact public permalinks for three published posts returned by search; no public 200 verified in this run. No new posts, patch or index requests. Published state not equivalent to public accessibility or Google indexing. Subsequent same-date run: 4 exact existing-published-post patches, stored/read-back precisely; public HTTP 200 self-canonical and sitemap remain, new paragraphs absent from ordinary response. No duplicate or index request. Four other candidate patches remain offline. Morning new ordinary public check: 4/4 prior stored paragraphs now exactly visible once (excluding wp-block-paragraph renderer attribute); each HTTP 200 self canonical one H1, robots meta observes no noindex/nofollow and sitemap. Do not count as today's new changes or resave.",
   "alreadyCovered": [
     {
       "item": "TN01",
@@ -101,7 +101,7 @@
       "item": "TN07",
       "postId": 360,
       "proposedTargetURL": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>نمونه برآورد بار:</strong> روتر ۱۵ وات، سوئیچ با بار معمول PoE برابر ۵۰ وات و NAS برابر ۳۵ وات فرض شود؛ مجموع ۱۰۰ وات است. زمان کار را از منحنی مدل دقیق UPS در همین بار و در بار اوج بخوانید؛ تقسیم ظرفیت اسمی باتری بر وات، بازده و فرسودگی را به‌تنهایی پوشش نمی‌دهد. این اعداد فقط آموزشی‌اند. آزمون خاموشی مدیریت‌شده NAS باید در محیط مجاز و غیرمخرب انجام شود.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
@@ -116,9 +116,11 @@
         "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag not independently observed",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-27"
       },
-      "releaseGate": "Do not rewrite. Check ordinary public version on next natural run; no cache purge/bypass. Backup ada05da675330dea94427512cf66ed37ea04080c; execution receipt 704f9c2dbb9831af8009d928206f81f3de61abf0."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save. Separate from new daily actions."
     },
     {
       "item": "TN08",
@@ -145,7 +147,7 @@
       "item": "TN09",
       "postId": 355,
       "proposedTargetURL": "https://tehnet.ir/managed-switch-8-vs-16-office/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>مثال آموزشی:</strong> ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ اکسس‌پوینت در مجموع ۱۰ پورت دسترسی می‌خواهند؛ پس سوئیچ ۸ پورت حتی قبل از رزرو کافی نیست. پورت‌های Uplink یا مدیریت را تنها وقتی جدا حساب کنید که واقعاً یک پورت جدا مصرف می‌کنند. در صورت اشتراک مسیر تلفن و رایانه، دوباره‌شماری نکنید. تعداد آزاد، ظرفیت PoE و سرعت Uplink در گزینه ۱۶ پورت جدا ارزیابی شود.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
@@ -160,9 +162,11 @@
         "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag not independently observed",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-27"
       },
-      "releaseGate": "Do not rewrite. Check ordinary public version on next natural run; no cache purge/bypass. Backup ada05da675330dea94427512cf66ed37ea04080c; execution receipt 704f9c2dbb9831af8009d928206f81f3de61abf0."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save. Separate from new daily actions."
     },
     {
       "item": "TN11",
@@ -189,7 +193,7 @@
       "item": "TN14",
       "postId": 391,
       "proposedTargetURL": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>گام تفکیک:</strong> نرخ انتقال فایل SMB را با یک آزمون ظرفیت شبکه که مستقل از فایل‌خوانی و در بازه مجاز اجرا شده مقایسه کنید. حجم فایل غیرمحرمانه، مقصد، زمان، بار پردازنده و دیسک را ثبت کنید. اگر ظرفیت شبکه مناسب اما SMB کند است، تنظیمات و بار سرویس یا ذخیره‌سازی نیاز به بررسی جداگانه دارند؛ از نتیجه یک آزمایش علت قطعی اعلام نکنید و بر تولید بدون مجوز فشار وارد نکنید.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
@@ -204,9 +208,11 @@
         "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag not independently observed",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-27"
       },
-      "releaseGate": "Do not rewrite. Check ordinary public version on next natural run; no cache purge/bypass. Backup ada05da675330dea94427512cf66ed37ea04080c; execution receipt 704f9c2dbb9831af8009d928206f81f3de61abf0."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save. Separate from new daily actions."
     },
     {
       "item": "TN15",
@@ -233,7 +239,7 @@
       "item": "TN19",
       "postId": 402,
       "proposedTargetURL": "https://tehnet.ir/network-acceptance-meeting-minutes/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>سه وضعیت برای موارد باز:</strong> مانع بهره‌برداری / قابل قبول موقت با محدودیت مشخص / مستندسازی یا تکمیل. به هر مورد معیار پذیرش، مسئول، موعد توافقی و مدرک آزمون مجدد بدهید. اگر مورد حیاتی هنوز باز است، تحویل محدود و پذیرش نهایی را جدا ثبت کنید؛ عبارت «تحویل کامل بدون نقص» نباید برای نتیجه مشروط به کار رود.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/office-network-handoff-test-owners/",
@@ -248,9 +254,11 @@
         "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag not independently observed",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-27"
       },
-      "releaseGate": "Do not rewrite. Check ordinary public version on next natural run; no cache purge/bypass. Backup ada05da675330dea94427512cf66ed37ea04080c; execution receipt 704f9c2dbb9831af8009d928206f81f3de61abf0."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save. Separate from new daily actions."
     },
     {
       "item": "TN20",
