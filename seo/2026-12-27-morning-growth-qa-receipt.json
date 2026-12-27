@@ -1,0 +1,223 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four independent existing-post edits, from remaining original 20-item queue; recheck previous public body without resave.",
+  "backupCommit": "f4d44cbb3a7f0e23d679354524ba4c6807c68091",
+  "result": {
+    "newStoredEdits": 4,
+    "newFullyPublicVerified": 0,
+    "previousStoredNowPublicVerified": 4,
+    "previouslyPublishedArticlesPublicQA": 3,
+    "newPosts": 0,
+    "indexRequests": 0,
+    "additionalPurchases": 0
+  },
+  "p0": {
+    "homepage": 200,
+    "rest": 200,
+    "sitemap": 200,
+    "wordpress": "active official connector"
+  },
+  "priorEdits": [
+    {
+      "id": 360,
+      "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "exactNewParagraph": true,
+      "markerCount": 1,
+      "sitemap": true,
+      "h1": 1
+    },
+    {
+      "id": 355,
+      "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "exactNewParagraph": true,
+      "markerCount": 1,
+      "sitemap": true,
+      "h1": 1
+    },
+    {
+      "id": 391,
+      "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "exactNewParagraph": true,
+      "markerCount": 1,
+      "sitemap": true,
+      "h1": 1
+    },
+    {
+      "id": 402,
+      "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "exactNewParagraph": true,
+      "markerCount": 1,
+      "sitemap": true,
+      "h1": 1
+    }
+  ],
+  "priorPublishedArticles": [
+    {
+      "id": "TN01",
+      "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "http": 200,
+      "canonical": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "h1Text": "اجرای فیبر نوری بین دو ساختمان؛ راهنمای انتخاب مسیر، استعلام تجهیزات و تحویل لینک",
+      "sitemap": true,
+      "bodyMarker": true,
+      "serviceCTA": true,
+      "credits": 1,
+      "error": false
+    },
+    {
+      "id": "TN02",
+      "url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "http": 200,
+      "canonical": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "h1Text": "راه‌اندازی بکاپ سازمانی و تست بازیابی فایل‌سرور؛ چک‌لیست تحویل به مدیر شرکت",
+      "sitemap": true,
+      "bodyMarker": true,
+      "serviceCTA": true,
+      "credits": 1,
+      "error": false
+    },
+    {
+      "id": "TN03",
+      "url": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+      "http": 200,
+      "canonical": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "h1Text": "خرید روتر میکروتیک برای شرکت؛ چگونه ظرفیت واقعی، پورت و VPN را قبل از سفارش بسنجیم؟",
+      "sitemap": true,
+      "bodyMarker": true,
+      "serviceCTA": true,
+      "credits": 1,
+      "error": false
+    }
+  ],
+  "after": [
+    {
+      "id": 313,
+      "url": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "wpExact": true,
+      "bodyExactlyOnce": true,
+      "wpPublished": true,
+      "titlePreserved": true,
+      "excerptPreserved": true,
+      "http": 200,
+      "canonical": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "markerCount": 0,
+      "oldVisible": true,
+      "linkVisible": null,
+      "credits": 1,
+      "error": false,
+      "item": "TN08",
+      "goal": "controlled VLAN migration before/after evidence and rollback",
+      "sitemap": true,
+      "newLinkTargetsExisting": [],
+      "beforeWordCount": "157",
+      "afterWordCount": "227",
+      "finalStatus": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 342,
+      "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "wpExact": true,
+      "bodyExactlyOnce": true,
+      "wpPublished": true,
+      "titlePreserved": true,
+      "excerptPreserved": true,
+      "http": 200,
+      "canonical": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "markerCount": 0,
+      "oldVisible": true,
+      "linkVisible": false,
+      "credits": 1,
+      "error": false,
+      "item": "TN11",
+      "goal": "separate LAN TCP capacity from Internet throughput to avoid unnecessary purchase",
+      "sitemap": true,
+      "newLinkTargetsExisting": [
+        "https://tehnet.ir/iperf3-lan-speed-test/"
+      ],
+      "beforeWordCount": "133",
+      "afterWordCount": "213",
+      "finalStatus": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 330,
+      "url": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "wpExact": true,
+      "bodyExactlyOnce": true,
+      "wpPublished": true,
+      "titlePreserved": true,
+      "excerptPreserved": true,
+      "http": 200,
+      "canonical": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "markerCount": 0,
+      "oldVisible": true,
+      "linkVisible": false,
+      "credits": 1,
+      "error": false,
+      "item": "TN15",
+      "goal": "distinguish FQDN vs short name and DNS configuration from access failure",
+      "sitemap": true,
+      "newLinkTargetsExisting": [
+        "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client"
+      ],
+      "beforeWordCount": "166",
+      "afterWordCount": "258",
+      "finalStatus": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 363,
+      "url": "https://tehnet.ir/small-office-monitoring-signals/",
+      "wpExact": true,
+      "bodyExactlyOnce": true,
+      "wpPublished": true,
+      "titlePreserved": true,
+      "excerptPreserved": true,
+      "http": 200,
+      "canonical": "https://tehnet.ir/small-office-monitoring-signals/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "markerCount": 0,
+      "oldVisible": true,
+      "linkVisible": null,
+      "credits": 1,
+      "error": false,
+      "item": "TN20",
+      "goal": "monitoring handoff acceptance evidence and support ownership",
+      "sitemap": true,
+      "newLinkTargetsExisting": [],
+      "beforeWordCount": "226",
+      "afterWordCount": "282",
+      "finalStatus": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    }
+  ],
+  "sourceEvidence": [
+    {
+      "url": "https://www.varianet.ir/services/network-support/",
+      "selection": "Public competitor emphasizes managed monitoring and support; use own practical acceptance criteria, no copied wording or assertions about vendor outcomes."
+    },
+    {
+      "url": "https://itkhaneh.com/network-services/",
+      "selection": "Public competitor describes discovery, scope, implementation and documentation; complement with original handoff and decision checks."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+      "selection": "Official DNS client checks and FQDN versus suffix interpretation."
+    }
+  ],
+  "constraints": "No new accounts, payments, security/configuration/cache purge, SEO plugin, form, or URL changes. Public old body still observed in current response despite HTTP200, canonical self and sitemap; no re-save/bypass. New content is not verified by public render yet and cannot count as completed daily 4 actions. X-Robots-Tag and independent mobile visual not observed. No index claim or GSC request."
+}
