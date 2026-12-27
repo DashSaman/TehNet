@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-27",
+  "scope": "Four existing post body-only changes; no new publication; normal live status verified; existing sitemap and robots are present.",
+  "backups": [
+    {
+      "item": "TN07",
+      "postId": 360,
+      "proposedTargetURL": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>نمونه برآورد بار:</strong> روتر ۱۵ وات، سوئیچ با بار معمول PoE برابر ۵۰ وات و NAS برابر ۳۵ وات فرض شود؛ مجموع ۱۰۰ وات است. زمان کار را از منحنی مدل دقیق UPS در همین بار و در بار اوج بخوانید؛ تقسیم ظرفیت اسمی باتری بر وات، بازده و فرسودگی را به‌تنهایی پوشش نمی‌دهد. این اعداد فقط آموزشی‌اند. آزمون خاموشی مدیریت‌شده NAS باید در محیط مجاز و غیرمخرب انجام شود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes.",
+      "before": "<!-- wp:paragraph -->\n<p>زمان کار UPS به توان واقعی بار، باتری، شرایط محیط و منحنی سازنده وابسته است. تبدیل مستقیم VA روی برچسب به دقیقه نتیجهٔ قابل اتکا نمی‌دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>UPS هنگام قطع برق برای مدتی از باتری به دستگاه‌ها برق می‌دهد. NAS دستگاهی برای نگهداری فایل‌ها و دسترسی به آن‌ها از راه شبکه است.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور بررسی کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>تصمیم بگیرید NAS به خاموشی مدیریت‌شده نیاز دارد یا باید در همهٔ مدت روشن بماند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>یک آزمون کنترل‌شدهٔ انتقال برق در شرایطی که روی آن توافق کرده‌اید بگیرید و زمان رسیدن به آستانهٔ خاموشی یا هشدار را ثبت کنید. طرح تغذیهٔ مودم یا تجهیزات بیرون رک را هم بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/\">شروع با RouterOS و Winbox؛ راهنمای نوشتاری</a></li>\n<li><a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه تهران</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "after": "<!-- wp:paragraph -->\n<p>زمان کار UPS به توان واقعی بار، باتری، شرایط محیط و منحنی سازنده وابسته است. تبدیل مستقیم VA روی برچسب به دقیقه نتیجهٔ قابل اتکا نمی‌دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>UPS هنگام قطع برق برای مدتی از باتری به دستگاه‌ها برق می‌دهد. NAS دستگاهی برای نگهداری فایل‌ها و دسترسی به آن‌ها از راه شبکه است.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور بررسی کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>نمونه برآورد بار:</strong> روتر ۱۵ وات، سوئیچ با بار معمول PoE برابر ۵۰ وات و NAS برابر ۳۵ وات فرض شود؛ مجموع ۱۰۰ وات است. زمان کار را از منحنی مدل دقیق UPS در همین بار و در بار اوج بخوانید؛ تقسیم ظرفیت اسمی باتری بر وات، بازده و فرسودگی را به‌تنهایی پوشش نمی‌دهد. این اعداد فقط آموزشی‌اند. آزمون خاموشی مدیریت‌شده NAS باید در محیط مجاز و غیرمخرب انجام شود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>تصمیم بگیرید NAS به خاموشی مدیریت‌شده نیاز دارد یا باید در همهٔ مدت روشن بماند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>یک آزمون کنترل‌شدهٔ انتقال برق در شرایطی که روی آن توافق کرده‌اید بگیرید و زمان رسیدن به آستانهٔ خاموشی یا هشدار را ثبت کنید. طرح تغذیهٔ مودم یا تجهیزات بیرون رک را هم بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/\">شروع با RouterOS و Winbox؛ راهنمای نوشتاری</a></li>\n<li><a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه تهران</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "check": {
+        "exactOnce": true,
+        "notAlready": true,
+        "reverses": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "jsonPostId": true,
+        "sitemap": true
+      },
+      "backupScope": "public post body only; no private data; existing CTA, titles, URL unchanged"
+    },
+    {
+      "item": "TN09",
+      "postId": 355,
+      "proposedTargetURL": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>مثال آموزشی:</strong> ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ اکسس‌پوینت در مجموع ۱۰ پورت دسترسی می‌خواهند؛ پس سوئیچ ۸ پورت حتی قبل از رزرو کافی نیست. پورت‌های Uplink یا مدیریت را تنها وقتی جدا حساب کنید که واقعاً یک پورت جدا مصرف می‌کنند. در صورت اشتراک مسیر تلفن و رایانه، دوباره‌شماری نکنید. تعداد آزاد، ظرفیت PoE و سرعت Uplink در گزینه ۱۶ پورت جدا ارزیابی شود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes.",
+      "before": "<!-- wp:paragraph -->\n<p>انتخاب ۸ یا ۱۶ پورت از تعداد دستگاه فعال و رشد شروع می‌شود. لینک به دستگاه بالادست، رکوردکننده، AP و میزهای توسعه هم پورت مصرف می‌کنند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>AP یا نقطهٔ دسترسی، دستگاهی است که امکان پیوستن بی‌سیم به شبکه را فراهم می‌کند. PoE یعنی برق دستگاه از همان کابلی برسد که دادهٔ شبکه را می‌برد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور بررسی کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>بودجهٔ مجموع و سرعت لینک به دستگاه بالادست را جدا بررسی کنید و تعداد پورت آزاد پس از نصب را حساب کنید. امکان نصب در رک، برق، نویز و دسترسی به سوئیچ را هم بسنجید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>مقایسهٔ قابل دفاع نشان می‌دهد هر گزینه امروز چند پورت را پوشش می‌دهد و در حالتی توسعه کدام قطعه باید جایگزین شود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/network-cabling-cost-scope-guide/\">هزینهٔ کابل‌کشی دفتر را چطور برآورد و پیش‌فاکتورها را مقایسه کنیم؟</a></li>\n<li><a href=\"https://tehnet.ir/services/voice-network-readiness/\">آماده‌سازی و بررسی شبکه برای VoIP</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "after": "<!-- wp:paragraph -->\n<p>انتخاب ۸ یا ۱۶ پورت از تعداد دستگاه فعال و رشد شروع می‌شود. لینک به دستگاه بالادست، رکوردکننده، AP و میزهای توسعه هم پورت مصرف می‌کنند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>AP یا نقطهٔ دسترسی، دستگاهی است که امکان پیوستن بی‌سیم به شبکه را فراهم می‌کند. PoE یعنی برق دستگاه از همان کابلی برسد که دادهٔ شبکه را می‌برد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور بررسی کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>مثال آموزشی:</strong> ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ اکسس‌پوینت در مجموع ۱۰ پورت دسترسی می‌خواهند؛ پس سوئیچ ۸ پورت حتی قبل از رزرو کافی نیست. پورت‌های Uplink یا مدیریت را تنها وقتی جدا حساب کنید که واقعاً یک پورت جدا مصرف می‌کنند. در صورت اشتراک مسیر تلفن و رایانه، دوباره‌شماری نکنید. تعداد آزاد، ظرفیت PoE و سرعت Uplink در گزینه ۱۶ پورت جدا ارزیابی شود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>بودجهٔ مجموع و سرعت لینک به دستگاه بالادست را جدا بررسی کنید و تعداد پورت آزاد پس از نصب را حساب کنید. امکان نصب در رک، برق، نویز و دسترسی به سوئیچ را هم بسنجید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چه چیزی را ثبت کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>مقایسهٔ قابل دفاع نشان می‌دهد هر گزینه امروز چند پورت را پوشش می‌دهد و در حالتی توسعه کدام قطعه باید جایگزین شود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/network-cabling-cost-scope-guide/\">هزینهٔ کابل‌کشی دفتر را چطور برآورد و پیش‌فاکتورها را مقایسه کنیم؟</a></li>\n<li><a href=\"https://tehnet.ir/services/voice-network-readiness/\">آماده‌سازی و بررسی شبکه برای VoIP</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "check": {
+        "exactOnce": true,
+        "notAlready": true,
+        "reverses": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "jsonPostId": true,
+        "sitemap": true
+      },
+      "backupScope": "public post body only; no private data; existing CTA, titles, URL unchanged"
+    },
+    {
+      "item": "TN14",
+      "postId": 391,
+      "proposedTargetURL": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>گام تفکیک:</strong> نرخ انتقال فایل SMB را با یک آزمون ظرفیت شبکه که مستقل از فایل‌خوانی و در بازه مجاز اجرا شده مقایسه کنید. حجم فایل غیرمحرمانه، مقصد، زمان، بار پردازنده و دیسک را ثبت کنید. اگر ظرفیت شبکه مناسب اما SMB کند است، تنظیمات و بار سرویس یا ذخیره‌سازی نیاز به بررسی جداگانه دارند؛ از نتیجه یک آزمایش علت قطعی اعلام نکنید و بر تولید بدون مجوز فشار وارد نکنید.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes.",
+      "before": "<!-- wp:paragraph -->\n<p>کندی فایل ممکن است در Wi-Fi، لینک، سرور یا خود ذخیره‌سازی باشد. آزمایش کنترل باید یک متغیر را در هر بار تغییر دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">از کجا شروع کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>یک فایل نمونه و مسیر ثابت انتخاب کنید. انتقال روی اتصال کابلی و Wi-Fi را در همان بازه بسنجید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور نتیجه را ببینیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>شاهد قابل مقایسه شامل اندازهٔ فایل، زمان، جهت، دستگاه و شرایط بار است. نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a> بنویسید. اگر کندی فقط در مسیر شبکه دیده می‌شود، از <a href=\"/services/network-support-tehran/\">مسیر پشتیبانی شبکه</a> شروع کنید. این مقایسه به تعیین دامنهٔ بررسی کمک می‌کند، نه تشخیص قطعی علت.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/\">شروع با RouterOS و Winbox؛ راهنمای نوشتاری</a></li>\n<li><a href=\"https://tehnet.ir/read-cable-certification-report/\">چطور گزارش تست فلوک کابل شبکه را بخوانیم؟</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "after": "<!-- wp:paragraph -->\n<p>کندی فایل ممکن است در Wi-Fi، لینک، سرور یا خود ذخیره‌سازی باشد. آزمایش کنترل باید یک متغیر را در هر بار تغییر دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">از کجا شروع کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>یک فایل نمونه و مسیر ثابت انتخاب کنید. انتقال روی اتصال کابلی و Wi-Fi را در همان بازه بسنجید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>گام تفکیک:</strong> نرخ انتقال فایل SMB را با یک آزمون ظرفیت شبکه که مستقل از فایل‌خوانی و در بازه مجاز اجرا شده مقایسه کنید. حجم فایل غیرمحرمانه، مقصد، زمان، بار پردازنده و دیسک را ثبت کنید. اگر ظرفیت شبکه مناسب اما SMB کند است، تنظیمات و بار سرویس یا ذخیره‌سازی نیاز به بررسی جداگانه دارند؛ از نتیجه یک آزمایش علت قطعی اعلام نکنید و بر تولید بدون مجوز فشار وارد نکنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور نتیجه را ببینیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>شاهد قابل مقایسه شامل اندازهٔ فایل، زمان، جهت، دستگاه و شرایط بار است. نتیجهٔ رضایت‌بخش به نوع کاربرد توافق‌شده وابسته است. اگر همان فایل آزمایشی هنگام خواندن روی خود سرور هم کند است، ابتدا <a href=\"/services/server-virtualization/\">مراحل بررسی سرور و مجازی‌سازی</a> را ببینید. برای بررسی دقیق‌تر، نتیجهٔ دو آزمون و ساعت مقایسه را در <a href=\"/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی سرور و مجازی‌سازی</a> بنویسید. اگر کندی فقط در مسیر شبکه دیده می‌شود، از <a href=\"/services/network-support-tehran/\">مسیر پشتیبانی شبکه</a> شروع کنید. این مقایسه به تعیین دامنهٔ بررسی کمک می‌کند، نه تشخیص قطعی علت.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-support-tehran/#support-handoff-sample\">نمونهٔ گزارش تحویل پشتیبانی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/\">شروع با RouterOS و Winbox؛ راهنمای نوشتاری</a></li>\n<li><a href=\"https://tehnet.ir/read-cable-certification-report/\">چطور گزارش تست فلوک کابل شبکه را بخوانیم؟</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "check": {
+        "exactOnce": true,
+        "notAlready": true,
+        "reverses": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "jsonPostId": true,
+        "sitemap": true
+      },
+      "backupScope": "public post body only; no private data; existing CTA, titles, URL unchanged"
+    },
+    {
+      "item": "TN19",
+      "postId": 402,
+      "proposedTargetURL": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>سه وضعیت برای موارد باز:</strong> مانع بهره‌برداری / قابل قبول موقت با محدودیت مشخص / مستندسازی یا تکمیل. به هر مورد معیار پذیرش، مسئول، موعد توافقی و مدرک آزمون مجدد بدهید. اگر مورد حیاتی هنوز باز است، تحویل محدود و پذیرش نهایی را جدا ثبت کنید؛ عبارت «تحویل کامل بدون نقص» نباید برای نتیجه مشروط به کار رود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/office-network-handoff-test-owners/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes.",
+      "before": "<!-- wp:paragraph -->\n<p>جلسهٔ بررسی پایانی به مدیر دفتر کمک می‌کند نتیجه و موارد باز را بدون خواندن لاگ خام بفهمد. صورت‌جلسه باید به نتیجه‌های آزمون فنی قابل پیگیری برسد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>DHCP بخشی از شبکه است که خودکار به دستگاه‌ها آدرس IP و تنظیمات می‌دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">از کجا شروع کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور نتیجه را ببینیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>مدرک نهایی باید نشان دهد چه کسی کدام بخش را پذیرفته و هر مورد باز به چه اقدام و موعدی وصل است. پیوند گزارش فنی را در فضای مجاز تیم نگه دارید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/services/mikrotik-tehran/\">خدمات MikroTik تهران</a></li>\n<li><a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه تهران</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "after": "<!-- wp:paragraph -->\n<p>جلسهٔ بررسی پایانی به مدیر دفتر کمک می‌کند نتیجه و موارد باز را بدون خواندن لاگ خام بفهمد. صورت‌جلسه باید به نتیجه‌های آزمون فنی قابل پیگیری برسد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>DHCP بخشی از شبکه است که خودکار به دستگاه‌ها آدرس IP و تنظیمات می‌دهد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">از کجا شروع کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>سه وضعیت برای موارد باز:</strong> مانع بهره‌برداری / قابل قبول موقت با محدودیت مشخص / مستندسازی یا تکمیل. به هر مورد معیار پذیرش، مسئول، موعد توافقی و مدرک آزمون مجدد بدهید. اگر مورد حیاتی هنوز باز است، تحویل محدود و پذیرش نهایی را جدا ثبت کنید؛ عبارت «تحویل کامل بدون نقص» نباید برای نتیجه مشروط به کار رود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">چطور نتیجه را ببینیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>مدرک نهایی باید نشان دهد چه کسی کدام بخش را پذیرفته و هر مورد باز به چه اقدام و موعدی وصل است. پیوند گزارش فنی را در فضای مجاز تیم نگه دارید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"/services/network-setup-tehran/\">خدمت راه‌اندازی شبکه</a> · <a href=\"/network-project-proposal-checklist/\">چک‌لیست تحویل پروژهٔ شبکه</a></p>\n<!-- /wp:paragraph -->\n\n<!-- zz:related:start -->\n<!-- wp:heading {\"level\":3} -->\n<h3 class=\"wp-block-heading\">مطالعهٔ بیشتر در تهران نتورک</h3>\n<!-- /wp:heading -->\n\n<!-- wp:list -->\n<ul>\n<li><a href=\"https://tehnet.ir/services/network-setup-tehran/\">راه‌اندازی شبکه شرکت در تهران</a></li>\n<li><a href=\"https://tehnet.ir/services/mikrotik-tehran/\">خدمات MikroTik تهران</a></li>\n<li><a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه تهران</a></li>\n</ul>\n<!-- /wp:list -->\n<!-- zz:related:end -->",
+      "check": {
+        "exactOnce": true,
+        "notAlready": true,
+        "reverses": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "jsonPostId": true,
+        "sitemap": true
+      },
+      "backupScope": "public post body only; no private data; existing CTA, titles, URL unchanged"
+    }
+  ]
+}
