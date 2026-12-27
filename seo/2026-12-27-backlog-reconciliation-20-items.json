@@ -1,0 +1,270 @@
+{
+  "date": "2026-12-27",
+  "scope": "Ten-cycle catch-up request: 40 actions per site target, not claimed; reconcile original TehNet queue before more work.",
+  "counts": {
+    "sourceItemsReviewed": 20,
+    "previouslyPublishedNewPostsConfirmedInWordPress": 3,
+    "existingBodyIntentAlreadyCoveredNoDuplicate": 9,
+    "offlineExactAnchorCandidates": 8,
+    "currentRunLiveChanges": 0,
+    "publicQAConfirmed": 0
+  },
+  "evidence": "Official WPWriter published list and individual authenticated full post reads, exact public permalinks for three published posts returned by search; no public 200 verified in this run. No new posts, patch or index requests. Published state not equivalent to public accessibility or Google indexing.",
+  "alreadyCovered": [
+    {
+      "item": "TN01",
+      "postId": 922,
+      "status": "PREVIOUSLY_PUBLISHED_WP_VERIFIED",
+      "reason": "Published post and exact URL confirmed in official WordPress search; full body read. No public HTTP or canonical validation.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN02",
+      "postId": 927,
+      "status": "PREVIOUSLY_PUBLISHED_WP_VERIFIED",
+      "reason": "Published post and exact URL confirmed; body read. No public HTTP or canonical validation.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN03",
+      "postId": 928,
+      "status": "PREVIOUSLY_PUBLISHED_WP_VERIFIED",
+      "reason": "Published post and exact URL confirmed; body read. No public HTTP or canonical validation.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN04",
+      "postId": 288,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing article already separates Permanent Link/Channel, IDs, report coverage, fail/retest and acceptance evidence. Avoid repeating.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN05",
+      "postId": 287,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing body already itemizes route, termination, test, labeling and handover; also 397 has 24-link comparison workbook. No duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN06",
+      "postId": 310,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing application-by-space acceptance worksheet contains device, SSID, time, point and result; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN10",
+      "postId": 356,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing quantitative example 62 W total and distinct per-port limit with device compatibility and simultaneous startup; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN12",
+      "postId": 336,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing three failover/return scenarios and approval warning; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN13",
+      "postId": 400,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing transfer register with responsible role, access level and change/credential safeguards; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN16",
+      "postId": 395,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing remote/onsite escalation criteria and distinction of response/start/resolve; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN17",
+      "postId": 394,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing four decision modes and separate migration/downtime/testing/rollback costs; no duplicate.",
+      "publicQA": "PENDING"
+    },
+    {
+      "item": "TN18",
+      "postId": 393,
+      "status": "EXISTING_BODY_OVERLAP_SKIP_REWRITING",
+      "reason": "Existing complete RFQ template and public form privacy warning; no duplicate.",
+      "publicQA": "PENDING"
+    }
+  ],
+  "candidates": [
+    {
+      "item": "TN07",
+      "postId": 360,
+      "proposedTargetURL": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>بار روتر، سوئیچ و NAS را در روشن‌بودن معمول و اوج فعالیت ثبت کنید. توان بار را به وات با منحنی همان مدل UPS مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>نمونه برآورد بار:</strong> روتر ۱۵ وات، سوئیچ با بار معمول PoE برابر ۵۰ وات و NAS برابر ۳۵ وات فرض شود؛ مجموع ۱۰۰ وات است. زمان کار را از منحنی مدل دقیق UPS در همین بار و در بار اوج بخوانید؛ تقسیم ظرفیت اسمی باتری بر وات، بازده و فرسودگی را به‌تنهایی پوشش نمی‌دهد. این اعداد فقط آموزشی‌اند. آزمون خاموشی مدیریت‌شده NAS باید در محیط مجاز و غیرمخرب انجام شود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN08",
+      "postId": 313,
+      "proposedTargetURL": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>ابتدا عضویت VLAN و مسیر مدیریت را در محیط جدا بررسی کنید. در پنجرهٔ تغییر، هر دستهٔ کاربر را با آزمون DHCP، مسیر مجاز و مسیر مسدود جلو ببرید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>ابتدا عضویت VLAN و مسیر مدیریت را در محیط جدا بررسی کنید. در پنجرهٔ تغییر، هر دستهٔ کاربر را با آزمون DHCP، مسیر مجاز و مسیر مسدود جلو ببرید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>کاربرگ قبل و بعد:</strong> برای هر گروه آزمایشی، همان چهار نتیجه را پیش و پس از تغییر کنار هم ثبت کنید: دریافت DHCP، دسترسی به سرویس مجاز، مسدود ماندن مقصد ممنوع و دسترسی مدیریت مجاز. وضعیت، زمان و مسئول تأیید را در هر ردیف بنویسید. اگر شاهد اولیه ندارید یا سرویس حیاتی/مدیریت از دست می‌رود، گسترش تغییر را متوقف و برنامه بازگشت مصوب را اجرا کنید. ابتدا محدوده کوچک غیرحیاتی و دارای مجوز را انتخاب کنید.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/switch-management-vlan-cutover/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN09",
+      "postId": 355,
+      "proposedTargetURL": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>جدول پورت فعلی و یک افق رشد بسازید. روی پورت‌هایی که PoE لازم دارند علامت بزنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>مثال آموزشی:</strong> ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ اکسس‌پوینت در مجموع ۱۰ پورت دسترسی می‌خواهند؛ پس سوئیچ ۸ پورت حتی قبل از رزرو کافی نیست. پورت‌های Uplink یا مدیریت را تنها وقتی جدا حساب کنید که واقعاً یک پورت جدا مصرف می‌کنند. در صورت اشتراک مسیر تلفن و رایانه، دوباره‌شماری نکنید. تعداد آزاد، ظرفیت PoE و سرعت Uplink در گزینه ۱۶ پورت جدا ارزیابی شود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN11",
+      "postId": 342,
+      "proposedTargetURL": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>هر بار همان ابزار، بازه و واحد را به کار ببرید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>هر بار همان ابزار، بازه و واحد را به کار ببرید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>تفسیر دو آزمون مستقل:</strong> اگر ظرفیت TCP داخلی با آزمون مجاز مناسب است ولی نتیجه اینترنت پایین است، قبل از مقصر دانستن سرویس‌دهنده، مقصد، زمان و بار هم‌زمان را بررسی کنید. اگر آزمون داخلی نیز نامناسب است، بررسی LAN، مسیر و ظرفیت دستگاه‌ها پیش از سفارش اینترنت سریع‌تر اولویت دارد. در برگه نتیجه، مبدأ، مقصد، مسیر، زمان و واحد را کنار هم ثبت کنید؛ یک تست سرعت به‌تنهایی معیار پذیرش نیست.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/iperf3-lan-speed-test/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN14",
+      "postId": 391,
+      "proposedTargetURL": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>سپس نرخ خواندن روی خود سرور یا از یک مسیر نزدیک را با انتقال شبکه مقایسه کنید. خطاهای رابط و سرعت و زمان جابه‌جایی داده را کنار بار دیسک بخوانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>گام تفکیک:</strong> نرخ انتقال فایل SMB را با یک آزمون ظرفیت شبکه که مستقل از فایل‌خوانی و در بازه مجاز اجرا شده مقایسه کنید. حجم فایل غیرمحرمانه، مقصد، زمان، بار پردازنده و دیسک را ثبت کنید. اگر ظرفیت شبکه مناسب اما SMB کند است، تنظیمات و بار سرویس یا ذخیره‌سازی نیاز به بررسی جداگانه دارند؛ از نتیجه یک آزمایش علت قطعی اعلام نکنید و بر تولید بدون مجوز فشار وارد نکنید.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN15",
+      "postId": 330,
+      "proposedTargetURL": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>پاسخ A و دسترسی به سرویس را جداگانه ثبت کنید. رکورد درست بدون مسیر مجازِ فایل‌سرور، به معنی آماده‌بودن سرویس نیست.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>پاسخ A و دسترسی به سرویس را جداگانه ثبت کنید. رکورد درست بدون مسیر مجازِ فایل‌سرور، به معنی آماده‌بودن سرویس نیست.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>اگر IP پاسخ دارد ولی نام داخلی نه:</strong> روی یک دستگاه مجاز، نام کامل سرویس، DNS تنظیم‌شده، پاسخ پرس‌وجو و VLAN کاربر را ثبت کنید. در محیط دامنه سازمانی، DNS سازگار با سرویس دامنه را از مسئول مجاز بررسی کنید. جایگزینی DNS همه کاربران با DNS عمومی ممکن است حل نام‌های داخلی و عملکرد دامنه را مختل کند؛ ابتدا شاهد خواندنی را بررسی کنید، نه تغییر عمومی تنظیمات.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN19",
+      "postId": 402,
+      "proposedTargetURL": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>دستور جلسه را با مرز کار، تست‌های کلیدی، موارد باز و پذیرفته‌شده شروع کنید. یک نمونهٔ فرضی شامل سه ردیف DHCP، Wi-Fi و تلفن با شمارهٔ آزمون و مسئول باشد. برای وضعیت مشروط شرط و زمان بازبینی بنویسید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>سه وضعیت برای موارد باز:</strong> مانع بهره‌برداری / قابل قبول موقت با محدودیت مشخص / مستندسازی یا تکمیل. به هر مورد معیار پذیرش، مسئول، موعد توافقی و مدرک آزمون مجدد بدهید. اگر مورد حیاتی هنوز باز است، تحویل محدود و پذیرش نهایی را جدا ثبت کنید؛ عبارت «تحویل کامل بدون نقص» نباید برای نتیجه مشروط به کار رود.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/office-network-handoff-test-owners/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    },
+    {
+      "item": "TN20",
+      "postId": 363,
+      "proposedTargetURL": "https://tehnet.ir/small-office-monitoring-signals/",
+      "status": "EXACT_ANCHOR_OFFLINE_ONLY_PENDING_PUBLIC_QA",
+      "old_text": "<!-- wp:paragraph -->\n<p>برای تحویل، قطع یکی از سرویس‌ها را در آزمایشگاه شبیه‌سازی کنید و زمان مشاهده و دلیل واضح هشدار را ثبت کنید. اگر برای هشداری نمی‌دانید چه کسی و چگونه باید پیگیری کند، آن را دوباره بررسی کنید.</p>\n<!-- /wp:paragraph -->",
+      "new_text": "<!-- wp:paragraph -->\n<p>برای تحویل، قطع یکی از سرویس‌ها را در آزمایشگاه شبیه‌سازی کنید و زمان مشاهده و دلیل واضح هشدار را ثبت کنید. اگر برای هشداری نمی‌دانید چه کسی و چگونه باید پیگیری کند، آن را دوباره بررسی کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>معیار پذیرش هشدار:</strong> در آزمایشگاه یا هدف آزمایشی غیرمخرب و مصوب، سه زمان را ثبت کنید: مشاهده رخداد، رسیدن پیام به مسئول و تأیید بازگشت. برای هر سیگنال، حد هشدار توافقی، روش تأیید و مالک رسیدگی مشخص باشد. دسترسی ابزار پایش طبق اصل حداقل دسترسی باشد. سبز بودن داشبورد بدون آزمون مسیر هشدار و بازگشت، تحویل موفق را اثبات نمی‌کند.</p>\n<!-- /wp:paragraph -->",
+      "source_reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
+      "validation": {
+        "exactOnce": true,
+        "paragraphBlockAdded": 1,
+        "reverseRestoresReadBody": true,
+        "unchangedBeforeAnchor": true,
+        "liveWrite": false,
+        "publicHTTP": null,
+        "canonical": null,
+        "indexability": null,
+        "sitemap": null
+      },
+      "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
+    }
+  ],
+  "notes": "3 supplementary drafts remain reserved for dedup and source QA; no new drafts. This public repo contains technical editorial material only."
+}
