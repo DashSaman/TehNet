@@ -1,0 +1,83 @@
+{
+  "date": "2026-12-27",
+  "backupCommit": "ada05da675330dea94427512cf66ed37ea04080c",
+  "scope": "Owner catch-up: four exact existing-post edits, no new posts.",
+  "result": {
+    "newStoredEdits": 4,
+    "fullyPublicVerified": 0,
+    "indexRequests": 0,
+    "additionalPurchases": 0,
+    "publicResponseChecksWithinExistingAllowance": 10
+  },
+  "after": [
+    {
+      "item": "TN07",
+      "postId": 360,
+      "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "wordpressWrite": true,
+      "storedBodyExact": true,
+      "storedStatus": "publish",
+      "afterStatus": 200,
+      "canonical": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "existingBodyVisible": true,
+      "sitemap": true,
+      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "marker": "نمونه برآورد بار:"
+    },
+    {
+      "item": "TN09",
+      "postId": 355,
+      "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "wordpressWrite": true,
+      "storedBodyExact": true,
+      "storedStatus": "publish",
+      "afterStatus": 200,
+      "canonical": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "existingBodyVisible": true,
+      "sitemap": true,
+      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "marker": "مثال آموزشی:"
+    },
+    {
+      "item": "TN14",
+      "postId": 391,
+      "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "wordpressWrite": true,
+      "storedBodyExact": true,
+      "storedStatus": "publish",
+      "afterStatus": 200,
+      "canonical": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "existingBodyVisible": true,
+      "sitemap": true,
+      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "marker": "گام تفکیک:"
+    },
+    {
+      "item": "TN19",
+      "postId": 402,
+      "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "wordpressWrite": true,
+      "storedBodyExact": true,
+      "storedStatus": "publish",
+      "afterStatus": 200,
+      "canonical": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "robots": "max-image-preview:large",
+      "h1": 1,
+      "newVisible": false,
+      "existingBodyVisible": true,
+      "sitemap": true,
+      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "marker": "سه وضعیت برای موارد باز:"
+    }
+  ],
+  "policy": "Ordinary public pages still old content despite 200. Exact authenticated readback correct. No resave, no cache bypass/purge. Confirm ordinary version next cycle before further wave."
+}
