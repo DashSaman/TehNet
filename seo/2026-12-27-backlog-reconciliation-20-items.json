@@ -266,5 +266,18 @@
       "releaseGate": "Recheck target URL and post_id, normal public HTTP 200 self canonical indexable, valid sitemap and authenticated connector; reread exact raw body immediately before writing, full before-state backup, ensure gap still exists, then one authorized patch and live readback and rollback if needed. No metadata or H1 changes."
     }
   ],
-  "notes": "3 supplementary drafts remain reserved for dedup and source QA; no new drafts. This public repo contains technical editorial material only."
+  "notes": "3 supplementary drafts remain reserved for dedup and source QA; no new drafts. This public repo contains technical editorial material only.",
+  "publicReadOnlyQA": {
+    "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+    "renderedVisible": true,
+    "selfCanonical": true,
+    "robotsMeta": "max-image-preview:large; no noindex/nofollow in observed DOM",
+    "robotsTxtAllowsArticle": true,
+    "sitemapIndex": "https://tehnet.ir/wp-sitemap.xml",
+    "sitemapChild": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "sitemapContainsUrl": true,
+    "httpStatus": "NOT_OBSERVED",
+    "fullGate": "PENDING; no changes made",
+    "note": "Page and sitemap were visible through ordinary public browser; numeric HTTP status was not exposed. No claim of Google indexation."
+  }
 }
