@@ -1,0 +1,288 @@
+{
+  "date": "2026-12-28 20:00 Asia/Tehran",
+  "scope": "Five bounded independent patches saved in existing published editorial pages using authorized WPWriter exact one-match replacement only. No new posts, account, forms, security settings, CDN/DNS/cache/host/theme changes, spend, or index requests. New source, not fully public QA yet.",
+  "gate": {
+    "publicP0": "8/8 HTTP200, canonical self for important HTML routes, posts/pages REST JSON and sitemap index/post/page XML; current official connector active",
+    "newPostQuota": 0
+  },
+  "prior": {
+    "countFullyVerifiedToday": 4,
+    "receipt": "fc63b1d19ec8377324ba6c802b6df81ff9b299c6",
+    "urls": [
+      "https://tehnet.ir/services/network-setup-tehran/",
+      "https://tehnet.ir/services/server-virtualization/",
+      "https://tehnet.ir/services/network-monitoring/",
+      "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/"
+    ],
+    "doNotCountAgain": true
+  },
+  "backup": {
+    "path": "seo/2026-12-28-2000-five-exact-public-content-backup.json",
+    "commit": "be2d7c830e1fa5a5b827878171c216d267a266f2"
+  },
+  "items": [
+    {
+      "id": 294,
+      "url": "https://tehnet.ir/network-support-contract-guide/",
+      "goal": "مسئولیت ارجاع خرابی به شرکت ثالث و زمان پیگیری قرارداد",
+      "newAnchor": "زمان انتظار برای پاسخ شرکت ثالث",
+      "internalLinks": [],
+      "preflight": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/network-support-contract-guide/",
+        "existingSourceExactOnce": true,
+        "newMarkerAbsent": true,
+        "stillPublished": true
+      },
+      "stored": {
+        "id": 294,
+        "rawExact": true,
+        "markerOnce": true,
+        "patchOnce": true,
+        "stillPublished": true
+      },
+      "publicQA": {
+        "id": 294,
+        "url": "https://tehnet.ir/network-support-contract-guide/",
+        "status": 200,
+        "final": "https://tehnet.ir/network-support-contract-guide/",
+        "canonical": [
+          "https://tehnet.ir/network-support-contract-guide/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 0,
+        "links": [],
+        "cta": true,
+        "forms": 0,
+        "tables": 2,
+        "sitemap": true,
+        "bytes": 70832,
+        "pass": false
+      },
+      "state": "STORED_EXACT_PENDING_ORDINARY_VISIBLE_BODY"
+    },
+    {
+      "id": 777,
+      "url": "https://tehnet.ir/services/branch-connectivity/",
+      "goal": "آزمون کاربرد واقعی هنگام Failover برای استعلام ارتباط شعب",
+      "newAnchor": "ادامهٔ همان نشستِ در حال کار",
+      "internalLinks": [
+        "https://tehnet.ir/office-failover-link-up-internet-down/"
+      ],
+      "preflight": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/branch-connectivity/",
+        "existingSourceExactOnce": true,
+        "newMarkerAbsent": true,
+        "stillPublished": true
+      },
+      "stored": {
+        "id": 777,
+        "rawExact": true,
+        "markerOnce": true,
+        "patchOnce": true,
+        "stillPublished": true
+      },
+      "publicQA": {
+        "id": 777,
+        "url": "https://tehnet.ir/services/branch-connectivity/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/branch-connectivity/",
+        "canonical": [
+          "https://tehnet.ir/services/branch-connectivity/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 0,
+        "links": [
+          {
+            "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+            "present": false
+          }
+        ],
+        "cta": false,
+        "forms": 0,
+        "tables": 0,
+        "sitemap": true,
+        "bytes": 63122,
+        "pass": false
+      },
+      "state": "STORED_EXACT_PENDING_ORDINARY_VISIBLE_BODY"
+    },
+    {
+      "id": 776,
+      "url": "https://tehnet.ir/services/enterprise-wifi/",
+      "goal": "تفکیک محدودیت لینک سیمی از وای‌فای پیش از خرید Access Point",
+      "newAnchor": "یک نمونهٔ سیمی روی شبکهٔ مجاز",
+      "internalLinks": [
+        "https://tehnet.ir/office-link-capacity-three-tests/"
+      ],
+      "preflight": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/enterprise-wifi/",
+        "existingSourceExactOnce": true,
+        "newMarkerAbsent": true,
+        "stillPublished": true
+      },
+      "stored": {
+        "id": 776,
+        "rawExact": true,
+        "markerOnce": true,
+        "patchOnce": true,
+        "stillPublished": true
+      },
+      "publicQA": {
+        "id": 776,
+        "url": "https://tehnet.ir/services/enterprise-wifi/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/enterprise-wifi/",
+        "canonical": [
+          "https://tehnet.ir/services/enterprise-wifi/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 0,
+        "links": [
+          {
+            "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+            "present": false
+          }
+        ],
+        "cta": true,
+        "forms": 0,
+        "tables": 0,
+        "sitemap": true,
+        "bytes": 65891,
+        "pass": false
+      },
+      "state": "STORED_EXACT_PENDING_ORDINARY_VISIBLE_BODY"
+    },
+    {
+      "id": 194,
+      "url": "https://tehnet.ir/b2b/",
+      "goal": "پیش‌فاکتور تجهیزات وابسته: سازگاری توان و اقلام موردنیاز، بدون فرض موجودی",
+      "newAnchor": "ارتباطشان را در استعلام مشخص کنید",
+      "internalLinks": [
+        "https://tehnet.ir/poe-budget-camera-phone-ap/"
+      ],
+      "preflight": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/b2b/",
+        "existingSourceExactOnce": true,
+        "newMarkerAbsent": true,
+        "stillPublished": true
+      },
+      "stored": {
+        "id": 194,
+        "rawExact": true,
+        "markerOnce": true,
+        "patchOnce": true,
+        "stillPublished": true
+      },
+      "publicQA": {
+        "id": 194,
+        "url": "https://tehnet.ir/b2b/",
+        "status": 200,
+        "final": "https://tehnet.ir/b2b/",
+        "canonical": [
+          "https://tehnet.ir/b2b/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 0,
+        "links": [
+          {
+            "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+            "present": false
+          }
+        ],
+        "cta": true,
+        "forms": 2,
+        "tables": 0,
+        "sitemap": true,
+        "bytes": 57763,
+        "pass": false
+      },
+      "state": "STORED_EXACT_PENDING_ORDINARY_VISIBLE_BODY"
+    },
+    {
+      "id": 774,
+      "url": "https://tehnet.ir/services/network-security/",
+      "goal": "مرزبندی زمان و مالک استثنای موقت دسترسی در تحویل پروژه، صرفاً توضیح آموزشی",
+      "newAnchor": "زمان پایان نیاز و مسؤول بررسی لغو",
+      "internalLinks": [],
+      "preflight": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/network-security/",
+        "existingSourceExactOnce": true,
+        "newMarkerAbsent": true,
+        "stillPublished": true
+      },
+      "stored": {
+        "id": 774,
+        "rawExact": true,
+        "markerOnce": true,
+        "patchOnce": true,
+        "stillPublished": true
+      },
+      "publicQA": {
+        "id": 774,
+        "url": "https://tehnet.ir/services/network-security/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-security/",
+        "canonical": [
+          "https://tehnet.ir/services/network-security/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 0,
+        "links": [],
+        "cta": true,
+        "forms": 0,
+        "tables": 0,
+        "sitemap": true,
+        "bytes": 62926,
+        "pass": false
+      },
+      "state": "STORED_EXACT_PENDING_ORDINARY_VISIBLE_BODY"
+    }
+  ],
+  "sitemaps": [
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "status": 200,
+      "count": 118
+    },
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+      "status": 200,
+      "count": 43
+    }
+  ],
+  "counts": {
+    "newStoredExisting": 5,
+    "newPosts": 0,
+    "fullyQAThisCycle": 0,
+    "knownUniqueFullyQAForToday": 4,
+    "pendingOrdinary": 5,
+    "newIndexRequests": 0
+  },
+  "limitations": "Ordinary body marker 0/5 though exact authenticated stored body and current HTML HTTP200/canonical/headline/sitemap present. Branch CTA also not observed by tested expected anchor. Do not re-save or purge; recheck ordinary URL on next natural cycle, then count once. No new GSC or leads confirmed; no certainty about source of cache discrepancy. Mobile computed layout not verified.",
+  "queue": "Three prior posts and 8 prior patches verified; 9 overlap avoided; 3 supplemental drafts still offline due zero new-post quota, dedup and overlap. Don't rewrite."
+}
