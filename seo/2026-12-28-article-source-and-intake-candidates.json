@@ -36,11 +36,11 @@
       "wp_id": 927,
       "public_url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
       "source": "authenticated WPWriter raw, publish, after peer update at 22:23 local",
-      "observed_chars": 11048,
-      "after_chars": 11281,
+      "observed_chars": 11726,
+      "after_chars": 11959,
       "old": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>",
       "replacement": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید. اگر برای بکاپ فایل‌سرور و آزمون بازیابی پیشنهاد می‌خواهید، در <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی بکاپ و بازیابی</a> حجم تقریبی داده و زمان توقف قابل‌قبول را بنویسید.</p>",
-      "rationale": "Rebased to preserve the new reciprocal server-support link, recovery-failure guidance, DNS link, Veeam recovery example and sources.",
+      "rationale": "Rebased after peer added delayed-discovery recovery-point example and RAID/security links; preserves prior server-support, DNS, recovery guidance, Veeam example and sources. Only direct backup-scoping inquiry link added.",
       "source_reference": "https://helpcenter.veeam.com/docs/vbr/userguide/guest_restore_save_vm.html",
       "offline_checks": {
         "oldUnique": true,
@@ -50,9 +50,12 @@
         "blocks": true,
         "headings": true,
         "links": true,
-        "otherPeerContent": true
+        "serverPeer": true,
+        "newRecoveryPoint": true,
+        "securityLink": true,
+        "veeam": true
       },
-      "rebased_at": "2026-12-28 23:05 Tehran"
+      "rebased_at": "2026-12-29 02:31 Tehran"
     },
     {
       "wp_id": 985,
