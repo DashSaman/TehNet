@@ -2,7 +2,7 @@
   "schema": "tehnet-content-delta-v1",
   "date": "2026-12-28",
   "status": "OFFLINE_VALIDATED_NOT_DEPLOYED",
-  "scope": "two independent public article content recipes; no production write, index requests, or submissions",
+  "scope": "three independent public content recipes; no production write, index requests, or submissions",
   "gates": [
     "Coordinate Didban and reread current raw before any staging change; fail if source changed, match not unique, or destination already present.",
     "Capture complete actual source and verified restore, not only WordPress revision.",
@@ -34,12 +34,12 @@
     {
       "wp_id": 927,
       "public_url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
-      "source": "authenticated WPWriter raw, publish, after peer update at 22:03 local",
-      "observed_chars": 9843,
-      "after_chars": 10076,
+      "source": "authenticated WPWriter raw, publish, after peer update at 22:23 local",
+      "observed_chars": 10080,
+      "after_chars": 10313,
       "old": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>",
       "replacement": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید. اگر برای بکاپ فایل‌سرور و آزمون بازیابی پیشنهاد می‌خواهید، در <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی بکاپ و بازیابی</a> حجم تقریبی داده و زمان توقف قابل‌قبول را بنویسید.</p>",
-      "rationale": "Rebased older contact-link candidate to preserve the new recovery-failure guidance, DNS link, earlier Veeam recovery example and sources; distinguish request from documented educational content.",
+      "rationale": "Rebased to preserve the new reciprocal server-support link, recovery-failure guidance, DNS link, Veeam recovery example and sources.",
       "source_reference": "https://helpcenter.veeam.com/docs/vbr/userguide/guest_restore_save_vm.html",
       "offline_checks": {
         "oneOld": true,
@@ -47,10 +47,33 @@
         "exactInverse": true,
         "links": true,
         "veeamPreserved": true,
-        "latestExamplePreserved": true,
+        "examplePreserved": true,
         "h2": true,
         "sourceCisa": true,
-        "peerNewPreserved": true
+        "peerNewPreserved": true,
+        "serverSupportNewPreserved": true
+      }
+    },
+    {
+      "wp_id": 985,
+      "public_url": "https://tehnet.ir/services/server-support-tehran/",
+      "source": "authenticated WPWriter raw, publish at 22:20:43 local",
+      "observed_chars": 5801,
+      "after_chars": 5878,
+      "old": "هنگام <a href=\"https://tehnet.ir/contact/\">تماس با تهران‌نت</a> ساعت مناسب هماهنگی و نام فرد مسئول را هم اعلام کنید.",
+      "replacement": "هنگام <a href=\"https://tehnet.ir/services/?tn_service_context=support-contract#service-request\">ثبت درخواست برآورد قرارداد پشتیبانی سرور</a> ساعت مناسب هماهنگی و نام فرد مسئول را هم اعلام کنید.",
+      "rationale": "The new commercial page currently sends both links to generic contact (phone and extra click). Keep first contact path for general or urgent needs; only the final monthly proposal paragraph directly opens the verified support-contract service form. Read-only browser verified selected topic; no test submission.",
+      "destination_verified": "support-contract, برآورد قرارداد پشتیبانی ماهانه شبکه",
+      "offline_checks": {
+        "oneOld": true,
+        "oneNew": true,
+        "inverse": true,
+        "sameAnchorCount": true,
+        "contactPreserved": true,
+        "blocks": true,
+        "headings": true,
+        "reciprocalBackupPreserved": true,
+        "privacyPreserved": true
       }
     }
   ],
