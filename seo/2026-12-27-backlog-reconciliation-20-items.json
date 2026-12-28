@@ -6,12 +6,12 @@
     "previouslyPublishedNewPostsConfirmedInWordPress": 3,
     "existingBodyIntentAlreadyCoveredNoDuplicate": 9,
     "offlineExactAnchorCandidates": 0,
-    "currentRunLiveChanges": 4,
-    "publicQAConfirmed": 4,
+    "currentRunLiveChanges": 0,
+    "publicQAConfirmed": 8,
     "totalStoredExactQueuePatches": 8,
     "priorPublishedArticlePublicQA": 3
   },
-  "evidence": "Official WPWriter published list and individual authenticated full post reads, exact public permalinks for three published posts returned by search; no public 200 verified in this run. No new posts, patch or index requests. Published state not equivalent to public accessibility or Google indexing. Subsequent same-date run: 4 exact existing-published-post patches, stored/read-back precisely; public HTTP 200 self-canonical and sitemap remain, new paragraphs absent from ordinary response. No duplicate or index request. Four other candidate patches remain offline. Morning new ordinary public check: 4/4 prior stored paragraphs now exactly visible once (excluding wp-block-paragraph renderer attribute); each HTTP 200 self canonical one H1, robots meta observes no noindex/nofollow and sitemap. Do not count as today's new changes or resave. Morning: remaining four candidates stored and exact WordPress readback; HTTP200 canonical self no noindex/nofollow observed and sitemap after; new body not yet visible. No resave. All three previous new posts public QA confirmed. 9 overlap items unchanged. No pending offline exact candidates in this original 20-item workboard; next review three supplemental drafts for overlap and quota only after public body confirmed.",
+  "evidence": "Official WPWriter published list and individual authenticated full post reads, exact public permalinks for three published posts returned by search; no public 200 verified in this run. No new posts, patch or index requests. Published state not equivalent to public accessibility or Google indexing. Subsequent same-date run: 4 exact existing-published-post patches, stored/read-back precisely; public HTTP 200 self-canonical and sitemap remain, new paragraphs absent from ordinary response. No duplicate or index request. Four other candidate patches remain offline. Morning new ordinary public check: 4/4 prior stored paragraphs now exactly visible once (excluding wp-block-paragraph renderer attribute); each HTTP 200 self canonical one H1, robots meta observes no noindex/nofollow and sitemap. Do not count as today's new changes or resave. Morning: remaining four candidates stored and exact WordPress readback; HTTP200 canonical self no noindex/nofollow observed and sitemap after; new body not yet visible. No resave. All three previous new posts public QA confirmed. 9 overlap items unchanged. No pending offline exact candidates in this original 20-item workboard; next review three supplemental drafts for overlap and quota only after public body confirmed.\n2026-12-28: original 20-item workboard: 8/8 stored exact article patches now public QA verified; 3 previously published new posts remain verified from prior run, 9 covered existing intents unchanged. Four prior pending page bodies exact once on normal URL, 200/self canonical, one H1, robots meta no noindex/nofollow and sitemap. No resave, no count as new changes. X-Robots-Tag not independently observed.",
   "alreadyCovered": [
     {
       "item": "TN01",
@@ -131,7 +131,7 @@
       "item": "TN08",
       "postId": 313,
       "proposedTargetURL": "https://tehnet.ir/office-vlan-migration-runbook/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>ابتدا عضویت VLAN و مسیر مدیریت را در محیط جدا بررسی کنید. در پنجرهٔ تغییر، هر دستهٔ کاربر را با آزمون DHCP، مسیر مجاز و مسیر مسدود جلو ببرید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>ابتدا عضویت VLAN و مسیر مدیریت را در محیط جدا بررسی کنید. در پنجرهٔ تغییر، هر دستهٔ کاربر را با آزمون DHCP، مسیر مجاز و مسیر مسدود جلو ببرید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>کاربرگ قبل و بعد:</strong> برای هر گروه آزمایشی، همان چهار نتیجه را پیش و پس از تغییر کنار هم ثبت کنید: دریافت DHCP، دسترسی به سرویس مجاز، مسدود ماندن مقصد ممنوع و دسترسی مدیریت مجاز. وضعیت، زمان و مسئول تأیید را در هر ردیف بنویسید. اگر شاهد اولیه ندارید یا سرویس حیاتی/مدیریت از دست می‌رود، گسترش تغییر را متوقف و برنامه بازگشت مصوب را اجرا کنید. ابتدا محدوده کوچک غیرحیاتی و دارای مجوز را انتخاب کنید.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/switch-management-vlan-cutover/",
@@ -146,9 +146,21 @@
         "indexability": "No noindex/nofollow in observed robots meta, X-Robots-Tag unobserved",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-28",
+        "ordinaryQA": {
+          "status": 200,
+          "canonical": "https://tehnet.ir/office-vlan-migration-runbook/",
+          "robots": "max-image-preview:large",
+          "h1": 1,
+          "paragraphExactCount": 1,
+          "markerCount": 1,
+          "sitemap": true,
+          "links": []
+        }
       },
-      "releaseGate": "No resave. Four exact stored patches after backup f4d44cbb3a7f0e23d679354524ba4c6807c68091; receipt 807706523804c7bf024ca5a6a14bfa4a22977af3. Check ordinary public version in later natural cycle before new wave."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save; separate from current daily actions."
     },
     {
       "item": "TN09",
@@ -179,7 +191,7 @@
       "item": "TN11",
       "postId": 342,
       "proposedTargetURL": "https://tehnet.ir/office-link-capacity-three-tests/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>هر بار همان ابزار، بازه و واحد را به کار ببرید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>هر بار همان ابزار، بازه و واحد را به کار ببرید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>تفسیر دو آزمون مستقل:</strong> اگر ظرفیت TCP داخلی با آزمون مجاز مناسب است ولی نتیجه اینترنت پایین است، قبل از مقصر دانستن سرویس‌دهنده، مقصد، زمان و بار هم‌زمان را بررسی کنید. اگر آزمون داخلی نیز نامناسب است، بررسی LAN، مسیر و ظرفیت دستگاه‌ها پیش از سفارش اینترنت سریع‌تر اولویت دارد. در برگه نتیجه، مبدأ، مقصد، مسیر، زمان و واحد را کنار هم ثبت کنید؛ یک تست سرعت به‌تنهایی معیار پذیرش نیست. برای آزمون کنترل‌شده داخلی، <a href=\"https://tehnet.ir/iperf3-lan-speed-test/\">راهنمای اندازه‌گیری ظرفیت LAN با iPerf3</a> را ببینید.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/iperf3-lan-speed-test/",
@@ -194,9 +206,26 @@
         "indexability": "No noindex/nofollow in observed robots meta, X-Robots-Tag unobserved",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-28",
+        "ordinaryQA": {
+          "status": 200,
+          "canonical": "https://tehnet.ir/office-link-capacity-three-tests/",
+          "robots": "max-image-preview:large",
+          "h1": 1,
+          "paragraphExactCount": 1,
+          "markerCount": 1,
+          "sitemap": true,
+          "links": [
+            {
+              "url": "https://tehnet.ir/iperf3-lan-speed-test/",
+              "present": true
+            }
+          ]
+        }
       },
-      "releaseGate": "No resave. Four exact stored patches after backup f4d44cbb3a7f0e23d679354524ba4c6807c68091; receipt 807706523804c7bf024ca5a6a14bfa4a22977af3. Check ordinary public version in later natural cycle before new wave."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save; separate from current daily actions."
     },
     {
       "item": "TN14",
@@ -227,7 +256,7 @@
       "item": "TN15",
       "postId": 330,
       "proposedTargetURL": "https://tehnet.ir/internal-dns-names-nas-vlan/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>پاسخ A و دسترسی به سرویس را جداگانه ثبت کنید. رکورد درست بدون مسیر مجازِ فایل‌سرور، به معنی آماده‌بودن سرویس نیست.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>پاسخ A و دسترسی به سرویس را جداگانه ثبت کنید. رکورد درست بدون مسیر مجازِ فایل‌سرور، به معنی آماده‌بودن سرویس نیست.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>اگر IP پاسخ دارد ولی نام داخلی نه:</strong> روی یک دستگاه مجاز، نام کامل سرویس، DNS تنظیم‌شده، پاسخ پرس‌وجو و VLAN کاربر را ثبت کنید. در محیط دامنه سازمانی، DNS سازگار با سرویس دامنه را از مسئول مجاز بررسی کنید. جایگزینی DNS همه کاربران با DNS عمومی ممکن است حل نام‌های داخلی و عملکرد دامنه را مختل کند؛ ابتدا شاهد خواندنی را بررسی کنید، نه تغییر عمومی تنظیمات. اگر نام کامل پاسخ می‌دهد ولی نام کوتاه نه، پسوند DNS دستگاه را بررسی کنید؛ <a href=\"https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client\">راهنمای رسمی عیب‌یابی DNS ویندوز</a> این دو آزمون را جدا می‌کند.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
@@ -242,9 +271,26 @@
         "indexability": "No noindex/nofollow in observed robots meta, X-Robots-Tag unobserved",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-28",
+        "ordinaryQA": {
+          "status": 200,
+          "canonical": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+          "robots": "max-image-preview:large",
+          "h1": 1,
+          "paragraphExactCount": 1,
+          "markerCount": 1,
+          "sitemap": true,
+          "links": [
+            {
+              "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+              "present": true
+            }
+          ]
+        }
       },
-      "releaseGate": "No resave. Four exact stored patches after backup f4d44cbb3a7f0e23d679354524ba4c6807c68091; receipt 807706523804c7bf024ca5a6a14bfa4a22977af3. Check ordinary public version in later natural cycle before new wave."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save; separate from current daily actions."
     },
     {
       "item": "TN19",
@@ -275,7 +321,7 @@
       "item": "TN20",
       "postId": 363,
       "proposedTargetURL": "https://tehnet.ir/small-office-monitoring-signals/",
-      "status": "STORED_PUBLIC_CACHE_PENDING_NO_RESAVE",
+      "status": "PRIOR_PATCH_PUBLIC_BODY_CONFIRMED_NO_RESAVE",
       "old_text": "<!-- wp:paragraph -->\n<p>برای تحویل، قطع یکی از سرویس‌ها را در آزمایشگاه شبیه‌سازی کنید و زمان مشاهده و دلیل واضح هشدار را ثبت کنید. اگر برای هشداری نمی‌دانید چه کسی و چگونه باید پیگیری کند، آن را دوباره بررسی کنید.</p>\n<!-- /wp:paragraph -->",
       "new_text": "<!-- wp:paragraph -->\n<p>برای تحویل، قطع یکی از سرویس‌ها را در آزمایشگاه شبیه‌سازی کنید و زمان مشاهده و دلیل واضح هشدار را ثبت کنید. اگر برای هشداری نمی‌دانید چه کسی و چگونه باید پیگیری کند، آن را دوباره بررسی کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>معیار پذیرش هشدار:</strong> در آزمایشگاه یا هدف آزمایشی غیرمخرب و مصوب، سه زمان را ثبت کنید: مشاهده رخداد، رسیدن پیام به مسئول و تأیید بازگشت. برای هر سیگنال، حد هشدار توافقی، روش تأیید و مالک رسیدگی مشخص باشد. دسترسی ابزار پایش طبق اصل حداقل دسترسی باشد. سبز بودن داشبورد بدون آزمون مسیر هشدار و بازگشت، تحویل موفق را اثبات نمی‌کند.</p>\n<!-- /wp:paragraph -->",
       "source_reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
@@ -290,9 +336,21 @@
         "indexability": "No noindex/nofollow in observed robots meta, X-Robots-Tag unobserved",
         "sitemap": true,
         "storedBodyExact": true,
-        "publicNewTextVisible": false
+        "publicNewTextVisible": true,
+        "publicBodyExactExceptRenderedParagraphAttributes": true,
+        "publicCheckDate": "2026-12-28",
+        "ordinaryQA": {
+          "status": 200,
+          "canonical": "https://tehnet.ir/small-office-monitoring-signals/",
+          "robots": "max-image-preview:large",
+          "h1": 1,
+          "paragraphExactCount": 1,
+          "markerCount": 1,
+          "sitemap": true,
+          "links": []
+        }
       },
-      "releaseGate": "No resave. Four exact stored patches after backup f4d44cbb3a7f0e23d679354524ba4c6807c68091; receipt 807706523804c7bf024ca5a6a14bfa4a22977af3. Check ordinary public version in later natural cycle before new wave."
+      "releaseGate": "Completed prior stored editorial change now confirmed on ordinary public URL; never re-save; separate from current daily actions."
     }
   ],
   "notes": "3 supplementary drafts remain reserved for dedup and source QA; no new drafts. This public repo contains technical editorial material only.",
