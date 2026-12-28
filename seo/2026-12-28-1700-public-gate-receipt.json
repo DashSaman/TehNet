@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-28 17:08 Asia/Tehran",
+  "cycle": "17:00",
+  "scope": "Read-only P0 and prior receipt reconciliation. New live actions: 0. No new drafts, articles, patches, indexing requests, or changes to schedule, CDN, DNS, settings or security.",
+  "priorConfirmed": {
+    "count": 4,
+    "receipt": "fc63b1d19ec8377324ba6c802b6df81ff9b299c6",
+    "urls": [
+      "https://tehnet.ir/services/network-setup-tehran/",
+      "https://tehnet.ir/services/server-virtualization/",
+      "https://tehnet.ir/services/network-monitoring/",
+      "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/"
+    ],
+    "qa": "Earlier ordinary 200, self canonical, observed robots metadata, exact visible body once, H1, internal links/CTA and sitemap membership; X-Robots-Tag and computed visual/mobile layout not independently observed. Not re-counted in this cycle."
+  },
+  "currentGate": {
+    "ordinary": "8 public requests from authorized device: all timed out (home, support, network-setup, REST posts/pages, sitemap index/post/page). Independent public web reader could not access home, REST posts or sitemap; no verified HTTP response/canonical/sitemap now. Does not establish server-wide outage.",
+    "official": "WPWriter site active; zero free new-post credits. Small existing-text patches free, but blocked by public QA gate."
+  },
+  "queue": {
+    "original": "8 verified existing changes; 3 earlier verified posts; 9 already covered/no duplicate. No replay. reconciliation b17b944e625d4c0c3524bf899814d3b8c09d39a1",
+    "supplemental": "3 offline drafts preserved, AD/SMB overlap review before any separate release, Hyper-V existing coverage; avoid duplicate. No more offline articles produced."
+  },
+  "next": "Next natural cycle: ordinary public gate once and official connector; only if healthy, examine current exact existing service-page/CTA intent, then unique educational gap and bounded editorial patch using exact backups. No quota workarounds. No index or growth claim. No new patient/customer/analytics data verified.",
+  "counts": {
+    "newVerified": 0,
+    "knownUniqueToday": 4,
+    "newPosts": 0,
+    "editedPages": 0,
+    "indexRequests": 0
+  }
+}
