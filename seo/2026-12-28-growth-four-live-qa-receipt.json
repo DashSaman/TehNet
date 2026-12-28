@@ -1,0 +1,308 @@
+{
+  "date": "2026-12-28",
+  "scope": "Four new bounded existing published-page body patches; no new posts due zero WPWriter quota, no duplicate, no site infrastructure, form, theme, SEO metadata, security or settings edited.",
+  "counts": {
+    "newFullyPublicQA": 0,
+    "target": 4,
+    "storedExact": 4,
+    "priorPublicQA": 4,
+    "indexRequests": 0
+  },
+  "priorPublicQA": [
+    {
+      "id": 313,
+      "url": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "qa": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/office-vlan-migration-runbook/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "paragraphExactCount": 1,
+        "markerCount": 1,
+        "sitemap": true,
+        "links": []
+      },
+      "countAsNew": false
+    },
+    {
+      "id": 342,
+      "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "qa": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/office-link-capacity-three-tests/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "paragraphExactCount": 1,
+        "markerCount": 1,
+        "sitemap": true,
+        "links": [
+          {
+            "url": "https://tehnet.ir/iperf3-lan-speed-test/",
+            "present": true
+          }
+        ]
+      },
+      "countAsNew": false
+    },
+    {
+      "id": 330,
+      "url": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "qa": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "paragraphExactCount": 1,
+        "markerCount": 1,
+        "sitemap": true,
+        "links": [
+          {
+            "url": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
+            "present": true
+          }
+        ]
+      },
+      "countAsNew": false
+    },
+    {
+      "id": 363,
+      "url": "https://tehnet.ir/small-office-monitoring-signals/",
+      "qa": {
+        "status": 200,
+        "canonical": "https://tehnet.ir/small-office-monitoring-signals/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "paragraphExactCount": 1,
+        "markerCount": 1,
+        "sitemap": true,
+        "links": []
+      },
+      "countAsNew": false
+    }
+  ],
+  "originalQueue": {
+    "commit": "b17b944e625d4c0c3524bf899814d3b8c09d39a1",
+    "totalPreviouslyStoredNowPublicVerified": 8,
+    "previousNewPostsVerified": 3,
+    "alreadyCoveredNoRewrite": 9
+  },
+  "backup": {
+    "path": "seo/2026-12-28-growth-four-exact-backup.json",
+    "commit": "d35d3d86df740634e1a299be6d0d0ad52e835d77"
+  },
+  "items": [
+    {
+      "id": 33,
+      "url": "https://tehnet.ir/services/network-setup-tehran/",
+      "goal": "استعلام پروژه فیبر بین ساختمان‌ها و اتصال عمیق به راهنمای منتشرشده",
+      "sourceEvidence": "Published article on exact procurement intent, public 200 and self canonical checked; setup page mentions inter-floor fiber but lacks interbuilding procurement link.",
+      "sources": [
+        "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/"
+      ],
+      "preflight": {
+        "exactAnchorOnce": true,
+        "markerAbsent": true,
+        "reverseRestores": true,
+        "publicBeforeAnchor": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/network-setup-tehran/",
+        "h1": 1,
+        "robots": "max-image-preview:large",
+        "sitemap": true,
+        "idMatch": true,
+        "sourceComplete": true,
+        "rendererNormalizesRelativeHref": true
+      },
+      "stored": {
+        "id": 33,
+        "exactBody": true,
+        "markerOnce": true,
+        "title": true,
+        "excerpt": true,
+        "published": true
+      },
+      "publicQA": {
+        "id": 33,
+        "status": 200,
+        "c": "https://tehnet.ir/services/network-setup-tehran/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "newExactCount": 0,
+        "markerCount": 0,
+        "links": [
+          {
+            "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+            "present": true
+          }
+        ],
+        "existingCTA": true,
+        "sitemap": true,
+        "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag and computed visual/mobile layout not independently observed"
+      },
+      "status": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 773,
+      "url": "https://tehnet.ir/services/server-virtualization/",
+      "goal": "روشن‌کردن دامنه بازیابی سرویس هویت در پیشنهاد سرور",
+      "sourceEvidence": "Supplemental AD scope distinct from generic file backup; Microsoft official docs confirmed, no operational procedure or claim of successful recovery.",
+      "sources": [
+        "https://learn.microsoft.com/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state",
+        "https://learn.microsoft.com/en-gb/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-a-full-server"
+      ],
+      "preflight": {
+        "exactAnchorOnce": true,
+        "markerAbsent": true,
+        "reverseRestores": true,
+        "publicBeforeAnchor": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/server-virtualization/",
+        "h1": 1,
+        "robots": "max-image-preview:large",
+        "sitemap": true,
+        "idMatch": true,
+        "sourceComplete": true
+      },
+      "stored": {
+        "id": 773,
+        "exactBody": true,
+        "markerOnce": true,
+        "title": true,
+        "excerpt": true,
+        "published": true
+      },
+      "publicQA": {
+        "id": 773,
+        "status": 200,
+        "c": "https://tehnet.ir/services/server-virtualization/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "newExactCount": 0,
+        "markerCount": 0,
+        "links": [
+          {
+            "url": "https://learn.microsoft.com/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state",
+            "present": false
+          }
+        ],
+        "existingCTA": true,
+        "sitemap": true,
+        "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag and computed visual/mobile layout not independently observed"
+      },
+      "status": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 775,
+      "url": "https://tehnet.ir/services/network-monitoring/",
+      "goal": "معیار قابل اندازه‌گیری برای گزارش دسترس‌پذیری مانیتورینگ",
+      "sourceEvidence": "Official tool docs expose reporting period, schedule, exclusions. Existing service page no measurement denominator or unknown-data distinction.",
+      "sources": [
+        "https://www.zabbix.com/documentation/current/en/manual/it_services/sla"
+      ],
+      "preflight": {
+        "exactAnchorOnce": true,
+        "markerAbsent": true,
+        "reverseRestores": true,
+        "publicBeforeAnchor": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/network-monitoring/",
+        "h1": 1,
+        "robots": "max-image-preview:large",
+        "sitemap": true,
+        "idMatch": true,
+        "sourceComplete": true
+      },
+      "stored": {
+        "id": 775,
+        "exactBody": true,
+        "markerOnce": true,
+        "title": true,
+        "excerpt": true,
+        "published": true
+      },
+      "publicQA": {
+        "id": 775,
+        "status": 200,
+        "c": "https://tehnet.ir/services/network-monitoring/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "newExactCount": 0,
+        "markerCount": 0,
+        "links": [
+          {
+            "url": "https://www.zabbix.com/documentation/current/en/manual/it_services/sla",
+            "present": false
+          }
+        ],
+        "existingCTA": true,
+        "sitemap": true,
+        "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag and computed visual/mobile layout not independently observed"
+      },
+      "status": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    },
+    {
+      "id": 912,
+      "url": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+      "goal": "آموزش آزمون محدودیت دسترسی فایل در تصمیم خرید NAS/Windows",
+      "sourceEvidence": "Supplemental access acceptance draft; existing purchasing article addresses roles but no share vs NTFS or UNC example. Official recourse discusses both layers and UNC; no live access changes.",
+      "sources": [
+        "https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/access-checks-windows-apis-return-incorrect-results"
+      ],
+      "preflight": {
+        "exactAnchorOnce": true,
+        "markerAbsent": true,
+        "reverseRestores": true,
+        "publicBeforeAnchor": true,
+        "status": 200,
+        "canonical": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "h1": 1,
+        "robots": "max-image-preview:large",
+        "sitemap": true,
+        "idMatch": true,
+        "sourceComplete": true
+      },
+      "stored": {
+        "id": 912,
+        "exactBody": true,
+        "markerOnce": true,
+        "title": true,
+        "excerpt": true,
+        "published": true
+      },
+      "publicQA": {
+        "id": 912,
+        "status": 200,
+        "c": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "newExactCount": 0,
+        "markerCount": 0,
+        "links": [
+          {
+            "url": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/access-checks-windows-apis-return-incorrect-results",
+            "present": false
+          }
+        ],
+        "existingCTA": true,
+        "sitemap": true,
+        "indexability": "No noindex/nofollow in observed robots meta; X-Robots-Tag and computed visual/mobile layout not independently observed"
+      },
+      "status": "STORED_PUBLIC_BODY_PENDING_NO_RESAVE"
+    }
+  ],
+  "competitorEvidence": [
+    {
+      "url": "https://www.varianet.ir/services/network-support/",
+      "observation": "Scope, reporting and response/resolution distinction displayed; existing TehNet support page already addresses these so do not replicate."
+    },
+    {
+      "url": "https://trustit.ir/network-support/",
+      "observation": "Published plan distinctions and quote path; no competitor pricing or claims copied; TehNet scope-specific acceptance and inquiry route retained."
+    }
+  ],
+  "supplementQueue": {
+    "path": "seo/2026-12-25-20item-wave-3-supplemental-offline-drafts.json",
+    "state": "3 complete offline drafts remain; AD and SMB topics scoped to brief distinct context on existing service/buying pages only; future standalone drafts require overlap review and quota. Hyper-V checkpoint distinction already described in setup page; no overlapping publication without new value."
+  },
+  "next": "Recheck normal public URLs in natural cycle; exact stored body 4/4, ordinary HTTP 200 self canonical, sitemap present; ordinary response 0/4 new markers. Do not re-save or manipulate cache. Keep prior 8 queue complete. No new information about Google indexing or growth; direct GSC access / quota unavailable."
+}
