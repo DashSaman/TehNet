@@ -304,5 +304,93 @@
     "path": "seo/2026-12-25-20item-wave-3-supplemental-offline-drafts.json",
     "state": "3 complete offline drafts remain; AD and SMB topics scoped to brief distinct context on existing service/buying pages only; future standalone drafts require overlap review and quota. Hyper-V checkpoint distinction already described in setup page; no overlapping publication without new value."
   },
-  "next": "Recheck normal public URLs in natural cycle; exact stored body 4/4, ordinary HTTP 200 self canonical, sitemap present; ordinary response 0/4 new markers. Do not re-save or manipulate cache. Keep prior 8 queue complete. No new information about Google indexing or growth; direct GSC access / quota unavailable."
+  "next": "Recheck normal public URLs in natural cycle; exact stored body 4/4, ordinary HTTP 200 self canonical, sitemap present; ordinary response 0/4 new markers. Do not re-save or manipulate cache. Keep prior 8 queue complete. No new information about Google indexing or growth; direct GSC access / quota unavailable.",
+  "followup": {
+    "date": "2026-12-28",
+    "scope": "Manual status check, no extra WordPress edit. Four morning patches now exact once in ordinary public HTML. Prior four separate. No GSC request/index claim or mobile verification.",
+    "newFullyPublicQA": 4,
+    "qa": [
+      {
+        "url": "https://tehnet.ir/services/network-setup-tehran/",
+        "key": "33",
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/network-setup-tehran/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "marker": 1,
+        "exact": 1,
+        "links": [
+          [
+            "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+            true
+          ]
+        ],
+        "cta": true,
+        "error": false,
+        "sitemap": true,
+        "complete": true
+      },
+      {
+        "url": "https://tehnet.ir/services/server-virtualization/",
+        "key": "773",
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/server-virtualization/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "marker": 1,
+        "exact": 1,
+        "links": [
+          [
+            "https://learn.microsoft.com/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state",
+            true
+          ]
+        ],
+        "cta": true,
+        "error": false,
+        "sitemap": true,
+        "complete": true
+      },
+      {
+        "url": "https://tehnet.ir/services/network-monitoring/",
+        "key": "775",
+        "status": 200,
+        "canonical": "https://tehnet.ir/services/network-monitoring/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "marker": 1,
+        "exact": 1,
+        "links": [
+          [
+            "https://www.zabbix.com/documentation/current/en/manual/it_services/sla",
+            true
+          ]
+        ],
+        "cta": true,
+        "error": false,
+        "sitemap": true,
+        "complete": true
+      },
+      {
+        "url": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "key": "912",
+        "status": 200,
+        "canonical": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "robots": "max-image-preview:large",
+        "h1": 1,
+        "marker": 1,
+        "exact": 1,
+        "links": [
+          [
+            "https://learn.microsoft.com/en-us/troubleshoot/windows-server/windows-security/access-checks-windows-apis-return-incorrect-results",
+            true
+          ]
+        ],
+        "cta": true,
+        "error": false,
+        "sitemap": true,
+        "complete": true
+      }
+    ],
+    "note": "No re-save; initial morning snapshot above preserved."
+  }
 }
