@@ -1,0 +1,57 @@
+{
+  "schema": "tehnet-content-delta-v1",
+  "date": "2026-12-28",
+  "status": "OFFLINE_VALIDATED_NOT_DEPLOYED",
+  "scope": "two independent public article content recipes; no production write, index requests, or submissions",
+  "gates": [
+    "Coordinate Didban and reread current raw before any staging change; fail if source changed, match not unique, or destination already present.",
+    "Capture complete actual source and verified restore, not only WordPress revision.",
+    "Test mobile and desktop, both themes, exact anchor and expected destination; no production form submits.",
+    "Obtain scope-specific approval before release; no merge or deployment."
+  ],
+  "changes": [
+    {
+      "wp_id": 955,
+      "public_url": "https://tehnet.ir/zabbix-prtg-branch-alert-pilot/",
+      "source": "authenticated WPWriter raw, publish",
+      "observed_chars": 3007,
+      "after_chars": 3071,
+      "old": "بخش Ping Sensor در راهنمای PRTG و",
+      "replacement": "<a href=\"https://www.paessler.com/manuals/prtg/ping_sensor\">بخش Ping Sensor در راهنمای PRTG</a> و",
+      "source_reference": "https://www.paessler.com/manuals/prtg/ping_sensor",
+      "rationale": "Connect the already named PRTG official source; existing official Zabbix link, visible text and contact route unchanged.",
+      "offline_checks": {
+        "oneOld": true,
+        "oneNew": true,
+        "inverse": true,
+        "links": true,
+        "blocks": true,
+        "sameZabbix": true,
+        "sameCTA": true,
+        "exactVisible": true
+      }
+    },
+    {
+      "wp_id": 927,
+      "public_url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "source": "authenticated WPWriter raw, publish, after peer update at 20:51 local",
+      "observed_chars": 8513,
+      "after_chars": 8746,
+      "old": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>",
+      "replacement": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید. اگر برای بکاپ فایل‌سرور و آزمون بازیابی پیشنهاد می‌خواهید، در <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی بکاپ و بازیابی</a> حجم تقریبی داده و زمان توقف قابل‌قبول را بنویسید.</p>",
+      "rationale": "Rebased older contact-link candidate to preserve new Veeam recovery example; distinguish request from documented educational content.",
+      "source_reference": "https://helpcenter.veeam.com/docs/vbr/userguide/guest_restore_save_vm.html",
+      "offline_checks": {
+        "oneOld": true,
+        "oneNew": true,
+        "exactInverse": true,
+        "links": true,
+        "veeamPreserved": true,
+        "latestExamplePreserved": true,
+        "h2": true,
+        "sourceCisa": true
+      }
+    }
+  ],
+  "rollback": "exactly inverse the changed unique fragment only after fresh source/drift verification; retain complete recoverable snapshot prior to any staging/release."
+}
