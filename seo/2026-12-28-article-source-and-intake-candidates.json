@@ -34,12 +34,12 @@
     {
       "wp_id": 927,
       "public_url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
-      "source": "authenticated WPWriter raw, publish, after peer update at 20:51 local",
-      "observed_chars": 8513,
-      "after_chars": 8746,
+      "source": "authenticated WPWriter raw, publish, after peer update at 22:03 local",
+      "observed_chars": 9843,
+      "after_chars": 10076,
       "old": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>",
       "replacement": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید. اگر برای بکاپ فایل‌سرور و آزمون بازیابی پیشنهاد می‌خواهید، در <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی بکاپ و بازیابی</a> حجم تقریبی داده و زمان توقف قابل‌قبول را بنویسید.</p>",
-      "rationale": "Rebased older contact-link candidate to preserve new Veeam recovery example; distinguish request from documented educational content.",
+      "rationale": "Rebased older contact-link candidate to preserve the new recovery-failure guidance, DNS link, earlier Veeam recovery example and sources; distinguish request from documented educational content.",
       "source_reference": "https://helpcenter.veeam.com/docs/vbr/userguide/guest_restore_save_vm.html",
       "offline_checks": {
         "oneOld": true,
@@ -49,7 +49,8 @@
         "veeamPreserved": true,
         "latestExamplePreserved": true,
         "h2": true,
-        "sourceCisa": true
+        "sourceCisa": true,
+        "peerNewPreserved": true
       }
     }
   ],
