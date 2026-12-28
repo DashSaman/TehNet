@@ -2,7 +2,7 @@
   "schema": "tehnet-content-delta-v1",
   "date": "2026-12-28",
   "status": "OFFLINE_VALIDATED_NOT_DEPLOYED",
-  "scope": "four independent public content recipes; no production write, index requests, or submissions",
+  "scope": "five independent public content recipes; no production write, index requests, or submissions",
   "gates": [
     "Coordinate Didban and reread current raw before any staging change; fail if source changed, match not unique, or destination already present.",
     "Capture complete actual source and verified restore, not only WordPress revision.",
@@ -95,6 +95,29 @@
         "links": true,
         "existingCommercialPagePreserved": true,
         "noPromise": true
+      }
+    },
+    {
+      "wp_id": 1036,
+      "public_url": "https://tehnet.ir/office-server-room-handover-inspection/",
+      "source": "authenticated WPWriter raw, publish 2026-12-28 23:30:55 Tehran",
+      "observed_chars": 4167,
+      "after_chars": 4336,
+      "old": "برای <a href=\"https://tehnet.ir/network-site-survey-deliverables/\">درخواست بازدید شبکه</a> هم مشخص کنید گزارش موجودی می‌خواهید یا تحویل اصلاحات.",
+      "replacement": "در <a href=\"https://tehnet.ir/network-site-survey-deliverables/\">راهنمای خروجی بازدید شبکه</a> تفاوت گزارش موجودی و تحویل اصلاحات را بررسی کنید؛ سپس در <a href=\"https://tehnet.ir/services/?tn_service_context=general-network#service-request\">درخواست بررسی حضوری شبکه در تهران</a> مشخص کنید کدام خروجی را می‌خواهید.",
+      "rationale": "Retain educational guide with accurate anchor, add actual visit inquiry destination for readers requesting on-site assessment in Tehran. No change to existing server support link, commitments or forms.",
+      "destination_verified": "Public service hub explicitly lists on-site assessment under general-network; actual rendered selected topic انتخاب مسیر مناسب برای نیاز شبکه; no submission.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "guidePreserved": true,
+        "servicePreserved": true,
+        "privacyAndOtherContent": true
       }
     }
   ],
