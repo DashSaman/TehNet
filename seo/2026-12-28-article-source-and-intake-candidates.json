@@ -2,7 +2,7 @@
   "schema": "tehnet-content-delta-v1",
   "date": "2026-12-28",
   "status": "OFFLINE_VALIDATED_NOT_DEPLOYED",
-  "scope": "five independent public content recipes; no production write, index requests, or submissions",
+  "scope": "six independent public content recipes; no production write, index requests, or submissions",
   "gates": [
     "Coordinate Didban and reread current raw before any staging change; fail if source changed, match not unique, or destination already present.",
     "Capture complete actual source and verified restore, not only WordPress revision.",
@@ -118,6 +118,30 @@
         "guidePreserved": true,
         "servicePreserved": true,
         "privacyAndOtherContent": true
+      }
+    },
+    {
+      "wp_id": 31,
+      "public_url": "https://tehnet.ir/services/network-support-tehran/",
+      "source": "Authenticated WPWriter raw re-read 2026-12-29 01:32 Tehran; do not restore from an outdated complete snapshot or revision",
+      "observed_chars": 24865,
+      "after_chars": 24882,
+      "old": "<a href=\"/services/?tn_service_context=network-support#service-request\">فرم درخواست پشتیبانی شبکه</a>",
+      "replacement": "<a href=\"/services/?tn_service_context=support-contract#service-request\">فرم استعلام هزینه قرارداد پشتیبانی ماهانه</a>",
+      "rationale": "In the paragraph comparing monthly support offers, route estimate to the actual contract-scoping intake rather than the fault form. Preserve all remaining fault links, tariff language, peer evidence and shortcode. This is an independent link and label delta, not a full-page restore.",
+      "destination_verified": "Earlier actual browser confirmed support-contract selects برآورد قرارداد پشتیبانی ماهانه شبکه, no submission; recheck in approved staging.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "faultRoutePreserved": true,
+        "supportRouteIncrement": true,
+        "peerMarker": true,
+        "shortcode": true
       }
     }
   ],
