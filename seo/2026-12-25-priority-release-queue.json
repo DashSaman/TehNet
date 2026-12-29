@@ -2,7 +2,7 @@
   "date": "2026-12-25",
   "scope": "TehNet organic queue prioritization: 20 primary offline prepared items, 3 reserve articles. Public nonconfidential; no MyTel, private GSC data, or sensitive account/host information.",
   "rankingMethod": "Editorial qualitative buyer/implementation/support intent, existing-page value and freshness, minimal scope/free quota, competitor intent and source evidence retained in prior payload. No fresh native page×query or demand data; rank is a work priority not search ranking or traffic projection.",
-  "status": "8_PRIMARY_ITEMS_PREVIOUSLY_PUBLISHED_PUBLIC_QA_2_SKIPPED_ALREADY_COVERED_10_REMAIN_NEW_POST_QUOTA_ZERO",
+  "status": "PRIMARY_QUEUE_RECONCILED_8_PRIOR_PUBLISHED_8_OBSERVED_EQUIVALENT_4_ALREADY_COVERED_NO_REPEAT",
   "currentCheck": {
     "date": "2026-12-26",
     "officialWordPress": "Active",
@@ -22,10 +22,10 @@
   },
   "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
+    "NO_REPEAT_ALL_20_PRIMARY_ITEMS; REVIEW_RESERVES_AGAINST_NEW_LIVE_INVENTORY",
+    "CHECK_SHARED_QUEUE_OWNER_LOCK_AND_OFFICIAL_ACCESS_BEFORE_ANY_EDIT",
     "TN02_TN03_GSC_ONLY_IF_AUTHORIZED_ACCESS_AND_NATURAL_QUOTA_NO_REPEAT_IF_OTHER_ACTOR_RECEIPT",
-    "CHECK_SHARED_QUEUE_OWNER_LOCK_BEFORE_ANY_FREE_EXISTING_PATCH",
-    "REVIEW_TN15_CURRENT_BODY_AND_952_OVERLAP",
-    "NO_REPLAY_TN01_TN02_TN03_TN06_TN12_TN13_TN16_TN17_TN05_TN18"
+    "DO_NOT_COUNT_SITEMAP_ONLY_OR_UNATTRIBUTED_PUBLISHING_AS_AGENT_WORK"
   ],
   "queue": [
     {
@@ -382,8 +382,23 @@
       "reason_fa": "انتخاب سوئیچ، استعلام تجهیزات و شمارش ظرفیت.",
       "distinctness_gate_fa": "همپوشانی با صفحه سایز سوئیچ موجود.",
       "reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 355,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 12,
@@ -395,8 +410,23 @@
       "reason_fa": "انتخاب PoE دوربین، تلفن و AP؛ تصحیح بودجه واقعی خرید.",
       "distinctness_gate_fa": "جدا بودن توان پورت/کل و مشخصات سازنده را رعایت کنید.",
       "reference": "https://tehnet.ir/active-passive-poe-compatibility/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 356,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 13,
@@ -408,8 +438,23 @@
       "reason_fa": "گواهی تست کابل، تفسیر تحویل پیمانکار و کیفیت پروژه.",
       "distinctness_gate_fa": "تعاریف استاندارد و مثال باید با منبع و متن موجود سازگار باشد.",
       "reference": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 288,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 14,
@@ -421,8 +466,23 @@
       "reason_fa": "صورتجلسه تحویل شبکه؛ نیاز مدیر پروژه و پذیرش کار.",
       "distinctness_gate_fa": "تکرار محتوای تحویل شبکه ممنوع.",
       "reference": "https://tehnet.ir/office-network-handoff-test-owners/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 402,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 15,
@@ -434,8 +494,23 @@
       "reason_fa": "رفع کندی فایل‌سرور؛ قصد خدمات پشتیبانی و عیب‌یابی.",
       "distinctness_gate_fa": "عدم تکرار پست NAS، تست LAN یا اختلال ذخیره.",
       "reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 391,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 16,
@@ -447,8 +522,23 @@
       "reason_fa": "تصمیم ظرفیت UPS تجهیزات شبکه؛ نیت خرید تخصصی.",
       "distinctness_gate_fa": "بدون تست واقعی برق، نمودار زمان کار سازنده را مبنا قرار دهید.",
       "reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 360,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 17,
@@ -460,8 +550,23 @@
       "reason_fa": "پایش شبکه و هشدار قابل تکرار؛ ارتباط با قرارداد مانیتورینگ.",
       "distinctness_gate_fa": "هیچ هشدار یا تنظیم مانیتورینگ زنده تغییر نکند.",
       "reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 363,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 18,
@@ -473,8 +578,23 @@
       "reason_fa": "مهاجرت VLAN شرکت؛ اجرای خدمات طراحی و کاهش اختلال.",
       "distinctness_gate_fa": "فقط کاربرگ آزمون؛ بدون اجرای دستورات زنده.",
       "reference": "https://tehnet.ir/switch-management-vlan-cutover/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 313,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 19,
@@ -486,8 +606,23 @@
       "reason_fa": "آزمون سرعت لینک اداری، قصد عیب‌یابی، نسبت به استعلام مستقیم پایین‌تر.",
       "distinctness_gate_fa": "همپوشانی با iPerf3 و راهنمای سه آزمون حذف شود.",
       "reference": "https://tehnet.ir/iperf3-lan-speed-test/",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 342,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "rank": 20,
@@ -499,8 +634,23 @@
       "reason_fa": "DNS داخلی، قصد رفع خطا، نسبت به استعلام مستقیم پایین‌تر.",
       "distinctness_gate_fa": "تغییر DNS واقعی ممنوع و متن موجود/مرجع بررسی شود.",
       "reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
-      "status": "OFFLINE_READY_PENDING_DISTINCTNESS_AND_QA",
-      "quota": "small patch free, never replace whole body if no need"
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "quota": "small patch free, never replace whole body if no need",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 330,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     }
   ],
   "reserves": [
@@ -670,19 +820,23 @@
     }
   },
   "currentCheck20261229": {
-    "date": "2026-12-29 11:00 Asia/Tehran",
-    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
+    "date": "2026-12-29 14:00 Asia/Tehran",
+    "receipt": "9e39e872f3ad4a0db069d02630a5f09df0d74385",
     "priorEightPrimaryVerified": 8,
-    "skippedAlreadyCovered": 2,
-    "unreleasedPrimary": 10,
+    "skippedAlreadyCovered": 4,
+    "unreleasedPrimary": 0,
     "reserve": 3,
     "previouslyAcceptedGscRequests": 8,
     "acceptedIsNotIndexed": true,
     "newCycleWrites": 0,
-    "postsSitemap": 128,
+    "postsSitemap": 153,
     "pagesSitemap": 44,
     "restPages": 47,
     "utilityPathsExcluded": 3,
-    "reason": "Account noindex, cart/checkout redirect to shop; do not force index. No new post credits; shared owner lock not confirmed."
+    "reason": "All 10 outstanding primary intents present in ordinary live HTML; 8 equivalent modules observed (publisher unknown), 2 covered without duplicate; no replay. Active publication visible, real shared lock not confirmed.",
+    "observedEquivalentPublicBody": 8,
+    "unreleasedPrimaryRequiringReplay": 0,
+    "restPosts": 148,
+    "extraSitemapOnlyUnconfirmed": 5
   }
 }
