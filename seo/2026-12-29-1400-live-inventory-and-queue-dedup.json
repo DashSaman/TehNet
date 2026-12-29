@@ -1,0 +1,782 @@
+{
+  "date": "2026-12-29 14:00 Asia/Tehran cycle",
+  "scope": "Public/nonconfidential read-only QA, queue reconciliation; no new edits claimed",
+  "priorReceipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
+  "health": [
+    {
+      "url": "https://tehnet.ir/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/",
+      "canonical": [
+        "https://tehnet.ir/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "خدمات شبکه در تهران؛ از راه‌اندازی تا پشتیبانی"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/mikrotik-tehran/",
+        "/services/network-setup-tehran/",
+        "/services/remote-support/",
+        "https://tehnet.ir/contact/",
+        "/services/network-support-tehran/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/services/network-support-tehran/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/services/network-support-tehran/",
+      "canonical": [
+        "https://tehnet.ir/services/network-support-tehran/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "پشتیبانی شبکه تهران"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/mikrotik-tehran/",
+        "/services/network-setup-tehran/",
+        "/services/remote-support/",
+        "https://tehnet.ir/contact/",
+        "/contact/",
+        "/services/voice-network-readiness/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/network-setup-tehran/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/services/network-setup-tehran/",
+      "canonical": [
+        "https://tehnet.ir/services/network-setup-tehran/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "راه‌اندازی شبکه شرکت در تهران"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/mikrotik-tehran/",
+        "/services/enterprise-wifi/",
+        "/services/branch-connectivity/",
+        "https://tehnet.ir/contact/",
+        "/contact/",
+        "/services/network-support-tehran/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "canonical": [
+        "https://tehnet.ir/managed-switch-8-vs-16-office/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "سوئیچ مدیریتی ۸ پورت یا ۱۶ پورت برای یک دفتر در حال رشد؟"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/network-setup-tehran/",
+        "https://tehnet.ir/services/mikrotik-tehran/",
+        "https://tehnet.ir/contact/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "canonical": [
+        "https://tehnet.ir/poe-budget-camera-phone-ap/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "ظرفیت PoE را برای دوربین، تلفن و AP چگونه حساب کنیم؟ نمونهٔ جدول مصرف"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/network-setup-tehran/",
+        "https://tehnet.ir/contact/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/read-cable-certification-report/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/read-cable-certification-report/",
+      "canonical": [
+        "https://tehnet.ir/read-cable-certification-report/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "چطور گزارش تست فلوک کابل شبکه را بخوانیم؟"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/network-setup-tehran/",
+        "https://tehnet.ir/services/network-tehran/",
+        "https://tehnet.ir/contact/",
+        "/services/network-support-tehran/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "canonical": [
+        "https://tehnet.ir/network-acceptance-meeting-minutes/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "نمونهٔ صورت‌جلسهٔ بررسی شبکه با مدیر دفتر"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "/services/network-setup-tehran/",
+        "https://tehnet.ir/services/network-tehran/",
+        "https://tehnet.ir/contact/"
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "ordinaryHttp": 200,
+      "ordinaryFinal": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "canonical": [
+        "https://tehnet.ir/fileserver-network-vs-storage-performance/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null,
+      "sitemap": true,
+      "h1": [
+        "فایل‌سرور برای کاربر دفتر کند است. اندازه‌گیری شبکه در برابر سرعت ذخیره‌سازی"
+      ],
+      "visibleHtmlBodyChecked": false,
+      "commercialLinksInHtml": [
+        "https://tehnet.ir/contact/",
+        "/services/network-support-tehran/",
+        "/services/server-virtualization/",
+        "/services/network-support-tehran/#support-handoff-sample",
+        "https://tehnet.ir/services/server-support-tehran/"
+      ]
+    }
+  ],
+  "inventory": {
+    "restPosts": 148,
+    "restPostsPrior11": 128,
+    "observedNewPosts": [
+      {
+        "id": 1145,
+        "slug": "patch-cord-length-rack",
+        "title": "انتخاب طول پچ‌کورد رک؛ مسیر واقعی بین پچ‌پنل و سوئیچ را چطور اندازه بگیریم؟",
+        "url": "https://tehnet.ir/patch-cord-length-rack/",
+        "modified": "2026-12-29T13:58:17",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1147,
+        "slug": "keystone-wall-depth",
+        "title": "کیستون توکار به قوطی کم‌عمق نمی‌خورد؛ پیش از خرید چه چیزی را اندازه بگیریم؟",
+        "url": "https://tehnet.ir/keystone-wall-depth/",
+        "modified": "2026-12-29T13:58:32",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1149,
+        "slug": "cable-pull-cut-plan",
+        "title": "از حلقهٔ کابل شبکه چند مسیر سالم درمی‌آید؟ نقشهٔ برش قبل از کابل‌کشی",
+        "url": "https://tehnet.ir/cable-pull-cut-plan/",
+        "modified": "2026-12-29T13:58:38",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1151,
+        "slug": "shielded-link-bom",
+        "title": "کابل شبکه شیلددار با کیستون معمولی؛ مشخصات مسیر کامل را چگونه بنویسیم؟",
+        "url": "https://tehnet.ir/shielded-link-bom/",
+        "modified": "2026-12-29T13:58:43",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1153,
+        "slug": "fiber-connector-colors",
+        "title": "تفاوت کانکتور فیبر APC و UPC؛ رنگ سبز و آبی برای سفارش کافی است؟",
+        "url": "https://tehnet.ir/fiber-connector-colors/",
+        "modified": "2026-12-29T13:58:48",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1155,
+        "slug": "fiber-strands-duplex-plan",
+        "title": "فیبر چهار کور برای چند ارتباط مناسب است؟ نقشهٔ تخصیص تار پیش از سفارش",
+        "url": "https://tehnet.ir/fiber-strands-duplex-plan/",
+        "modified": "2026-12-29T13:58:53",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1157,
+        "slug": "floor-cable-duct-crossing",
+        "title": "داکت کف برای میز وسط اتاق؛ مسیر جا‌به‌جایی صندلی را چطور تحویل بگیریم؟",
+        "url": "https://tehnet.ir/floor-cable-duct-crossing/",
+        "modified": "2026-12-29T13:59:28",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1159,
+        "slug": "cable-trunking-corner-parts",
+        "title": "متر طول ترانکینگ کافی نیست؛ شمارش زانویی، سه‌راهی و قاب پریز روی نقشه",
+        "url": "https://tehnet.ir/cable-trunking-corner-parts/",
+        "modified": "2026-12-29T13:59:32",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1161,
+        "slug": "wall-rack-hinge-access",
+        "title": "رک دیواری ثابت یا لولایی؛ پیش از سوراخ‌کاری درِ کدام طرف را باز کنیم؟",
+        "url": "https://tehnet.ir/wall-rack-hinge-access/",
+        "modified": "2026-12-29T13:59:36",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1163,
+        "slug": "rack-pdu-plug-collision",
+        "title": "انتخاب PDU رک؛ چرا دوشاخهٔ آداپتور سه خروجی را اشغال می‌کند؟",
+        "url": "https://tehnet.ir/rack-pdu-plug-collision/",
+        "modified": "2026-12-29T13:59:40",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1165,
+        "slug": "network-outlet-furniture-plan",
+        "title": "جانمایی پریز شبکه پشت مبلمان اداری؛ ارتفاع را از کجا اندازه بگیریم؟",
+        "url": "https://tehnet.ir/network-outlet-furniture-plan/",
+        "modified": "2026-12-29T14:01:29",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1167,
+        "slug": "fluke-permanent-link-channel-scope",
+        "title": "تست فلوک Channel یا Permanent Link؛ بعد از افزودن پچ‌کورد چه چیزی دوباره سنجیده شود؟",
+        "url": "https://tehnet.ir/fluke-permanent-link-channel-scope/",
+        "modified": "2026-12-29T14:01:33",
+        "inSitemap": true,
+        "sampleQA": {
+          "url": "https://tehnet.ir/fluke-permanent-link-channel-scope/",
+          "ordinaryHttp": 200,
+          "ordinaryFinal": "https://tehnet.ir/fluke-permanent-link-channel-scope/",
+          "canonical": [
+            "https://tehnet.ir/fluke-permanent-link-channel-scope/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "sitemap": true,
+          "h1": [
+            "تست فلوک Channel یا Permanent Link؛ بعد از افزودن پچ‌کورد چه چیزی دوباره سنجیده شود؟"
+          ],
+          "visibleHtmlBodyChecked": true,
+          "commercialLinksInHtml": [
+            "https://tehnet.ir/contact/"
+          ]
+        }
+      },
+      {
+        "id": 1169,
+        "slug": "managed-switch-config-retention",
+        "title": "چطور ماندگاری تنظیمات سوئیچ مدیریتی را پیش از خرید چند دستگاه آزمایش کنیم؟",
+        "url": "https://tehnet.ir/managed-switch-config-retention/",
+        "modified": "2026-12-29T14:01:37",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1171,
+        "slug": "poe-splitter-injector-pair",
+        "title": "تفاوت اسپلیتر و اینجکتور PoE؛ برای دستگاهی که ورودی برق جدا دارد کدام لازم است؟",
+        "url": "https://tehnet.ir/poe-splitter-injector-pair/",
+        "modified": "2026-12-29T14:01:44",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1173,
+        "slug": "sfp-combo-port-sharing",
+        "title": "پورت Combo سوئیچ به چه معناست و چرا با نصب SFP یک کابل از کار می‌افتد؟",
+        "url": "https://tehnet.ir/sfp-combo-port-sharing/",
+        "modified": "2026-12-29T14:01:48",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1175,
+        "slug": "virtual-server-host-inventory",
+        "title": "تعداد سرور مجازی شرکت را چگونه بشماریم وقتی ماشین خاموش و الگو هم در فهرست هست؟",
+        "url": "https://tehnet.ir/virtual-server-host-inventory/",
+        "modified": "2026-12-29T14:02:30",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1177,
+        "slug": "esxi-vmware-tools-guest-check",
+        "title": "VMware Tools در ماشین مجازی؛ چرا «روشن» بودن برای تحویل ویندوز کافی نیست؟",
+        "url": "https://tehnet.ir/esxi-vmware-tools-guest-check/",
+        "modified": "2026-12-29T14:02:35",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1179,
+        "slug": "vps-handover-boundaries",
+        "title": "سرور مجازی مدیریت‌شده یا عادی؛ برای یک خطای داخل نرم‌افزار به چه کسی زنگ بزنیم؟",
+        "url": "https://tehnet.ir/vps-handover-boundaries/",
+        "modified": "2026-12-29T14:02:41",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1181,
+        "slug": "backup-full-diff-chain",
+        "title": "تفاوت بکاپ کامل، افزایشی و تفاضلی؛ برای برگرداندن پنجشنبه به کدام نسخه‌ها نیاز داریم؟",
+        "url": "https://tehnet.ir/backup-full-diff-chain/",
+        "modified": "2026-12-29T14:02:47",
+        "inSitemap": true,
+        "sampleQA": null
+      },
+      {
+        "id": 1183,
+        "slug": "backup-missing-folder-scope",
+        "title": "پشتیبان‌گیری پوشهٔ تازهٔ شعبه؛ از کجا معلوم مسیر جدید وارد کار شبانه شده است؟",
+        "url": "https://tehnet.ir/backup-missing-folder-scope/",
+        "modified": "2026-12-29T14:02:52",
+        "inSitemap": true,
+        "sampleQA": null
+      }
+    ],
+    "sitemapPostsLater": 153,
+    "everyRestPostInLaterSitemap": true,
+    "additionalLaterSitemapUrls": [
+      "https://tehnet.ir/print-server-job-owner/",
+      "https://tehnet.ir/active-directory-ou-department/",
+      "https://tehnet.ir/domain-laptop-cached-signin/",
+      "https://tehnet.ir/file-server-path-length-migration/",
+      "https://tehnet.ir/printer-default-paper-size/"
+    ],
+    "restPages": 47,
+    "sitemapPages": 44,
+    "knownUtilityExclusions": [
+      "https://tehnet.ir/tn-account/",
+      "https://tehnet.ir/tn-checkout/",
+      "https://tehnet.ir/cart-2/"
+    ],
+    "sitemapLocations": [
+      "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "https://tehnet.ir/wp-sitemap-posts-page-1.xml"
+    ],
+    "note": "Early generic /post-sitemap.xml and /page-sitemap.xml returned 404; these are not the site's configured native WP sitemap. Active native sitemap returns 200. Later sitemap has five additional URLs, not counted as REST-confirmed.",
+    "notIndexEvidence": true
+  },
+  "reconciliation": [
+    {
+      "id": "TN09",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 355,
+      "restModifiedLocal": "2026-12-29T03:11:21",
+      "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+      "evidence": "مثال آموزشی: ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ اکسس‌پوینت در مجموع ۱۰ پورت دسترسی می‌خواهند؛ پس سوئیچ ۸ پورت حتی قبل از رزرو کافی نیست. پورت‌های Uplink یا مدیریت را تنها وقتی جدا حساب کنید که واقعاً یک پورت جدا مصرف می‌کنند. در صورت اشتراک مسیر تلفن و رایانه، دوباره‌شماری نکنید. تعداد آزاد، ظرفیت PoE و سرعت Uplink در گزینه ۱۶ پورت جدا ارزیابی شود.",
+      "publicQA": {
+        "url": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/managed-switch-8-vs-16-office/",
+        "canonical": [
+          "https://tehnet.ir/managed-switch-8-vs-16-office/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "سوئیچ مدیریتی ۸ پورت یا ۱۶ پورت برای یک دفتر در حال رشد؟"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/mikrotik-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN10",
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "postId": 356,
+      "restModifiedLocal": "2026-12-29T03:11:37",
+      "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "evidence": "بودجهٔ PoE یک جمع توان کل و یک سقف جداگانه برای هر پورت دارد. بررسی یکی جای دیگری را نمی‌گیرد.",
+      "publicQA": {
+        "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+        "canonical": [
+          "https://tehnet.ir/poe-budget-camera-phone-ap/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "ظرفیت PoE را برای دوربین، تلفن و AP چگونه حساب کنیم؟ نمونهٔ جدول مصرف"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN04",
+      "status": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "postId": 288,
+      "restModifiedLocal": "2026-12-29T02:53:37",
+      "url": "https://tehnet.ir/read-cable-certification-report/",
+      "evidence": "Permanent Link بر بخش ثابت کابل‌کشی تمرکز دارد و کابل‌های رابط کاربر در دو انتها را در همان دامنه قرار نمی‌دهد. در مقابل، آزمون Channel می‌تواند مجموعهٔ اتصال مورد استفاده همراه با پچ‌کوردها را بررسی کند. تعریف دقیق و آداپتور انتخاب‌شده باید با هدف و حد آزمون متناسب باشند. تعریف سازنده برای Permanent Link وضعیت شروعی این تفکیک است.",
+      "publicQA": {
+        "url": "https://tehnet.ir/read-cable-certification-report/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/read-cable-certification-report/",
+        "canonical": [
+          "https://tehnet.ir/read-cable-certification-report/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "چطور گزارش تست فلوک کابل شبکه را بخوانیم؟"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/network-tehran/",
+          "/services/network-support-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN19",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 402,
+      "restModifiedLocal": "2026-12-27T04:19:53",
+      "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+      "evidence": "سه وضعیت برای موارد باز: مانع بهره‌برداری / قابل قبول موقت با محدودیت مشخص / مستندسازی یا تکمیل. به هر مورد معیار پذیرش، مسئول، موعد توافقی و مدرک آزمون مجدد بدهید. اگر مورد حیاتی هنوز باز است، تحویل محدود و پذیرش نهایی را جدا ثبت کنید؛ عبارت «تحویل کامل بدون نقص» نباید برای نتیجه مشروط به کار رود.",
+      "publicQA": {
+        "url": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/network-acceptance-meeting-minutes/",
+        "canonical": [
+          "https://tehnet.ir/network-acceptance-meeting-minutes/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "نمونهٔ صورت‌جلسهٔ بررسی شبکه با مدیر دفتر"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/network-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN14",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 391,
+      "restModifiedLocal": "2026-12-29T02:13:57",
+      "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+      "evidence": "گام تفکیک: نرخ انتقال فایل SMB را با یک آزمون ظرفیت شبکه که مستقل از فایل‌خوانی و در بازه مجاز اجرا شده مقایسه کنید. حجم فایل غیرمحرمانه، مقصد، زمان، بار پردازنده و دیسک را ثبت کنید. اگر ظرفیت شبکه مناسب اما SMB کند است، تنظیمات و بار سرویس یا ذخیره‌سازی نیاز به بررسی جداگانه دارند؛ از نتیجه یک آزمایش علت قطعی اعلام نکنید و بر تولید بدون مجوز فشار وارد نکنید.",
+      "publicQA": {
+        "url": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/fileserver-network-vs-storage-performance/",
+        "canonical": [
+          "https://tehnet.ir/fileserver-network-vs-storage-performance/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "فایل‌سرور برای کاربر دفتر کند است. اندازه‌گیری شبکه در برابر سرعت ذخیره‌سازی"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/server-support-tehran/",
+          "/services/server-virtualization/",
+          "/services/network-support-tehran/#support-handoff-sample",
+          "/services/network-support-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN07",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 360,
+      "restModifiedLocal": "2026-12-29T03:11:45",
+      "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+      "evidence": "نمونه برآورد بار: روتر ۱۵ وات، سوئیچ با بار معمول PoE برابر ۵۰ وات و NAS برابر ۳۵ وات فرض شود؛ مجموع ۱۰۰ وات است. زمان کار را از منحنی مدل دقیق UPS در همین بار و در بار اوج بخوانید؛ تقسیم ظرفیت اسمی باتری بر وات، بازده و فرسودگی را به‌تنهایی پوشش نمی‌دهد. این اعداد فقط آموزشی‌اند. آزمون خاموشی مدیریت‌شده NAS باید در محیط مجاز و غیرمخرب انجام شود.",
+      "publicQA": {
+        "url": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
+        "canonical": [
+          "https://tehnet.ir/office-ups-router-switch-nas-runtime/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "UPS برای روتر، سوئیچ و NAS. تخمین زمان کار با بار اندازه‌گیری‌شده"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/services/server-support-tehran/",
+          "/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN20",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 363,
+      "restModifiedLocal": "2026-12-29T03:11:49",
+      "url": "https://tehnet.ir/small-office-monitoring-signals/",
+      "evidence": "معیار پذیرش هشدار: در آزمایشگاه یا هدف آزمایشی غیرمخرب و مصوب، سه زمان را ثبت کنید: مشاهده رخداد، رسیدن پیام به مسئول و تأیید بازگشت. برای هر سیگنال، حد هشدار توافقی، روش تأیید و مالک رسیدگی مشخص باشد. دسترسی ابزار پایش طبق اصل حداقل دسترسی باشد. سبز بودن داشبورد بدون آزمون مسیر هشدار و بازگشت، تحویل موفق را اثبات نمی‌کند.",
+      "publicQA": {
+        "url": "https://tehnet.ir/small-office-monitoring-signals/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/small-office-monitoring-signals/",
+        "canonical": [
+          "https://tehnet.ir/small-office-monitoring-signals/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "برای پایش شبکهٔ یک دفتر دوطبقه چه چیزهایی را اندازه بگیریم؟"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/services/network-monitoring/",
+          "https://tehnet.ir/contact/",
+          "/services/network-support-tehran/#support-handoff-sample"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN08",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 313,
+      "restModifiedLocal": "2026-12-29T03:09:55",
+      "url": "https://tehnet.ir/office-vlan-migration-runbook/",
+      "evidence": "کاربرگ قبل و بعد: برای هر گروه آزمایشی، همان چهار نتیجه را پیش و پس از تغییر کنار هم ثبت کنید: دریافت DHCP، دسترسی به سرویس مجاز، مسدود ماندن مقصد ممنوع و دسترسی مدیریت مجاز. وضعیت، زمان و مسئول تأیید را در هر ردیف بنویسید. اگر شاهد اولیه ندارید یا سرویس حیاتی/مدیریت از دست می‌رود، گسترش تغییر را متوقف و برنامه بازگشت مصوب را اجرا کنید. ابتدا محدوده کوچک غیرحیاتی و دارای مجوز را انتخاب کنید.",
+      "publicQA": {
+        "url": "https://tehnet.ir/office-vlan-migration-runbook/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/office-vlan-migration-runbook/",
+        "canonical": [
+          "https://tehnet.ir/office-vlan-migration-runbook/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "چطور دفتر را با کمترین توقف به VLAN منتقل کنیم؟"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/services/network-setup-tehran/",
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/mikrotik-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN11",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 342,
+      "restModifiedLocal": "2026-12-29T02:51:03",
+      "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+      "evidence": "تفسیر دو آزمون مستقل: اگر ظرفیت TCP داخلی با آزمون مجاز مناسب است ولی نتیجه اینترنت پایین است، قبل از مقصر دانستن سرویس‌دهنده، مقصد، زمان و بار هم‌زمان را بررسی کنید. اگر آزمون داخلی نیز نامناسب است، بررسی LAN، مسیر و ظرفیت دستگاه‌ها پیش از سفارش اینترنت سریع‌تر اولویت دارد. در برگه نتیجه، مبدأ، مقصد، مسیر، زمان و واحد را کنار هم ثبت کنید؛ یک تست سرعت به‌تنهایی معیار پذیرش نیست. برای آزمون کنترل‌شده داخلی، راهنمای اندازه‌گیری ظرفیت LAN با iPerf3 را ببینید.",
+      "publicQA": {
+        "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/office-link-capacity-three-tests/",
+        "canonical": [
+          "https://tehnet.ir/office-link-capacity-three-tests/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "ظرفیت واقعی لینک دفتر را با سه آزمون سرعت، تأخیر و ازدست‌رفتن بسته بسنجیم"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/mikrotik-tehran/",
+          "/services/network-support-tehran/#support-handoff-sample"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    },
+    {
+      "id": "TN15",
+      "status": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "postId": 330,
+      "restModifiedLocal": "2026-12-29T02:50:10",
+      "url": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+      "evidence": "اگر IP پاسخ دارد ولی نام داخلی نه: روی یک دستگاه مجاز، نام کامل سرویس، DNS تنظیم‌شده، پاسخ پرس‌وجو و VLAN کاربر را ثبت کنید. در محیط دامنه سازمانی، DNS سازگار با سرویس دامنه را از مسئول مجاز بررسی کنید. جایگزینی DNS همه کاربران با DNS عمومی ممکن است حل نام‌های داخلی و عملکرد دامنه را مختل کند؛ ابتدا شاهد خواندنی را بررسی کنید، نه تغییر عمومی تنظیمات. اگر نام کامل پاسخ می‌دهد ولی نام کوتاه نه، پسوند DNS دستگاه را بررسی کنید؛ راهنمای رسمی عیب‌یابی DNS ویندوز این دو آزمون را جدا می‌کند.",
+      "publicQA": {
+        "url": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+        "ordinaryHttp": 200,
+        "ordinaryFinal": "https://tehnet.ir/internal-dns-names-nas-vlan/",
+        "canonical": [
+          "https://tehnet.ir/internal-dns-names-nas-vlan/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "sitemap": true,
+        "h1": [
+          "DNS داخلی برای NAS و فایل‌سرور. طراحی نام و آزمون از دو VLAN"
+        ],
+        "visibleHtmlBodyChecked": true,
+        "commercialLinksInHtml": [
+          "https://tehnet.ir/contact/",
+          "https://tehnet.ir/services/mikrotik-tehran/"
+        ]
+      },
+      "noRepeat": true,
+      "nativeWriteThisCycle": false,
+      "exactPriorPublisherUnknown": true
+    }
+  ],
+  "supplementalOverlap": {
+    "TN04": "Both current #288 and fresh #1167 cover scope/patch-cord distinction; no duplicate update.",
+    "TN15": "Current #330 already contains planned exact diagnostic sequence; #952 provides domain SRV distinction, no duplicate article."
+  },
+  "sourceEvidence": [
+    {
+      "url": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
+      "finding": "Fixed permanent link excludes replaceable cords; supports existing distinction."
+    },
+    {
+      "url": "https://varianet.ir/blog/%D8%AA%D8%B3%D8%AA-%D9%81%D9%84%D9%88%DA%A9-%DA%86%DB%8C%D8%B3%D8%AA-%D8%B1%D8%A7%D9%87%D9%86%D9%85%D8%A7%DB%8C-%D8%AA%D8%B3%D8%AA-%DA%A9%D8%A7%D8%A8%D9%84-%D8%B4%D8%A8%DA%A9%D9%87/",
+      "finding": "Competitor also addresses Permanent Link versus Channel in project acceptance; existing two TehNet pages cover intent. Avoid another article."
+    }
+  ],
+  "gate": "Live additions/patches observed; publisher and shared reservation unverified. No new content or write until shared status/authorized access verified. No GSC requests. No cost.",
+  "counts": {
+    "newActionsThisCycle": 0,
+    "knownAgentDaily": 0,
+    "restNewPostsUnattributed": 20,
+    "additionalSitemapOnlyUnconfirmed": 5,
+    "previousPrimaryVerified": 8,
+    "previousSkipped": 2,
+    "remainingQueueReviewed": 10,
+    "observedEquivalentPublicBody": 8,
+    "alreadyCoveredNoReplay": 2,
+    "primaryPendingReplay": 0,
+    "reserve": 3
+  },
+  "limitations": "HTML body and sitemap QA on 10 priority URLs; no original before snapshot, exact authenticated write receipt, rendering or all downstream link HTTP checks. Not a complete QA of new articles. No growth/lead numbers."
+}
