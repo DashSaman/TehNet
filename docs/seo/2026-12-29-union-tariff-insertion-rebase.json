@@ -46,5 +46,34 @@
     "This is the tariff insertion alternative, independent of the two-link rebase file. Do not replay older full snapshots or automatically compose without fresh source and exact backup.",
     "Displayed union reference rates are not fixed total project prices; preserve minimums, unit, source and tax/insurance caveats.",
     "Stage first, test layout, RTL, light/dark both widths, form visible and untouched, and source/CTA links; scope-specific owner approval before any release."
-  ]
+  ],
+  "acceptance_negative_control": {
+    "observed": "2026-12-29 16:50 Tehran",
+    "source_pdf": {
+      "url": "https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf",
+      "sha256": "0d2e94ddf510841fb533e8ca686e61ed01a4595fcdb1fe023ad4b7eab5ee9868",
+      "pages": 17,
+      "pdf_page": 1,
+      "normal_condition_min_m": 915,
+      "verification": "Direct official HTTP 200 PDF text extraction, 915 m appears in the UTP, STP and Outdoor copper sections on physical PDF page 1. Existing #page=1 links are correct. Verify the source page image in final acceptance before any price changes."
+    },
+    "live_example": {
+      "url": "https://tehnet.ir/services/network-setup-tehran/",
+      "wp_id": 33,
+      "base_runs": 24,
+      "mean_m": 18,
+      "base_m": 432,
+      "base_below_minimum": true,
+      "excludes": [
+        "camera and Wi-Fi lines",
+        "service loops",
+        "installation wastage"
+      ],
+      "rendered_section_id": "didban-topic",
+      "source_ownership": "Example appears in public rendered injected section; absent from authenticated native WP33 content. Do not replay a raw WordPress content edit or assume that WP33 is the owner of the rendered snippet."
+    },
+    "expected": "No direct application of a 915 m minimum row to the 432 m base example. Measure the actual project and confirm eligibility; keep cable/materials, labor, rack arrangement, link testing and applicable additions separate. Preserve the existing quote routes and reference section.",
+    "existing_reference": "https://tehnet.ir/network-cabling-cost-scope-guide/#tn-official-rate-reference",
+    "status": "Offline acceptance criterion only; no staging, quote, production change or form submission."
+  }
 }
