@@ -22,10 +22,10 @@
   },
   "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
-    "NO_REPEAT_ALL_20_PRIMARY_ITEMS; REVIEW_RESERVES_AGAINST_NEW_LIVE_INVENTORY",
-    "CHECK_SHARED_QUEUE_OWNER_LOCK_AND_OFFICIAL_ACCESS_BEFORE_ANY_EDIT",
+    "NO_REPEAT_ALL_20_PRIMARY_ITEMS; SMB_RESERVE_SAME_INTENT_HOLD",
+    "AD_SYSTEM_STATE_AND_HYPERV_RESERVES_ONLY_IF_FRESH_SHARED_RESERVATION_AND_AUTHORIZED_FREE_CREDIT",
     "TN02_TN03_GSC_ONLY_IF_AUTHORIZED_ACCESS_AND_NATURAL_QUOTA_NO_REPEAT_IF_OTHER_ACTOR_RECEIPT",
-    "DO_NOT_COUNT_SITEMAP_ONLY_OR_UNATTRIBUTED_PUBLISHING_AS_AGENT_WORK"
+    "ACTUAL_LOCAL_PUBLICATION_RECEIPTS_SEPARATE_FROM_DIRECT_AGENT_ACTIVITY; DO_NOT_EQUATE_WITH_INDEX"
   ],
   "queue": [
     {
@@ -659,24 +659,43 @@
       "sourceSlug": "active-directory-system-state-backup-recovery-acceptance",
       "title": "پشتیبان System State اکتیو دایرکتوری؛ چک‌لیست تحویل بکاپ و بازیابی کنترل‌شده Domain Controller",
       "intent": "Domain controller recovery, not generic file server recovery or NAS procurement",
-      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
-      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+      "status": "NARROW_RESERVE_STILL_PENDING",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet.",
+      "review": {
+        "asOf": "2026-12-29 17:00 Asia/Tehran",
+        "reason": "927 general file backup and 1187 OU group structure do not cover DC System State/isolated restore acceptance; source-backed candidate, require draft exact QA, shared reservation and quota.",
+        "receipt": "664e93b601eccb242209a44bbe20d06ed067184b",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-forest-recovery-backing-up-system-state",
+          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-determine-how-to-recover"
+        ]
+      }
     },
     {
       "rank": 2,
       "sourceSlug": "hyperv-checkpoint-vs-backup-vm-restore-acceptance",
       "title": "Checkpoint در Hyper-V جای بکاپ ماشین مجازی است؟ کاربرگ تست بازگردانی سرور شرکت",
       "intent": "VM recovery plan and checkpoint limitations; not file backup/AD recovery",
-      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
-      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+      "status": "NARROW_RESERVE_STILL_PENDING",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet.",
+      "review": {
+        "asOf": "2026-12-29 17:00 Asia/Tehran",
+        "reason": "General file backup and virtualisation service are adjacent. Need isolated VM recovery verification distinct from routine snapshots; official source and exact compatibility checks, no production changes.",
+        "receipt": "664e93b601eccb242209a44bbe20d06ed067184b"
+      }
     },
     {
       "rank": 3,
       "sourceSlug": "windows-file-server-smb-ntfs-permissions-acceptance-matrix",
       "title": "تنظیم دسترسی پوشه‌های مشترک شرکت؛ جدول مجوز SMB و NTFS و تست پذیرش فایل‌سرور",
       "intent": "File access acceptance/roles, not NAS selection or backup",
-      "status": "RESERVE_ONLY_NOT_ADDITIONAL_TO_PRIMARY_20",
-      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet."
+      "status": "HOLD_STANDALONE_SAME_INTENT",
+      "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet.",
+      "review": {
+        "asOf": "2026-12-29 17:00 Asia/Tehran",
+        "reason": "951 live ordinary body already separates Share permissions versus NTFS, two-role office example and positive/negative access acceptance; no duplicate broad page. A genuinely new role matrix on existing owner only if proven.",
+        "receipt": "664e93b601eccb242209a44bbe20d06ed067184b"
+      }
     }
   ],
   "releaseGate": [
@@ -838,5 +857,27 @@
     "unreleasedPrimaryRequiringReplay": 0,
     "restPosts": 148,
     "extraSitemapOnlyUnconfirmed": 5
+  },
+  "currentCheck20261229_1700": {
+    "date": "2026-12-29 17:00 Asia/Tehran",
+    "receipt": "664e93b601eccb242209a44bbe20d06ed067184b",
+    "priorEightPrimaryVerified": 8,
+    "observedEquivalentPublicBody": 8,
+    "skippedAlreadyCovered": 4,
+    "unreleasedPrimaryRequiringReplay": 0,
+    "restPosts": 168,
+    "postsSitemap": 168,
+    "restPages": 47,
+    "pagesSitemap": 44,
+    "utilityPathsExcluded": 3,
+    "localProofMatchedPublicNewPosts": 40,
+    "incrementSince1400": 20,
+    "additionalSitemapOnlyUnconfirmed": 0,
+    "newCycleWrites": 0,
+    "previouslyAcceptedGscRequests": 8,
+    "acceptedIsNotIndexed": true,
+    "reserveHold": 1,
+    "reserveNarrowCandidatesPending": 2,
+    "reason": "Local shared publication ledger confirmed with proof flags, regular REST/sitemap match. Real shared write reservation must be established before new writes; no replay."
   }
 }
