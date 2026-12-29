@@ -52,7 +52,23 @@
       "proposed_html": "<p><strong>پیشنهاد چک پذیرش:</strong> قبل از مقایسه دو گزارش، نام آزمون، حدود رده و شناسه مسیر را کنار هم قرار دهید. آزمون Permanent Link معمولاً بخش ثابت کابل‌کشی را ارزیابی می‌کند، درحالی‌که Channel شامل اجزای مسیر کانال از جمله پچ‌کوردها طبق پیکربندی آزمون است؛ بنابراین نتیجه PASS آن‌ها را بدون تطبیق روش و حدود آزمون معادل نگیرید. برای هر لینک، شناسه دو سر، نوع آزمون، حد استاندارد انتخابی، نتیجه و فایل خروجی ابزار را در صورت‌جلسه تحویل بیاورید. مهلت اصلاح موارد FAIL و آزمون مجدد را هم مشخص کنید.</p>",
       "reference": "https://www.flukenetworks.com/blog/cabling-chronicles/whats-difference-between-channel-and-component-standards",
       "gate": "Authenticate exact raw before content, check whether distinction and example already present; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 288,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN05",
@@ -82,7 +98,23 @@
       "proposed_html": "<p>در نمونه فرضی، روتر ۱۵ وات، سوئیچ با وضعیت عادی PoE برابر ۵۰ وات و NAS برابر ۳۵ وات مصرف دارند؛ بار اولیه ۱۰۰ وات است. برای خرید UPS باید وضعیت شروع و اوج بار نیز ثبت شود. زمان کار باتری را از منحنی یا ابزار مدل دقیق سازنده در همین بار به‌دست آورید؛ تقسیم ساده ظرفیت اسمی باتری بر وات، بازده، فرسودگی و شرایط قطع را پوشش نمی‌دهد. برای NAS مشخص کنید خاموش‌شدن مدیریت‌شده چگونه به‌صورت غیرمخرب و با اجازه مسئول سرویس آزموده خواهد شد.</p>",
       "reference": "https://tehnet.ir/office-ups-router-switch-nas-runtime/",
       "gate": "Authenticate exact raw before content, ensure no duplicate example; no live power test; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 360,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN08",
@@ -92,7 +124,23 @@
       "proposed_html": "<p>برای هر بخش چهار شاهد پیش از تغییر آماده کنید: نمونه وضعیت DHCP، دسترسی به سرویس مجاز، عدم دسترسی به مقصد ممنوع و مسیر مدیریت مجاز. پس از تغییر دقیقاً همان چهار آزمون را تکرار کنید و تفاوت را ثبت کنید. اگر دسترسی مدیریتی یا سرویس حیاتی از بین رفت، به‌جای ادامه تغییرات، طبق برنامه بازگشت تأییدشده و پنجره مجاز عمل کنید. مهاجرت ابتدا روی محدوده کوچک و غیرحیاتی بررسی شود؛ این برنامه نباید روی شبکه تولید بدون مجوز اجرا گردد.</p>",
       "reference": "https://tehnet.ir/switch-management-vlan-cutover/",
       "gate": "Authenticate exact raw before content, no exact source yet; add only if rollback test matrix missing; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 313,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN09",
@@ -102,7 +150,23 @@
       "proposed_html": "<p>مثال آموزشی: ۶ رایانه، ۲ تلفن IP با پورت مستقل و ۲ AP به ۱۰ پورت دسترسی نیاز دارند؛ ۲ مسیر Uplink یا تجهیزات مدیریت را فقط در صورتی به حساب جدا اضافه کنید که واقعاً یک پورت جدا مصرف می‌کنند. حتی بدون حاشیه، سوئیچ ۸ پورت کافی نیست. در سوئیچ ۱۶ پورت هنوز باید پورت‌های رزرو، وضعیت PoE، سرعت Uplink و ظرفیت تجهیزات آینده را بررسی کنید. اگر تلفن و رایانه از یک مسیر مشترک استفاده می‌کنند، دوباره شماری نکنید.</p>",
       "reference": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
       "gate": "Authenticate exact raw before content, add if a distinct small-office port example missing; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 355,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN10",
@@ -112,7 +176,23 @@
       "proposed_html": "<p>بودجه کل PoE و حداکثر توان هر پورت دو محدودیت مستقل‌اند. مثال فرضی: چهار دوربین ۹ وات و دو اکسس‌پوینت ۲۲ وات در مجموع حدود ۸۰ وات بار برآوردی دارند. حتی اگر سوئیچ بودجه ۱۲۰ وات داشته باشد، هر پورت باید با استاندارد و توان دستگاه خود سازگار باشد؛ فعال شدن همه تجهیزات و بار اوج نیز در پذیرش کنترل شود. برآورد مصرف، مشخصات حداکثر دستگاه و مقادیر اندازه‌گیری‌شده را در جدول جدا نگه دارید.</p>",
       "reference": "https://tehnet.ir/active-passive-poe-compatibility/",
       "gate": "Authenticate exact raw before content, do not substitute active/passive standard; test real specs; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "SKIPPED_ALREADY_COVERED_NO_WRITE",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 356,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN11",
@@ -122,7 +202,23 @@
       "proposed_html": "<p>در گزارش ظرفیت لینک، برای هر آزمون مشخص کنید مبدأ و مقصد کدام‌اند، مسیر سیمی است یا وای‌فای، و آزمون در ساعت کاری یا پنجره مجاز انجام شده است. اگر iPerf3 داخلی خوب است ولی سرعت اینترنت کم، هنوز نتیجه درباره عامل اینترنت یا سرویس‌دهنده قطعی نیست؛ بار هم‌زمان، مقصد و زمان را کنترل کنید. اگر آزمون داخلی هم ضعیف است، قبل از سفارش اینترنت سریع‌تر، مسیر LAN و ظرفیت دستگاه‌ها بررسی شود. یک عدد سرعت‌سنج بدون اطلاعات مسیر را به‌عنوان معیار پذیرش نپذیرید.</p>",
       "reference": "https://tehnet.ir/iperf3-lan-speed-test/",
       "gate": "Authenticate exact raw before content, check for overlap with three test article; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 342,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN12",
@@ -152,7 +248,23 @@
       "proposed_html": "<p>برای تفکیک شبکه از ذخیره‌سازی در مثال آموزشی، ابتدا یک فایل آزمون غیرمحرمانه با حجم مشخص و کاربر مجاز انتخاب کنید؛ زمان عملیات از یک میز کار و سپس نقطه نزدیک به سرور ثبت شود. تست داخلی ظرفیت شبکه را مستقل از عمل فایل‌خوانی اجرا کنید و بار CPU/دیسک و زمان‌های آزمون را کنار نتیجه بخوانید. اگر تست شبکه خوب ولی عملیات SMB کند است، دلیل صرفاً ظرفیت لینک نیست. از تغییر تنظیمات فایل‌سرور یا فشار آزمایشی بر تولید بدون اعلام و اجازه مسئول اجتناب کنید.</p>",
       "reference": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
       "gate": "Authenticate exact raw before content, different from outage post; source check existing diagnostic sequence; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 391,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN15",
@@ -162,7 +274,23 @@
       "proposed_html": "<p>اگر نشانی IP یک سرویس پاسخ می‌دهد ولی نام داخلی آن حل نمی‌شود، در دستگاه نمونه نشانی DNS تنظیم‌شده، نام کامل سرویس، پاسخ DNS و VLAN کاربر را ثبت کنید. در محیط دامنه، ساختار DNS سازمان و سازگاری آن با سرویس دامنه را از مسئول مجاز بررسی کنید؛ جایگزین‌کردن DNS همه کاربران با DNS عمومی ممکن است نام‌های داخلی و عملکرد دامنه را مختل کند. ابتدا از آزمون خواندنی روی یک رایانه مجاز و شواهد پاسخ نام استفاده کنید، نه تغییر عمومی تنظیمات.</p>",
       "reference": "https://learn.microsoft.com/en-us/windows-server/networking/dns/troubleshoot/troubleshoot-dns-client",
       "gate": "Authenticate exact raw before content, verify exact source and no repetition; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 330,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN16",
@@ -202,7 +330,23 @@
       "proposed_html": "<p>در صورت‌جلسه، موارد باز را بر اساس اثر کسب‌وکار دسته‌بندی کنید: ایراد مانع بهره‌برداری، ایراد قابل قبول موقت با محدودیت مشخص و مورد مستندسازی/تکمیلی. برای هر ردیف، معیار پذیرش، مسئول اقدام، تاریخ توافقی و مدرک آزمون مجدد بنویسید. اگر ایراد حیاتی باز است، عبارت «تحویل کامل بدون نقص» به کار نبرید؛ تصمیم استفاده محدود و پذیرش نهایی باید جدا و با تأیید مسئولان پروژه باشد.</p>",
       "reference": "https://tehnet.ir/office-network-handoff-test-owners/",
       "gate": "Authenticate exact raw before content, confirm actual original acceptance content; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 402,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     },
     {
       "id": "TN20",
@@ -212,7 +356,23 @@
       "proposed_html": "<p>برای تحویل مانیتورینگ فقط سبز بودن داشبورد را قبول نکنید. یک رخداد آزمایشی کنترل‌شده و غیرمخرب تعریف کنید، مثلاً تغییر وضعیت هدف آزمایشی مجاز؛ زمان مشاهده، رسیدن پیام به مسئول و تأیید بازگشت ثبت شود. برای سیگنال‌های مهم نوع شاخص، زمان نمونه‌برداری، حد هشدار و مسئول رسیدگی مشخص باشد. دسترسی مانیتورینگ به تجهیزات طبق اصل حداقل دسترسی باشد؛ در محیط واقعی اطلاعات اتصال یا کلیدها در گزارش عمومی درج نشود.</p>",
       "reference": "https://tehnet.ir/when-monitoring-alert-becomes-incident/",
       "gate": "Authenticate exact raw before content, avoid alert threshold invented numbers or actual monitoring setting change; only insert as one minimal patch; keep body/metadata and rollback copy. Public source/target must be 200 self canonical/no noindex before publishing.",
-      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate"
+      "status": "offline_candidate_pending_exact_raw_anchor_and_no_duplicate_gate",
+      "currentDisposition": "OBSERVED_EQUIVALENT_PATCH_ALREADY_IN_BODY",
+      "ordinaryFollowup20261229_1400": {
+        "date": "2026-12-29 14:00 Asia/Tehran",
+        "postId": 363,
+        "ordinaryHttp": 200,
+        "canonicalSelf": true,
+        "indexable": true,
+        "bodyMarkerVerified": true,
+        "sitemap": true,
+        "referenceReview": "Owner's queued intent already covered, no repeat",
+        "actorUnknown": true,
+        "nativeWriteThisCycle": false,
+        "noRepeat": true,
+        "receipt": "seo/2026-12-29-1400-live-inventory-and-queue-dedup.json",
+        "commit": "9e39e872f3ad4a0db069d02630a5f09df0d74385"
+      }
     }
   ],
   "public_sitemap": {
@@ -416,7 +576,7 @@
   },
   "currentRelease20261229": {
     "asOf": "2026-12-29 11:00 Asia/Tehran",
-    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
+    "receipt": "9e39e872f3ad4a0db069d02630a5f09df0d74385",
     "verifiedPreviouslyPublishedPrimary": [
       {
         "id": "TN16",
@@ -459,11 +619,13 @@
         "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json"
       }
     ],
-    "skippedAlreadyCovered": [
-      "TN05",
-      "TN18"
-    ],
+    "skippedAlreadyCovered": 4,
     "remainingPrimary": 10,
-    "note": "The payload date/status remain historical Dec25 offline snapshot only. Use priority-release-queue as current release source. TN16 already published/verified; no repeat; TN02/TN03 public QA now completed. No new action counted this cycle."
+    "note": "The payload date/status remain historical Dec25 offline snapshot only. Use priority-release-queue as current release source. TN16 already published/verified; no repeat; TN02/TN03 public QA now completed. No new action counted this cycle.",
+    "date": "2026-12-29 14:00 Asia/Tehran",
+    "primaryPendingReplay": 0,
+    "priorEightPrimaryVerified": 8,
+    "observedEquivalentPublicBody": 8,
+    "reason": "All outstanding priority intents now already covered in public body; no new native write; preserve offline proposals for provenance, not replay."
   }
 }
