@@ -23,8 +23,8 @@
   "p0": "Normal public homepage/native REST/robots/advertised sitemap recovered and official WPWriter active; ordinary targets all 200. Stability monitoring and per-URL visible-text QA continue. No hosting or CDN/DNS/security changes by editorial run.",
   "nextAllowedBatch": [
     "NO_REPEAT_ALL_20_PRIMARY_ITEMS; SMB_RESERVE_SAME_INTENT_HOLD",
-    "AD_SYSTEM_STATE_AND_HYPERV_RESERVES_ONLY_IF_FRESH_SHARED_RESERVATION_AND_AUTHORIZED_FREE_CREDIT",
-    "TN02_TN03_GSC_ONLY_IF_AUTHORIZED_ACCESS_AND_NATURAL_QUOTA_NO_REPEAT_IF_OTHER_ACTOR_RECEIPT",
+    "AD_SYSTEM_STATE_AND_HYPERV_RESERVES_ONLY_IF_FRESH_SHARED_RESERVATION_AUTHORIZED_FREE_CREDIT_AND_NARROW_DEDUP",
+    "NO_NEW_INDEX_REQUEST_UNTIL_AUTHORIZED_CAPACITY_AND_NO_OTHER_RECEIPT",
     "ACTUAL_LOCAL_PUBLICATION_RECEIPTS_SEPARATE_FROM_DIRECT_AGENT_ACTIVITY; DO_NOT_EQUATE_WITH_INDEX"
   ],
   "queue": [
@@ -662,13 +662,9 @@
       "status": "NARROW_RESERVE_STILL_PENDING",
       "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet.",
       "review": {
-        "asOf": "2026-12-29 17:00 Asia/Tehran",
-        "reason": "927 general file backup and 1187 OU group structure do not cover DC System State/isolated restore acceptance; source-backed candidate, require draft exact QA, shared reservation and quota.",
-        "receipt": "664e93b601eccb242209a44bbe20d06ed067184b",
-        "sources": [
-          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-forest-recovery-backing-up-system-state",
-          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-determine-how-to-recover"
-        ]
+        "asOf": "2026-12-29 20:00 Asia/Tehran",
+        "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+        "reason": "New ordinary 1253 isolated name-collision restore and 1255 RPO/RTO already cover generic isolated restore and targets. Only distinct DC System State/AD-specific recovery acceptance from existing source draft remains potential; full current dedup and explicit new article capacity/reservation before release."
       }
     },
     {
@@ -679,9 +675,9 @@
       "status": "NARROW_RESERVE_STILL_PENDING",
       "gate": "Use if a primary candidate is blocked by actual overlap, unavailable service target, or better equivalent verified opportunity; count as substitution and stay within current free credits. No draft or publication yet.",
       "review": {
-        "asOf": "2026-12-29 17:00 Asia/Tehran",
-        "reason": "General file backup and virtualisation service are adjacent. Need isolated VM recovery verification distinct from routine snapshots; official source and exact compatibility checks, no production changes.",
-        "receipt": "664e93b601eccb242209a44bbe20d06ed067184b"
+        "asOf": "2026-12-29 20:00 Asia/Tehran",
+        "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+        "reason": "New 1245 Hyper-V switch types, 1253 isolated restore and 1255 recovery targets are adjacent but not exact checkpoint-vs-independent backup intent. Official Microsoft checkpoint source; no broad duplicate restore article. Only scoped VM checkpoint distinction subject to actual authorized new-post capacity and reservation."
       }
     },
     {
@@ -879,5 +875,28 @@
     "reserveHold": 1,
     "reserveNarrowCandidatesPending": 2,
     "reason": "Local shared publication ledger confirmed with proof flags, regular REST/sitemap match. Real shared write reservation must be established before new writes; no replay."
+  },
+  "currentCheck20261229_2000": {
+    "date": "2026-12-29 20:00 Asia/Tehran",
+    "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+    "priorEightPrimaryVerified": 8,
+    "observedEquivalentPublicBody": 8,
+    "skippedAlreadyCovered": 4,
+    "unreleasedPrimaryRequiringReplay": 0,
+    "restPosts": 208,
+    "postsSitemap": 208,
+    "restPages": 47,
+    "pagesSitemap": 44,
+    "utilityPathsExcluded": 3,
+    "localProofMatchedPublicNewPostsToday": 80,
+    "incrementSince1700": 40,
+    "newCycleWrites": 0,
+    "previouslyAcceptedGscRequests": 8,
+    "acceptedIsNotIndexed": true,
+    "reserveHold": 1,
+    "reserveNarrowCandidatesPending": 2,
+    "officialWPVibe": "inconclusive",
+    "officialWPWriter": "active; 0 new post credits",
+    "reason": "Local shared publication receipts 40 new since prior cycle, both sets match ordinary REST/sitemap; all 80 today distinct dates. No duplicate articles and no quota bypass. Existing services cover buyer intent. No direct writes."
   }
 }
