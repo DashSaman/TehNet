@@ -413,5 +413,57 @@
       }
     ],
     "note": "Original Dec25 502 status retained as historical evidence only. No queue item newly applied. Exact live-body/receipt checks for existing proposals before patch; do not overwrite fresh work. Five earlier Dec28 edits now verified public; this is not five new morning edits."
+  },
+  "currentRelease20261229": {
+    "asOf": "2026-12-29 11:00 Asia/Tehran",
+    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
+    "verifiedPreviouslyPublishedPrimary": [
+      {
+        "id": "TN16",
+        "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json"
+      },
+      {
+        "id": "TN01",
+        "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+        "receipt": "seo/2026-12-26-round2-public-qa-followup.json"
+      },
+      {
+        "id": "TN02",
+        "url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+        "receipt": "seo/2026-12-29-1100-sitemap-and-prior-publication-reconciliation.json"
+      },
+      {
+        "id": "TN03",
+        "url": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+        "receipt": "seo/2026-12-29-1100-sitemap-and-prior-publication-reconciliation.json"
+      },
+      {
+        "id": "TN17",
+        "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json"
+      },
+      {
+        "id": "TN13",
+        "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json"
+      },
+      {
+        "id": "TN06",
+        "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+        "receipt": "seo/2026-12-26-round2-public-qa-followup.json"
+      },
+      {
+        "id": "TN12",
+        "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json"
+      }
+    ],
+    "skippedAlreadyCovered": [
+      "TN05",
+      "TN18"
+    ],
+    "remainingPrimary": 10,
+    "note": "The payload date/status remain historical Dec25 offline snapshot only. Use priority-release-queue as current release source. TN16 already published/verified; no repeat; TN02/TN03 public QA now completed. No new action counted this cycle."
   }
 }
