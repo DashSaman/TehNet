@@ -38,6 +38,53 @@
     }
   ],
   "reconciliation20261229": {
+    "asOf": "2026-12-29 20:00 Asia/Tehran",
+    "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+    "status": "2_NARROW_RESERVES_PENDING;_1_SAME_INTENT_HOLD;_NO_RELEASE",
+    "reserves": [
+      {
+        "slug": "active-directory-system-state-backup-recovery-acceptance",
+        "status": "NARROW_RESERVE_STILL_PENDING",
+        "review": {
+          "asOf": "2026-12-29 20:00 Asia/Tehran",
+          "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+          "reason": "New ordinary 1253 isolated name-collision restore and 1255 RPO/RTO already cover generic isolated restore and targets. Only distinct DC System State/AD-specific recovery acceptance from existing source draft remains potential; full current dedup and explicit new article capacity/reservation before release."
+        }
+      },
+      {
+        "slug": "hyperv-checkpoint-vs-backup-vm-restore-acceptance",
+        "status": "NARROW_RESERVE_STILL_PENDING",
+        "review": {
+          "asOf": "2026-12-29 20:00 Asia/Tehran",
+          "receipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+          "reason": "New 1245 Hyper-V switch types, 1253 isolated restore and 1255 recovery targets are adjacent but not exact checkpoint-vs-independent backup intent. Official Microsoft checkpoint source; no broad duplicate restore article. Only scoped VM checkpoint distinction subject to actual authorized new-post capacity and reservation."
+        }
+      },
+      {
+        "slug": "windows-file-server-smb-ntfs-permissions-acceptance-matrix",
+        "status": "HOLD_STANDALONE_SAME_INTENT",
+        "review": {
+          "asOf": "2026-12-29 17:00 Asia/Tehran",
+          "reason": "951 live ordinary body already separates Share permissions versus NTFS, two-role office example and positive/negative access acceptance; no duplicate broad page. A genuinely new role matrix on existing owner only if proven.",
+          "receipt": "664e93b601eccb242209a44bbe20d06ed067184b"
+        }
+      }
+    ],
+    "preserveOriginalDraft": true
+  },
+  "previousReconciliation20261229": {
+    "asOf": "2026-12-29 11:00 Asia/Tehran",
+    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
+    "hold": [
+      {
+        "id": "supplement SMB",
+        "decision": "HOLD_NEW_ARTICLE; LIVE_951_HAS_SAME_ACCESS_INTENT; DISTINCT_ROLE_MATRIX_ONLY_IF_PROVEN",
+        "evidence": "951 covers separate read/create/edit failures, two-role office example, Share and NTFS, safe positive/negative checks. Existing source only if unique matrix verified."
+      }
+    ],
+    "note": "Live 951 has same access problem and role example. Hold new article; compare unique matrix only with authorized shared reservation. All reserve source drafts preserved."
+  },
+  "previousReconciliation20261229_1700": {
     "asOf": "2026-12-29 17:00 Asia/Tehran",
     "receipt": "664e93b601eccb242209a44bbe20d06ed067184b",
     "status": "2_NARROW_RESERVES_PENDING;_1_SAME_INTENT_HOLD;_NO_RELEASE",
@@ -63,17 +110,5 @@
       }
     ],
     "preserveOriginalDraft": true
-  },
-  "previousReconciliation20261229": {
-    "asOf": "2026-12-29 11:00 Asia/Tehran",
-    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
-    "hold": [
-      {
-        "id": "supplement SMB",
-        "decision": "HOLD_NEW_ARTICLE; LIVE_951_HAS_SAME_ACCESS_INTENT; DISTINCT_ROLE_MATRIX_ONLY_IF_PROVEN",
-        "evidence": "951 covers separate read/create/edit failures, two-role office example, Share and NTFS, safe positive/negative checks. Existing source only if unique matrix verified."
-      }
-    ],
-    "note": "Live 951 has same access problem and role example. Hold new article; compare unique matrix only with authorized shared reservation. All reserve source drafts preserved."
   }
 }
