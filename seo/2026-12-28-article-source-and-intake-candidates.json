@@ -1,0 +1,154 @@
+{
+  "schema": "tehnet-content-delta-v1",
+  "date": "2026-12-28",
+  "status": "OFFLINE_VALIDATED_NOT_DEPLOYED",
+  "scope": "six independent public content recipes; no production write, index requests, or submissions",
+  "gates": [
+    "Coordinate Didban and reread current raw before any staging change; fail if source changed, match not unique, or destination already present.",
+    "Capture complete actual source and verified restore, not only WordPress revision.",
+    "Test mobile and desktop, both themes, exact anchor and expected destination; no production form submits.",
+    "Obtain scope-specific approval before release; no merge or deployment."
+  ],
+  "changes": [
+    {
+      "wp_id": 955,
+      "public_url": "https://tehnet.ir/zabbix-prtg-branch-alert-pilot/",
+      "source": "authenticated WPWriter raw, publish",
+      "observed_chars": 4052,
+      "after_chars": 4116,
+      "old": "بخش Ping Sensor در راهنمای PRTG و",
+      "replacement": "<a href=\"https://www.paessler.com/manuals/prtg/ping_sensor\">بخش Ping Sensor در راهنمای PRTG</a> و",
+      "source_reference": "https://www.paessler.com/manuals/prtg/ping_sensor",
+      "rationale": "Connect the already named PRTG official source; existing official Zabbix link, visible text and contact route unchanged.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "otherPeerContent": true
+      },
+      "rebased_at": "2026-12-28 23:05 Tehran"
+    },
+    {
+      "wp_id": 927,
+      "public_url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+      "source": "authenticated WPWriter raw, publish, after peer update at 22:23 local",
+      "observed_chars": 11726,
+      "after_chars": 11959,
+      "old": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید.</p>",
+      "replacement": " فایل واقعی مشتریان، رمز و کلید را در فرم عمومی نفرستید. اگر برای بکاپ فایل‌سرور و آزمون بازیابی پیشنهاد می‌خواهید، در <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست بررسی بکاپ و بازیابی</a> حجم تقریبی داده و زمان توقف قابل‌قبول را بنویسید.</p>",
+      "rationale": "Rebased after peer added delayed-discovery recovery-point example and RAID/security links; preserves prior server-support, DNS, recovery guidance, Veeam example and sources. Only direct backup-scoping inquiry link added.",
+      "source_reference": "https://helpcenter.veeam.com/docs/vbr/userguide/guest_restore_save_vm.html",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "serverPeer": true,
+        "newRecoveryPoint": true,
+        "securityLink": true,
+        "veeam": true
+      },
+      "rebased_at": "2026-12-29 02:31 Tehran"
+    },
+    {
+      "wp_id": 985,
+      "public_url": "https://tehnet.ir/services/server-support-tehran/",
+      "source": "authenticated WPWriter raw, publish at 22:20:43 local",
+      "observed_chars": 6877,
+      "after_chars": 6954,
+      "old": "هنگام <a href=\"https://tehnet.ir/contact/\">تماس با تهران‌نت</a> ساعت مناسب هماهنگی و نام فرد مسئول را هم اعلام کنید.",
+      "replacement": "هنگام <a href=\"https://tehnet.ir/services/?tn_service_context=support-contract#service-request\">ثبت درخواست برآورد قرارداد پشتیبانی سرور</a> ساعت مناسب هماهنگی و نام فرد مسئول را هم اعلام کنید.",
+      "rationale": "The new commercial page currently sends both links to generic contact (phone and extra click). Keep first contact path for general or urgent needs; only the final monthly proposal paragraph directly opens the verified support-contract service form. Read-only browser verified selected topic; no test submission.",
+      "destination_verified": "support-contract, برآورد قرارداد پشتیبانی ماهانه شبکه",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "otherPeerContent": true
+      },
+      "rebased_at": "2026-12-28 23:05 Tehran"
+    },
+    {
+      "wp_id": 1026,
+      "public_url": "https://tehnet.ir/onsite-network-support-staffing-tehran/",
+      "source": "authenticated WPWriter raw, publish",
+      "observed_chars": 4017,
+      "after_chars": 4250,
+      "old": "اگر حضور ثابت می‌خواهید، ابتدا امکان تأمین آن در ساعت و محدوده مدنظر را به‌صورت مکتوب جویا شوید.</p>",
+      "replacement": "اگر حضور ثابت می‌خواهید، ابتدا امکان تأمین آن در ساعت و محدوده مدنظر را به‌صورت مکتوب جویا شوید. برای مقایسه هزینه حضور مقیم با بازدیدهای دوره‌ای، <a href=\"https://tehnet.ir/services/?tn_service_context=support-contract#service-request\">استعلام قرارداد پشتیبانی ماهانه شبکه</a> را همراه تعداد کاربران و ساعات موردنیاز تکمیل کنید.</p>",
+      "rationale": "Keep existing service page link, add separate direct monthly estimate path for buyer comparing staffing models. No promise of resident availability, prices or SLA.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "existingCommercialPagePreserved": true,
+        "noPromise": true
+      }
+    },
+    {
+      "wp_id": 1036,
+      "public_url": "https://tehnet.ir/office-server-room-handover-inspection/",
+      "source": "authenticated WPWriter raw, publish 2026-12-28 23:30:55 Tehran",
+      "observed_chars": 4167,
+      "after_chars": 4336,
+      "old": "برای <a href=\"https://tehnet.ir/network-site-survey-deliverables/\">درخواست بازدید شبکه</a> هم مشخص کنید گزارش موجودی می‌خواهید یا تحویل اصلاحات.",
+      "replacement": "در <a href=\"https://tehnet.ir/network-site-survey-deliverables/\">راهنمای خروجی بازدید شبکه</a> تفاوت گزارش موجودی و تحویل اصلاحات را بررسی کنید؛ سپس در <a href=\"https://tehnet.ir/services/?tn_service_context=general-network#service-request\">درخواست بررسی حضوری شبکه در تهران</a> مشخص کنید کدام خروجی را می‌خواهید.",
+      "rationale": "Retain educational guide with accurate anchor, add actual visit inquiry destination for readers requesting on-site assessment in Tehran. No change to existing server support link, commitments or forms.",
+      "destination_verified": "Public service hub explicitly lists on-site assessment under general-network; actual rendered selected topic انتخاب مسیر مناسب برای نیاز شبکه; no submission.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "guidePreserved": true,
+        "servicePreserved": true,
+        "privacyAndOtherContent": true
+      }
+    },
+    {
+      "wp_id": 31,
+      "public_url": "https://tehnet.ir/services/network-support-tehran/",
+      "source": "Authenticated WPWriter raw re-read 2026-12-30 00:01 Tehran, after peer modification at 2026-12-29 23:34:16 Tehran. Do not restore an outdated full snapshot, and do not replay without current ledger/staging approval.",
+      "observed_chars": 26153,
+      "after_chars": 26170,
+      "old": "<a href=\"/services/?tn_service_context=network-support#service-request\">فرم درخواست پشتیبانی شبکه</a>",
+      "replacement": "<a href=\"/services/?tn_service_context=support-contract#service-request\">فرم استعلام هزینه قرارداد پشتیبانی ماهانه</a>",
+      "rationale": "In the paragraph comparing monthly support offers, route estimate to the actual contract-scoping intake rather than the fault form. Preserve all remaining fault links, tariff language, peer evidence and shortcode. This is an independent link and label delta, not a full-page restore.",
+      "destination_verified": "Earlier actual browser confirmed support-contract selects برآورد قرارداد پشتیبانی ماهانه شبکه, no submission; recheck in approved staging.",
+      "offline_checks": {
+        "oldUnique": true,
+        "newAbsent": true,
+        "newUnique": true,
+        "exactInverse": true,
+        "blocks": true,
+        "headings": true,
+        "links": true,
+        "faultRoutePreserved": true,
+        "supportRouteIncrement": true,
+        "peerMarker": true,
+        "shortcode": true
+      },
+      "rebased_at": "2026-12-30 00:01 Asia/Tehran",
+      "peer_reconciliation": "New tenant/building modem-responsibility section is present and must remain intact; active shortcode unchanged and its separate preset behavior is out of this link-only scope. Current shared ledger unreadable, hold publication."
+    }
+  ],
+  "rollback": "exactly inverse the changed unique fragment only after fresh source/drift verification; retain complete recoverable snapshot prior to any staging/release."
+}
