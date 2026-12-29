@@ -1,0 +1,745 @@
+{
+  "date": "2026-12-29 11:00 Asia/Tehran cycle",
+  "scope": "Nonconfidential read-only QA and reconcile older TehNet queue; no live changes",
+  "priorMorning": "411dfefc175a5f3141f33dac473ed4e913d29a75",
+  "gate": {
+    "html": [
+      {
+        "type": "HTML",
+        "url": "https://tehnet.ir/",
+        "status": 200,
+        "final": "https://tehnet.ir/",
+        "canonical": [
+          "https://tehnet.ir/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "title": "خدمات شبکه | راه‌اندازی شبکه و پشتیبانی شبکه – تهران نتورک | TehNet گرافیک مفهومی سرور، شبکه و ارتباطات",
+        "headings": [
+          [
+            "h1",
+            "خدمات شبکه در تهران؛ از راه‌اندازی تا پشتیبانی"
+          ],
+          [
+            "h2",
+            "هر چیزی که شبکهٔ شما لازم دارد"
+          ],
+          [
+            "h3",
+            "آموزش"
+          ],
+          [
+            "h3",
+            "لاب"
+          ],
+          [
+            "h3",
+            "خدمات"
+          ],
+          [
+            "h3",
+            "فروشگاه"
+          ],
+          [
+            "h2",
+            "خدمات شبکه برای کسب‌وکارها"
+          ],
+          [
+            "h3",
+            "طراحی و اجرای شبکهٔ سازمانی"
+          ],
+          [
+            "h3",
+            "راه‌اندازی و پیکربندی MikroTik"
+          ],
+          [
+            "h3",
+            "عیب‌یابی و پشتیبانی شبکه"
+          ],
+          [
+            "h3",
+            "پشتیبانی ریموت سراسر ایران"
+          ],
+          [
+            "h2",
+            "مسیر همکاری، شفاف و مرحله‌ای"
+          ],
+          [
+            "h3",
+            "مشاوره اولیه"
+          ],
+          [
+            "h3",
+            "طراحی و پیش‌فاکتور"
+          ],
+          [
+            "h3",
+            "اجرا و تحویل"
+          ],
+          [
+            "h3",
+            "پذیرش و پیگیری"
+          ],
+          [
+            "h2",
+            "امیررضا گل‌آور"
+          ],
+          [
+            "h2",
+            "برای زیرساخت شبکهٔ سازمان‌تان مشاوره بگیرید"
+          ],
+          [
+            "h2",
+            "برای شبکهٔ کسب‌وکارتان از همین‌جا شروع کنید"
+          ],
+          [
+            "h3",
+            "دسترسی سریع"
+          ],
+          [
+            "h3",
+            "تماس با ما"
+          ],
+          [
+            "h3",
+            "همراه ما باشید"
+          ]
+        ],
+        "linkcount": 37,
+        "bytes": 78233
+      },
+      {
+        "type": "HTML",
+        "url": "https://tehnet.ir/services/network-support-tehran/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-support-tehran/",
+        "canonical": [
+          "https://tehnet.ir/services/network-support-tehran/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "title": "پشتیبانی شبکه شرکت‌ها در تهران | قرارداد ماهانه و رفع خرابی",
+        "headings": [
+          [
+            "h1",
+            "پشتیبانی شبکه تهران"
+          ],
+          [
+            "h2",
+            "برای پشتیبانی ماهانه شبکه چه اطلاعاتی بدهیم؟"
+          ],
+          [
+            "h2",
+            "پشتیبانی حضوری شبکه در تهران؛ وقتی فقط یک طبقه از کار افتاده"
+          ],
+          [
+            "h2",
+            "این خدمت برای چه مسئله‌ای مناسب است؟"
+          ],
+          [
+            "h2",
+            "پشتیبانی حضوری تهران یا ریموت سراسر ایران؟"
+          ],
+          [
+            "h2",
+            "برای درخواست اولیه چه بنویسم؟"
+          ],
+          [
+            "h2",
+            "نمونهٔ شرح درخواست بدون اطلاعات حساس"
+          ],
+          [
+            "h2",
+            "از بررسی تا اقدام اصلاحی چه چیزهایی روشن می‌شود؟"
+          ],
+          [
+            "h2",
+            "گزارش تحویل و تأیید نتیجه"
+          ],
+          [
+            "h3",
+            "نمونهٔ گزارش تحویل پشتیبانی شبکه"
+          ],
+          [
+            "h2",
+            "واحد IT ندارید؟ رفع خرابی موردی یا قرارداد پشتیبانی شبکه؟"
+          ],
+          [
+            "h2",
+            "برای برآورد اولیه چه اطلاعاتی بفرستیم؟"
+          ],
+          [
+            "h2",
+            "هزینه و قرارداد پشتیبانی چگونه مشخص می‌شود؟"
+          ],
+          [
+            "h3",
+            "هزینه ماهانه پشتیبانی شبکه را با سه بازدید چطور حساب کنیم؟"
+          ],
+          [
+            "h3",
+            "برای دو شعبه، دو پیشنهاد پشتیبانی را چگونه مقایسه کنیم؟"
+          ],
+          [
+            "h2",
+            "منابع مرتبط و گام بعد"
+          ],
+          [
+            "h2",
+            "پشتیبانی همراه با مانیتورینگ: از هشدار تا مسئول پاسخ"
+          ],
+          [
+            "h3",
+            "نمونهٔ پذیرش: قطع لینک شعبه را چگونه تحویل بگیریم؟"
+          ],
+          [
+            "h3",
+            "همکاری موردی یا مستمر؛ چه چیزی در پیشنهاد روشن شود؟"
+          ],
+          [
+            "h3",
+            "آیا دریافت هشدار یعنی مشکل رفع شده است؟"
+          ],
+          [
+            "h2",
+            "بررسی شبکه و ذخیرهٔ تصویر دوربین"
+          ],
+          [
+            "h3",
+            "یادداشت‌های کوتاه مرتبط"
+          ],
+          [
+            "h2",
+            "نمونهٔ گزارش قطعی برای ارزیابی پشتیبانی شبکه تهران"
+          ],
+          [
+            "h2",
+            "پشتیبانی موردی یا قرارداد ماهانه؟"
+          ],
+          [
+            "h2",
+            "مطالب مرتبط با این خدمت"
+          ]
+        ],
+        "linkcount": 71,
+        "bytes": 95463
+      },
+      {
+        "type": "HTML",
+        "url": "https://tehnet.ir/services/network-setup-tehran/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-setup-tehran/",
+        "canonical": [
+          "https://tehnet.ir/services/network-setup-tehran/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "title": "راه‌اندازی شبکه شرکت در تهران | برآورد هزینه کابل‌کشی و نصب",
+        "headings": [
+          [
+            "h1",
+            "راه‌اندازی شبکه شرکت در تهران"
+          ],
+          [
+            "h2",
+            "هزینه کابل‌کشی شبکه شرکت در تهران چطور برآورد می‌شود؟"
+          ],
+          [
+            "h2",
+            "چه زمانی راه‌اندازی شبکه می‌خواهید، چه زمانی پشتیبانی؟"
+          ],
+          [
+            "h2",
+            "برای بررسی اولیه چه اطلاعاتی آماده کنیم؟"
+          ],
+          [
+            "h2",
+            "پیش از خرید، طرح و مرز مسئولیت را مشخص کنیم"
+          ],
+          [
+            "h2",
+            "نمونهٔ فرضی: دفتر کوچک با شبکهٔ مهمان"
+          ],
+          [
+            "h2",
+            "تغییر مرحله‌ای، زمان توقف و راه بازگشت"
+          ],
+          [
+            "h2",
+            "معیار تحویل را پیش از اجرا بنویسیم"
+          ],
+          [
+            "h2",
+            "چه مدارکی در تحویل پروژه تعیین شوند؟"
+          ],
+          [
+            "h2",
+            "محدوده، تجهیزات و برآورد هزینه"
+          ],
+          [
+            "h2",
+            "شروع درخواست پروژهٔ راه‌اندازی شبکه"
+          ],
+          [
+            "h2",
+            "برای Wi-Fi سازمانی، متراژ را به نیاز قابل آزمون تبدیل کنیم"
+          ],
+          [
+            "h3",
+            "شرح پروژهٔ اولیه چه داشته باشد؟"
+          ],
+          [
+            "h3",
+            "نمونهٔ فرضی: اتاق جلسه و شبکهٔ مهمان"
+          ],
+          [
+            "h3",
+            "آیا تست سرعت کنار مودم برای تحویل کافی است؟"
+          ],
+          [
+            "h2",
+            "سرور و مجازی‌سازی؛ از نیاز کاری تا آزمون بازیابی"
+          ],
+          [
+            "h3",
+            "برای یک برآورد قابل بررسی چه اطلاعاتی لازم است؟"
+          ],
+          [
+            "h3",
+            "در پیشنهاد و تحویل چه چیزی روشن می‌شود؟"
+          ],
+          [
+            "h2",
+            "ارتباط شعب؛ دسترسی به سرویس مجاز با مسیر و مسئولیت روشن"
+          ],
+          [
+            "h3",
+            "ورودی امن برای بررسی ارتباط شعب"
+          ],
+          [
+            "h3",
+            "تحویل را با کارکرد برنامه و مسیر برگشت بسنجیم"
+          ],
+          [
+            "h2",
+            "انتخاب پیوند بین دفترها و آماده کردن اینترنت پشتیبان"
+          ],
+          [
+            "h2",
+            "انتخاب دسترسی بی‌سیم و جای دستگاه‌ها"
+          ],
+          [
+            "h3",
+            "یادداشت‌های کوتاه مرتبط"
+          ],
+          [
+            "h2",
+            "مطالب مرتبط با این خدمت"
+          ]
+        ],
+        "linkcount": 87,
+        "bytes": 92925
+      }
+    ],
+    "inventory": {
+      "posts": {
+        "restCount": 128,
+        "sitemapPageUrls": 128,
+        "sitemapMediaLocs": 0,
+        "restMissingFromSitemap": [],
+        "sitemapMissingFromRest": [],
+        "restModifiedSinceMorning": [],
+        "coverageNotIndexing": true
+      },
+      "pages": {
+        "restCount": 47,
+        "sitemapPageUrls": 44,
+        "sitemapMediaLocs": 0,
+        "restMissingFromSitemap": [
+          {
+            "id": 110,
+            "url": "https://tehnet.ir/tn-account/",
+            "title": "حساب کاربری"
+          },
+          {
+            "id": 109,
+            "url": "https://tehnet.ir/tn-checkout/",
+            "title": "تسویه حساب"
+          },
+          {
+            "id": 107,
+            "url": "https://tehnet.ir/cart-2/",
+            "title": "سبد خرید"
+          }
+        ],
+        "sitemapMissingFromRest": [],
+        "restModifiedSinceMorning": [],
+        "coverageNotIndexing": true
+      }
+    },
+    "robots": [
+      {
+        "url": "https://tehnet.ir/robots.txt",
+        "status": 200,
+        "final": "https://tehnet.ir/robots.txt",
+        "contenttype": "text/plain; charset=utf-8",
+        "sha256": "ee8aee97570b3ffd31e35d552cc6ccd7192986f1777d1cd64b36f7ce329e9d10",
+        "rules": [
+          "User-agent: *",
+          "Disallow: /wp-content/uploads/wc-logs/",
+          "Disallow: /wp-content/uploads/woocommerce_transient_files/",
+          "Disallow: /wp-content/uploads/woocommerce_uploads/",
+          "Disallow: /*?add-to-cart=",
+          "Disallow: /*?*add-to-cart=",
+          "Disallow: /wp-admin/",
+          "Allow: /wp-admin/admin-ajax.php",
+          "Sitemap: https://tehnet.ir/wp-sitemap.xml"
+        ]
+      }
+    ],
+    "officialWPWriter": "Active, new-post allowance 0. Existing small patch free but shared owner/locks not confirmed; no write."
+  },
+  "sitemapExceptionClassification": {
+    "items": [
+      {
+        "id": 110,
+        "kind": "commerce",
+        "url": "https://tehnet.ir/tn-account/",
+        "status": 200,
+        "final": "https://tehnet.ir/tn-account/",
+        "canonical": [
+          "https://tehnet.ir/tn-account/"
+        ],
+        "robots": [
+          "max-image-preview:large, noindex, follow"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "tables": 0,
+        "formcount": 2,
+        "inSitemap": false,
+        "assessment": "Account noindex,follow: does not belong in indexable sitemap"
+      },
+      {
+        "id": 107,
+        "kind": "commerce",
+        "url": "https://tehnet.ir/cart-2/",
+        "status": 200,
+        "final": "https://tehnet.ir/shop/#tn-rfq-list",
+        "canonical": [
+          "https://tehnet.ir/shop/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "tables": 0,
+        "formcount": 8,
+        "inSitemap": false,
+        "assessment": "Public ordinary route resolves to shop/#tn-rfq-list canonical shop, do not add commerce alias to sitemap"
+      },
+      {
+        "id": 109,
+        "kind": "commerce",
+        "url": "https://tehnet.ir/tn-checkout/",
+        "status": 200,
+        "final": "https://tehnet.ir/shop/#tn-rfq-list",
+        "canonical": [
+          "https://tehnet.ir/shop/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "tables": 0,
+        "formcount": 8,
+        "inSitemap": false,
+        "assessment": "Public ordinary route resolves to shop/#tn-rfq-list canonical shop, do not add commerce alias to sitemap"
+      }
+    ],
+    "conclusion": "REST 47 pages vs 44 sitemap explained by 3 intended utility/commerce paths. No evidence of omission of a commercial/editorial canonical page in native page/post comparison. Preserve exclusion; no form, account or shop changes."
+  },
+  "priorRound4": {
+    "originalReceipt": "seo/2026-12-26-round4-publication-receipt.json",
+    "originalCommit": "d7d73d26303b882740604af9ec907e753ea388ed",
+    "items": [
+      {
+        "id": 927,
+        "kind": "oldpub",
+        "url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+        "status": 200,
+        "final": "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+        "canonical": [
+          "https://tehnet.ir/business-file-server-backup-restore-acceptance/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "tables": 2,
+        "formcount": 0,
+        "headings": [
+          {
+            "hash": 2158299518,
+            "present": true
+          },
+          {
+            "hash": 104461814,
+            "present": true
+          },
+          {
+            "hash": 1519079508,
+            "present": true
+          },
+          {
+            "hash": 204861730,
+            "present": true
+          },
+          {
+            "hash": 3827226659,
+            "present": true
+          },
+          {
+            "hash": 1982323438,
+            "present": true
+          },
+          {
+            "hash": 1508499128,
+            "present": true
+          }
+        ],
+        "links": [
+          {
+            "url": "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/file-transfer-time-calculation/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/raid-capacity-calculation/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/services/server-virtualization/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/services/network-support-tehran/",
+            "present": true
+          },
+          {
+            "url": "https://www.cisa.gov/sites/default/files/publications/CISA_MS-ISAC_Ransomware%20Guide_S508C.pdf",
+            "present": true
+          }
+        ],
+        "sitemap": true,
+        "allInternalTargetsInSitemap": true,
+        "state": "PRIOR_PUBLISHED_NOW_HTTP_AND_SITEMAP_QA_PASS"
+      },
+      {
+        "id": 928,
+        "kind": "oldpub",
+        "url": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+        "status": 200,
+        "final": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/",
+        "canonical": [
+          "https://tehnet.ir/business-mikrotik-router-purchase-sizing/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "tables": 2,
+        "formcount": 0,
+        "headings": [
+          {
+            "hash": 925285222,
+            "present": true
+          },
+          {
+            "hash": 3161888672,
+            "present": true
+          },
+          {
+            "hash": 1385425966,
+            "present": true
+          },
+          {
+            "hash": 3995956967,
+            "present": true
+          },
+          {
+            "hash": 4135063190,
+            "present": true
+          },
+          {
+            "hash": 717889992,
+            "present": true
+          },
+          {
+            "hash": 443583021,
+            "present": true
+          }
+        ],
+        "links": [
+          {
+            "url": "https://tehnet.ir/wired-router-vs-integrated-office-wifi/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/twenty-seat-office-switch-sizing/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/interbranch-link-decision/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/office-spare-router-acceptance/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/services/network-setup-tehran/",
+            "present": true
+          },
+          {
+            "url": "https://tehnet.ir/services/network-support-tehran/",
+            "present": true
+          },
+          {
+            "url": "https://mikrotik.com/product/hex_s_2025",
+            "present": true
+          },
+          {
+            "url": "https://mikrotik.com/product/rbm33g",
+            "present": true
+          }
+        ],
+        "sitemap": true,
+        "allInternalTargetsInSitemap": true,
+        "state": "PRIOR_PUBLISHED_NOW_HTTP_AND_SITEMAP_QA_PASS"
+      }
+    ],
+    "note": "Both already published on Dec26, native exact readback in prior receipt. Today ordinary HTTP200, all 7 expected headings each, 2 tables, links and sitemap inclusion now verified. All internal destination URLs appear in sitemap, not separately fetched. No visual or live form test. No new GSC request."
+  },
+  "queueResync": {
+    "verifiedEarlierSix": [
+      {
+        "id": "TN16",
+        "url": "https://tehnet.ir/remote-network-support-vs-onsite/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      },
+      {
+        "id": "TN01",
+        "url": "https://tehnet.ir/business-fiber-interbuilding-link-acceptance/",
+        "receipt": "seo/2026-12-26-round2-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      },
+      {
+        "id": "TN17",
+        "url": "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      },
+      {
+        "id": "TN13",
+        "url": "https://tehnet.ir/network-takeover-previous-contractor/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      },
+      {
+        "id": "TN06",
+        "url": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+        "receipt": "seo/2026-12-26-round2-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      },
+      {
+        "id": "TN12",
+        "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+        "receipt": "seo/2026-12-26-priority-4-public-qa-followup.json",
+        "indexRequestPreviouslyAccepted": true
+      }
+    ],
+    "twoNowQA": [
+      {
+        "id": "TN02",
+        "url": "https://tehnet.ir/business-file-server-backup-restore-acceptance/"
+      },
+      {
+        "id": "TN03",
+        "url": "https://tehnet.ir/business-mikrotik-router-purchase-sizing/"
+      }
+    ],
+    "skippedCovered": [
+      {
+        "id": "TN18",
+        "url": "https://tehnet.ir/network-project-quote-intake-evidence/",
+        "reason": "Current published RFQ template covers proposed fields and existing request CTA/survey link. Replaying would be redundant."
+      },
+      {
+        "id": "TN05",
+        "url": "https://tehnet.ir/network-cabling-cost-scope-guide/",
+        "reason": "Existing 1251-word guide covers 4 categories, excluded costs, hypothetical 26-link office, and links to comparator. Do not duplicate example."
+      }
+    ],
+    "remainingPrimary": 10,
+    "reserve": 3,
+    "priorAcceptedIndexRequestsNote": "Prior priority queue/round4 records 8 requests accepted including two commercial changes, not actual indexing. TN02/TN03 no fresh request yet. Do not replay."
+  },
+  "dedup": [
+    {
+      "id": "TN16",
+      "decision": "ALREADY_PREVIOUSLY_PUBLISHED_QA_VERIFIED; DO_NOT_REWRITE",
+      "source": "TehNet priority queue and 26 Dec prior four QA receipt; 1026 newer onsite staffing article further reinforces avoidance."
+    },
+    {
+      "id": "TN15",
+      "decision": "HOLD_BODY_COMPARISON_WITH_952",
+      "evidence": "Current 952 already covers SRV domain discovery and two device DNS diagnosis. Existing DNS names/NAS/VLAN article scope may still be distinct; compare exact live body before patch."
+    },
+    {
+      "id": "supplement SMB",
+      "decision": "HOLD_NEW_ARTICLE; LIVE_951_HAS_SAME_ACCESS_INTENT; DISTINCT_ROLE_MATRIX_ONLY_IF_PROVEN",
+      "evidence": "951 covers separate read/create/edit failures, two-role office example, Share and NTFS, safe positive/negative checks. Existing source only if unique matrix verified."
+    }
+  ],
+  "competitorEvidence": [
+    {
+      "url": "https://www.sysen.ir/blog/mikrotik-buying-guide-home-cafenet-gamenet",
+      "observation": "Competing buying guide distinguishes users, VPN, queue, failover; existing TN03 adds scoped company sizing workbook and tests. Do not create another buying-guide URL."
+    },
+    {
+      "url": "https://mrshabake.com/product-brands/mikrotik/mikrotik-routers/",
+      "observation": "Catalog competitor presents model filters and inquiry CTA; current TN03 service links verified, no claims on inventory/prices or invented comparator."
+    }
+  ],
+  "analytics": "No new fresh search/analytics or lead measurements, no new indexing request; no actual indexing claim.",
+  "counts": {
+    "newLiveActionsThisCycle": 0,
+    "cumulativeNewChangesTodayByThisTask": 0,
+    "priorDec26PublishedNowPublicQa": 2,
+    "newPosts": 0,
+    "indexRequests": 0
+  },
+  "limitations": "Public HTML/metadata/link/sitemap, no rendered mobile/desktop QA or form submission; no authorized common ledger lock, no account/security/host/form changes, no costs."
+}
