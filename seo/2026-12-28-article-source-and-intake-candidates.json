@@ -126,9 +126,9 @@
     {
       "wp_id": 31,
       "public_url": "https://tehnet.ir/services/network-support-tehran/",
-      "source": "Authenticated WPWriter raw re-read 2026-12-29 01:32 Tehran; do not restore from an outdated complete snapshot or revision",
-      "observed_chars": 24865,
-      "after_chars": 24882,
+      "source": "Authenticated WPWriter raw re-read 2026-12-30 00:01 Tehran, after peer modification at 2026-12-29 23:34:16 Tehran. Do not restore an outdated full snapshot, and do not replay without current ledger/staging approval.",
+      "observed_chars": 26153,
+      "after_chars": 26170,
       "old": "<a href=\"/services/?tn_service_context=network-support#service-request\">فرم درخواست پشتیبانی شبکه</a>",
       "replacement": "<a href=\"/services/?tn_service_context=support-contract#service-request\">فرم استعلام هزینه قرارداد پشتیبانی ماهانه</a>",
       "rationale": "In the paragraph comparing monthly support offers, route estimate to the actual contract-scoping intake rather than the fault form. Preserve all remaining fault links, tariff language, peer evidence and shortcode. This is an independent link and label delta, not a full-page restore.",
@@ -145,7 +145,9 @@
         "supportRouteIncrement": true,
         "peerMarker": true,
         "shortcode": true
-      }
+      },
+      "rebased_at": "2026-12-30 00:01 Asia/Tehran",
+      "peer_reconciliation": "New tenant/building modem-responsibility section is present and must remain intact; active shortcode unchanged and its separate preset behavior is out of this link-only scope. Current shared ledger unreadable, hold publication."
     }
   ],
   "rollback": "exactly inverse the changed unique fragment only after fresh source/drift verification; retain complete recoverable snapshot prior to any staging/release."
