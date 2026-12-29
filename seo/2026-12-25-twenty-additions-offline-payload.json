@@ -393,5 +393,25 @@
     "liveWrites": 0,
     "wordpressDraftsCreated": 0,
     "creditsConsumed": 0
+  },
+  "reconciliation20261229": {
+    "asOf": "2026-12-29 08:00 Asia/Tehran",
+    "receipt": "411dfefc175a5f3141f33dac473ed4e913d29a75",
+    "status": "PUBLIC_P0_HEALTHY_NEW_POST_QUOTA_ZERO_SHARED_LOCK_UNKNOWN",
+    "pendingQueueHold": [
+      {
+        "id": "TN16",
+        "relatedId": 1026,
+        "url": "https://tehnet.ir/onsite-network-support-staffing-tehran/",
+        "reason": "New staffing decision topic overlaps existing onsite vs remote comparison; compare bodies before minimal targeted patch."
+      },
+      {
+        "id": "TN15",
+        "relatedId": 952,
+        "url": "https://tehnet.ir/windows-domain-join-dns-srv-check/",
+        "reason": "Adjacent DNS/domain joining; check that scope is not already covered."
+      }
+    ],
+    "note": "Original Dec25 502 status retained as historical evidence only. No queue item newly applied. Exact live-body/receipt checks for existing proposals before patch; do not overwrite fresh work. Five earlier Dec28 edits now verified public; this is not five new morning edits."
   }
 }
