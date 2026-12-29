@@ -1,6 +1,6 @@
 {
   "date": "2026-12-25",
-  "status": "REVIEW_READY_OFFLINE_NOT_PUBLISHED",
+  "status": "SOURCE_DRAFTS_PRESERVED_2_NARROW_PENDING_1_SAME_INTENT_HOLD",
   "scope": "Three supplemental alternatives to the 20-item workboard. Do not double count as the 20 or as added/published. TehNet authenticated API and many target URLs returned HTTP 502, no writes. After recovery, recheck full posts/pages inventory for duplicate intent, current quota, internal URLs, technical review, draft and publish only once with QA.",
   "articles": [
     {
@@ -38,6 +38,33 @@
     }
   ],
   "reconciliation20261229": {
+    "asOf": "2026-12-29 17:00 Asia/Tehran",
+    "receipt": "664e93b601eccb242209a44bbe20d06ed067184b",
+    "status": "2_NARROW_RESERVES_PENDING;_1_SAME_INTENT_HOLD;_NO_RELEASE",
+    "reserves": [
+      {
+        "slug": "active-directory-system-state-backup-recovery-acceptance",
+        "status": "NARROW_RESERVE_STILL_PENDING",
+        "reason": "927 general file backup and 1187 OU group structure do not cover DC System State/isolated restore acceptance; source-backed candidate, require draft exact QA, shared reservation and quota.",
+        "sources": [
+          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/ad-forest-recovery-backing-up-system-state",
+          "https://learn.microsoft.com/en-us/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-determine-how-to-recover"
+        ]
+      },
+      {
+        "slug": "hyperv-checkpoint-vs-backup-vm-restore-acceptance",
+        "status": "NARROW_RESERVE_STILL_PENDING",
+        "reason": "General file backup and virtualisation service are adjacent. Need isolated VM recovery verification distinct from routine snapshots; official source and exact compatibility checks, no production changes."
+      },
+      {
+        "slug": "windows-file-server-smb-ntfs-permissions-acceptance-matrix",
+        "status": "HOLD_STANDALONE_SAME_INTENT",
+        "reason": "951 live ordinary body already separates Share permissions versus NTFS, two-role office example and positive/negative access acceptance; no duplicate broad page. A genuinely new role matrix on existing owner only if proven."
+      }
+    ],
+    "preserveOriginalDraft": true
+  },
+  "previousReconciliation20261229": {
     "asOf": "2026-12-29 11:00 Asia/Tehran",
     "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
     "hold": [
