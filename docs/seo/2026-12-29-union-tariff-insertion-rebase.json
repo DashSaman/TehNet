@@ -1,0 +1,79 @@
+{
+  "schema": 1,
+  "project": "TEHNET",
+  "wp_id": 8,
+  "public_url": "https://tehnet.ir/services/",
+  "status": "Review-only, no publication",
+  "source": {
+    "checked": "2026-12-29 02:02 Tehran",
+    "source_chars": 17238,
+    "after_chars": 24886,
+    "fragment_path": "docs/seo/2026-12-13-union-service-tariffs-fragment.fa.html",
+    "fragment_blob": "ada3f1b0be93bebf92a5b29fd940e9f37303006c",
+    "official_url": "https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf",
+    "official_number": "1405/000612",
+    "official_date": "15/02/1405",
+    "latest_extract": "2026-12-28 (selected rate rows; remainder original source-verified in PR105)"
+  },
+  "exact_insert": {
+    "before_marker": "<!-- wp:group {\"className\":\"tn-svc-intake\"} -->",
+    "block": "<!-- wp:html -->\n<section id=\"tn-union-service-tariffs-1405\" dir=\"rtl\" aria-labelledby=\"tn-tariffs-1405-title\">\n  <h2 id=\"tn-tariffs-1405-title\">تعرفهٔ پایهٔ خدمات شبکه و سرور در سال ۱۴۰۵</h2>\n  <p>مبلغ‌های زیر از <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf\">نرخ‌نامهٔ اتحادیهٔ فناوران رایانهٔ تهران</a> و به تومان‌اند. واحد و شرایط هر ردیف را بخوانید؛ مثلاً اجرت هر متر کابل در حجم و ارتفاع مشخص‌شده معتبر است. مالیات و بیمه مطابق نرخ‌نامه در این ارقام نیامده‌اند.</p>\n<section aria-labelledby=\"tn-tariffs-1405-cabling\">\n  <h3 id=\"tn-tariffs-1405-cabling\">کابل‌کشی مسی و فیبر</h3>\n  <dl>\n    <dt>کابل‌کشی مسی UTP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر</dt>\n    <dd><strong>۶۷٬۰۰۰ تومان</strong> / متر · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=1\">صفحهٔ ۱ نرخ‌نامه</a></dd>\n    <dt>کابل‌کشی مسی STP Cat5e/6، ردیف تا ۱٬۰۰۰ متر؛ کار عادی داخل ساختمان، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر</dt>\n    <dd><strong>۶۴٬۰۰۰ تومان</strong> / متر · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=1\">صفحهٔ ۱ نرخ‌نامه</a></dd>\n    <dt>کابل‌کشی مسی Outdoor Cat6/7/8، ردیف تا ۱٬۰۰۰ متر؛ کار عادی، حداقل ۹۱۵ متر، ارتفاع تا ۳ متر</dt>\n    <dd><strong>۶۹٬۰۰۰ تومان</strong> / متر · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=1\">صفحهٔ ۱ نرخ‌نامه</a></dd>\n    <dt>نصب سوکت نری RJ45 برای UTP Cat5/6</dt>\n    <dd><strong>۴۵٬۰۰۰ تومان</strong> / عدد · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=2\">صفحهٔ ۲ نرخ‌نامه</a></dd>\n    <dt>نصب ماژول مادگی یا کیستون UTP Cat5/6</dt>\n    <dd><strong>۸۶٬۰۰۰ تومان</strong> / عدد · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=2\">صفحهٔ ۲ نرخ‌نامه</a></dd>\n    <dt>نصب و پانچ پچ‌پنل UTP Cat5/6، ۲۴ پورت، Loaded</dt>\n    <dd><strong>۲٬۸۵۰٬۰۰۰ تومان</strong> / عدد · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=2\">صفحهٔ ۲ نرخ‌نامه</a></dd>\n    <dt>نصب کابل دراپ فیبر نوری تا ۱٬۰۰۰ متر؛ حداقل هزینهٔ ۵۰۰ متر</dt>\n    <dd><strong>۱۱۰٬۰۰۰ تومان</strong> / متر · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=3\">صفحهٔ ۳ نرخ‌نامه</a></dd>\n    <dt>فیوژن فیبر، تا ۱۰۰ اتصال</dt>\n    <dd><strong>۱٬۰۷۰٬۰۰۰ تومان</strong> / تار · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=3\">صفحهٔ ۳ نرخ‌نامه</a></dd>\n    <dt>آزمون OTDR</dt>\n    <dd><strong>۱٬۰۲۰٬۰۰۰ تومان</strong> / تار · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=3\">صفحهٔ ۳ نرخ‌نامه</a></dd>\n  </dl>\n</section>\n<section aria-labelledby=\"tn-tariffs-1405-servers\">\n  <h3 id=\"tn-tariffs-1405-servers\">نصب و تنظیم سرور و ذخیره‌ساز</h3>\n  <dl>\n    <dt>نصب فیزیکی سرور یا ذخیره‌ساز</dt>\n    <dd><strong>۳٬۲۰۰٬۰۰۰ تومان</strong> / یونیت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=12\">صفحهٔ ۱۲ نرخ‌نامه</a></dd>\n    <dt>راه‌اندازی اولیهٔ NAS</dt>\n    <dd><strong>۱۲٬۰۰۰٬۰۰۰ تومان</strong> / خدمت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=12\">صفحهٔ ۱۲ نرخ‌نامه</a></dd>\n    <dt>راه‌اندازی اولیهٔ SAN Storage</dt>\n    <dd><strong>۴۰٬۰۰۰٬۰۰۰ تومان</strong> / خدمت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=12\">صفحهٔ ۱۲ نرخ‌نامه</a></dd>\n    <dt>پیکربندی اولیهٔ سرور</dt>\n    <dd><strong>۱۶٬۰۰۰٬۰۰۰ تومان</strong> / دستگاه · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n    <dt>نصب سیستم‌عامل ویندوز، طبق عنوان نرخ‌نامه</dt>\n    <dd><strong>۴٬۸۰۰٬۰۰۰ تومان</strong> / دستگاه · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n    <dt>نصب سیستم‌عامل غیر ویندوز، طبق عنوان نرخ‌نامه</dt>\n    <dd><strong>۱۲٬۸۰۰٬۰۰۰ تومان</strong> / دستگاه · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n    <dt>نصب Active Directory و تعریف الگوی کاربر، تا ۱۰ کاربر</dt>\n    <dd><strong>۸٬۰۰۰٬۰۰۰ تومان</strong> / خدمت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n    <dt>افزودن کاربر به دامنه</dt>\n    <dd><strong>۸۰۰٬۰۰۰ تومان</strong> / کاربر · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n    <dt>تنظیم اولیهٔ سرویس‌های DHCP، DNS، TimeServer و WINS</dt>\n    <dd><strong>۵٬۶۰۰٬۰۰۰ تومان</strong> / خدمت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=13\">صفحهٔ ۱۳ نرخ‌نامه</a></dd>\n  </dl>\n</section>\n<section aria-labelledby=\"tn-tariffs-1405-virtualization\">\n  <h3 id=\"tn-tariffs-1405-virtualization\">مجازی‌سازی، پشتیبان‌گیری و نفرساعت</h3>\n  <dl>\n    <dt>نصب Hypervisor</dt>\n    <dd><strong>۵٬۶۰۰٬۰۰۰ تومان</strong> / دستگاه · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>ایجاد و پیکربندی ماشین مجازی</dt>\n    <dd><strong>۱٬۶۰۰٬۰۰۰ تومان</strong> / مورد · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>نصب vCenter</dt>\n    <dd><strong>۲۴٬۰۰۰٬۰۰۰ تومان</strong> / خدمت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>نصب و راه‌اندازی اولیهٔ نرم‌افزار بکاپ زیرساخت فیزیکی</dt>\n    <dd><strong>۸٬۸۰۰٬۰۰۰ تومان</strong> / دستگاه · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>نصب و راه‌اندازی اولیهٔ نرم‌افزار بکاپ زیرساخت مجازی</dt>\n    <dd><strong>۴٬۸۰۰٬۰۰۰ تومان</strong> / ماشین مجازی · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>کارشناس ارشد، برای ردیف‌هایی که در همان جدول ارجاع دارند</dt>\n    <dd><strong>۴٬۸۰۰٬۰۰۰ تومان</strong> / نفرساعت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n    <dt>کارشناس درجهٔ یک، برای ردیف‌هایی که در همان جدول ارجاع دارند</dt>\n    <dd><strong>۳٬۲۰۰٬۰۰۰ تومان</strong> / نفرساعت · <a href=\"https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf#page=14\">صفحهٔ ۱۴ نرخ‌نامه</a></dd>\n  </dl>\n</section>\n  <p>پشتیبانی ماهانه، میکروتیک، مانیتورینگ مستمر و بازبینی امنیت به بررسی دامنهٔ خدمت نیاز دارند و در این جدول قیمت ثابت ندارند. اگر برای پشتیبانی ماهانه بودجه می‌خواهید، ابتدا تعداد شعب و کاربران، ساعت‌های موردنیاز و سرویس‌های حیاتی را مشخص کنید. در <a href=\"https://tehnet.ir/network-support-contract-guide/\">راهنمای قرارداد پشتیبانی شبکه</a> می‌بینید چه مواردی را پیش از استعلام روشن کنید.</p>\n  <p>برای برآورد کابل‌کشی، تعداد نقاط شبکه، طول تقریبی مسیر و نیاز به تست تحویل را در درخواست بنویسید. اگر دفتر کوچک است، نرخ متری جدول را بدون توجه به حداقل حجم مبنا نگیرید. <a href=\"https://tehnet.ir/network-cabling-cost-scope-guide/\">راهنمای برآورد هزینهٔ کابل‌کشی دفتر</a> کمک می‌کند اقلام پیش‌فاکتور را جداگانه بررسی کنید. اگر برای کابل‌کشی دفترتان پیشنهاد می‌خواهید، <a href=\"https://tehnet.ir/services/?tn_service_context=network-setup#service-request\">درخواست برآورد کابل‌کشی دفتر</a> را باز کنید.</p>\n  <p>برای برآورد راه‌اندازی یا مهاجرت سرور، تعداد سرورها و ماشین‌های مجازی، بازهٔ مجاز قطعی و نیاز به آزمون بازیابی را بنویسید. اجرت یک ردیف نرخ‌نامه لزوماً هزینهٔ کل مهاجرت نیست. <a href=\"https://tehnet.ir/services/?tn_service_context=server-scoping#service-request\">درخواست برآورد سرور و مجازی‌سازی</a></p>\n  <p><a href=\"https://tehnet.ir/services/#service-request\">درخواست برآورد خدمات شبکه</a></p>\n</section>\n<!-- /wp:html -->\n\n",
+    "rollback": "Remove exactly the inserted block after fresh drift verification; preserve any other edits."
+  },
+  "checks": {
+    "anchorUnique": true,
+    "tariffAbsent": true,
+    "tariffSectionOnce": true,
+    "exactInverse": true,
+    "all25Rates": true,
+    "allRialConversions": true,
+    "all25RatePairs": true,
+    "sourceRefs": true,
+    "minimum915": true,
+    "minimum500": true,
+    "taxInsurance": true,
+    "notFlatSupport": true,
+    "existingShortcode": true,
+    "unchangedLinks": true,
+    "serverPeerPreserved": true,
+    "noH1": true,
+    "balancedDl": true,
+    "balancedSection": true,
+    "noForm": true,
+    "noScript": true
+  },
+  "notes": [
+    "This is the tariff insertion alternative, independent of the two-link rebase file. Do not replay older full snapshots or automatically compose without fresh source and exact backup.",
+    "Displayed union reference rates are not fixed total project prices; preserve minimums, unit, source and tax/insurance caveats.",
+    "Stage first, test layout, RTL, light/dark both widths, form visible and untouched, and source/CTA links; scope-specific owner approval before any release."
+  ],
+  "acceptance_negative_control": {
+    "observed": "2026-12-29 16:50 Tehran",
+    "source_pdf": {
+      "url": "https://itunion.ir/wp-content/uploads/2026/05/network-1405.pdf",
+      "sha256": "0d2e94ddf510841fb533e8ca686e61ed01a4595fcdb1fe023ad4b7eab5ee9868",
+      "pages": 17,
+      "pdf_page": 1,
+      "normal_condition_min_m": 915,
+      "verification": "Direct official HTTP 200 PDF text extraction, 915 m appears in the UTP, STP and Outdoor copper sections on physical PDF page 1. Existing #page=1 links are correct. Verify the source page image in final acceptance before any price changes."
+    },
+    "live_example": {
+      "url": "https://tehnet.ir/services/network-setup-tehran/",
+      "wp_id": 33,
+      "base_runs": 24,
+      "mean_m": 18,
+      "base_m": 432,
+      "base_below_minimum": true,
+      "excludes": [
+        "camera and Wi-Fi lines",
+        "service loops",
+        "installation wastage"
+      ],
+      "rendered_section_id": "didban-topic",
+      "source_ownership": "Example appears in public rendered injected section; absent from authenticated native WP33 content. Do not replay a raw WordPress content edit or assume that WP33 is the owner of the rendered snippet."
+    },
+    "expected": "No direct application of a 915 m minimum row to the 432 m base example. Measure the actual project and confirm eligibility; keep cable/materials, labor, rack arrangement, link testing and applicable additions separate. Preserve the existing quote routes and reference section.",
+    "existing_reference": "https://tehnet.ir/network-cabling-cost-scope-guide/#tn-official-rate-reference",
+    "status": "Offline acceptance criterion only; no staging, quote, production change or form submission."
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "status": "OFFLINE_COMPOSITION_VERIFIED_NOT_DEPLOYED",
+  "targetUrl": "https://tehnet.ir/services/",
+  "wordpressPage": 8,
+  "observedRevisionUtc": "2026-12-12T12:31:56",
+  "fragmentPath": "docs/seo/2026-12-13-union-service-tariffs-fragment.fa.html",
+  "fragmentBlob": "ada3f1b0be93bebf92a5b29fd940e9f37303006c",
+  "insertion": {
+    "mode": "insert-before-exactly-one-marker",
+    "marker": "<!-- wp:group {\"className\":\"tn-svc-intake\"} -->",
+    "wrapIn": "WordPress Custom HTML block"
+  },
+  "checks": {
+    "exactSource": true,
+    "insertedOnce": true,
+    "all25Rates": true,
+    "newIdsDoNotCollide": true,
+    "oldFormAnchorUntouched": true,
+    "headingUntouched": true,
+    "oldServiceTargetsRetained": true,
+    "scopedQuoteLinks": true,
+    "monthlyGuideOnce": true,
+    "noEmbeddedExecutable": true,
+    "repeatStops": true,
+    "exactRollback": true
+  },
+  "rollback": "Remove only the exact inserted wrapped block. Stop if current content has drifted or occurrences are not unique.",
+  "stagingPreview": false,
+  "nativeVisualCheck": false,
+  "productionWrite": false
+}

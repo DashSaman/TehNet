@@ -1,0 +1,41 @@
+{
+  "status": "OFFLINE_REBASED_LINK_ONLY_NOT_DEPLOYED",
+  "date": "2026-12-29",
+  "wp_id": 8,
+  "public_url": "https://tehnet.ir/services/",
+  "source": "authenticated WPWriter raw page after peer server-support link; prior full source snapshots are stale",
+  "observed_chars": 17238,
+  "after_chars": 17228,
+  "changes": [
+    {
+      "old": "<a href=\"/services/?tn_service_context=wifi-branch-scoping#service-request\">مشاورهٔ Wi-Fi سازمانی ←</a>",
+      "replacement": "<a href=\"/services/?tn_service_context=enterprise-wifi#service-request\">مشاورهٔ Wi-Fi سازمانی ←</a>",
+      "public_destination_verified": "طراحی و بررسی Wi-Fi سازمانی"
+    },
+    {
+      "old": "<a href=\"/services/?tn_service_context=wifi-branch-scoping#service-request\">مشاورهٔ اتصال شعب ←</a>",
+      "replacement": "<a href=\"/services/?tn_service_context=branch-design#service-request\">مشاورهٔ اتصال شعب ←</a>",
+      "public_destination_verified": "طراحی ارتباط جدید شعب"
+    }
+  ],
+  "checks": {
+    "oldUnique": true,
+    "newUnique": true,
+    "inverse": true,
+    "blocks": true,
+    "headings": true,
+    "countLinks": true,
+    "sameText": true,
+    "serverLinkPreserved": true,
+    "formOnce": true,
+    "tariffNotInserted": true,
+    "replayReject": true
+  },
+  "scope": "Mutually independent link-only option. Preserve the peer's server support link, all headings, exact visible text, form and other links. Do not insert old full tariff candidate or overwrite current source. Existing tariff rates require a separate fresh composition/preview; this file does not revise rates or authorize a tariff deployment.",
+  "gates": [
+    "Fresh exact current source and recoverable backup; reject changed or duplicate fragments.",
+    "Stage approved scoped edits and demonstrate both themes/mobile and desktop plus selected topics; no submit.",
+    "Do not overwrite peer work or use old full snapshots; no production/merge without scoped approval."
+  ],
+  "rollback": "Reverse both exact fragments after rechecking source uniqueness; restore native complete source separately if necessary."
+}
