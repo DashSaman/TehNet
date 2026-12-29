@@ -1,0 +1,565 @@
+{
+  "date": "2026-12-29 08:00 Asia/Tehran cycle",
+  "scope": "Nonconfidential read-only ordinary public QA and queue reconciliation; no new publication this cycle.",
+  "gate": {
+    "checks": [
+      {
+        "url": "https://tehnet.ir/wp-sitemap.xml",
+        "status": 200,
+        "count": 4,
+        "json_array": false
+      },
+      {
+        "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+        "status": 200,
+        "count": 128,
+        "json_array": false
+      },
+      {
+        "url": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+        "status": 200,
+        "count": 44,
+        "json_array": false
+      },
+      {
+        "url": "https://tehnet.ir/wp-json/wp/v2/posts?per_page=1",
+        "status": 200,
+        "count": 0,
+        "json_array": true
+      },
+      {
+        "url": "https://tehnet.ir/wp-json/wp/v2/pages?per_page=1",
+        "status": 200,
+        "count": 0,
+        "json_array": true
+      }
+    ],
+    "html": [
+      {
+        "id": 294,
+        "url": "https://tehnet.ir/network-support-contract-guide/",
+        "status": 200,
+        "final": "https://tehnet.ir/network-support-contract-guide/",
+        "canonical": [
+          "https://tehnet.ir/network-support-contract-guide/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 1,
+        "links": [],
+        "cta": true,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 75535,
+        "pass": true
+      },
+      {
+        "id": 777,
+        "url": "https://tehnet.ir/services/branch-connectivity/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/branch-connectivity/",
+        "canonical": [
+          "https://tehnet.ir/services/branch-connectivity/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 1,
+        "links": [
+          {
+            "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+            "present": true
+          }
+        ],
+        "cta": false,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 63733,
+        "pass": false
+      },
+      {
+        "id": 776,
+        "url": "https://tehnet.ir/services/enterprise-wifi/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/enterprise-wifi/",
+        "canonical": [
+          "https://tehnet.ir/services/enterprise-wifi/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 1,
+        "links": [
+          {
+            "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+            "present": true
+          }
+        ],
+        "cta": true,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 66398,
+        "pass": true
+      },
+      {
+        "id": 194,
+        "url": "https://tehnet.ir/b2b/",
+        "status": 200,
+        "final": "https://tehnet.ir/b2b/",
+        "canonical": [
+          "https://tehnet.ir/b2b/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 1,
+        "links": [
+          {
+            "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+            "present": true
+          }
+        ],
+        "cta": true,
+        "forms": 2,
+        "sitemap": true,
+        "bytes": 58274,
+        "pass": true
+      },
+      {
+        "id": 774,
+        "url": "https://tehnet.ir/services/network-security/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-security/",
+        "canonical": [
+          "https://tehnet.ir/services/network-security/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": 1,
+        "links": [],
+        "cta": true,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 64856,
+        "pass": true
+      },
+      {
+        "id": "tHome",
+        "url": "https://tehnet.ir/",
+        "status": 200,
+        "final": "https://tehnet.ir/",
+        "canonical": [
+          "https://tehnet.ir/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": null,
+        "links": [],
+        "cta": null,
+        "forms": 1,
+        "sitemap": true,
+        "bytes": 78233,
+        "pass": true
+      },
+      {
+        "id": "tsupport",
+        "url": "https://tehnet.ir/services/network-support-tehran/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-support-tehran/",
+        "canonical": [
+          "https://tehnet.ir/services/network-support-tehran/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": null,
+        "links": [],
+        "cta": null,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 95463,
+        "pass": true
+      },
+      {
+        "id": "tsetup",
+        "url": "https://tehnet.ir/services/network-setup-tehran/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-setup-tehran/",
+        "canonical": [
+          "https://tehnet.ir/services/network-setup-tehran/"
+        ],
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "xrobots": null,
+        "h1": 1,
+        "marker": null,
+        "links": [],
+        "cta": null,
+        "forms": 0,
+        "sitemap": true,
+        "bytes": 92925,
+        "pass": true
+      }
+    ],
+    "overall": "13/13 normal HTTP200 incl public REST/sitemap; all eight ordinary HTML routes self canonical, no explicit noindex/nofollow/X-Robots-Tag, one H1, sitemap membership"
+  },
+  "prior": {
+    "date": "2026-12-28 20:00",
+    "receipt": "391240ca",
+    "backup": {
+      "path": "seo/2026-12-28-2000-five-exact-public-content-backup.json",
+      "commit": "be2d7c830e1fa5a5b827878171c216d267a266f2"
+    },
+    "nowPubliclyVerified": [
+      {
+        "goal": "مسئولیت ارجاع خرابی به شرکت ثالث و زمان پیگیری قرارداد",
+        "qa": {
+          "id": 294,
+          "url": "https://tehnet.ir/network-support-contract-guide/",
+          "status": 200,
+          "final": "https://tehnet.ir/network-support-contract-guide/",
+          "canonical": [
+            "https://tehnet.ir/network-support-contract-guide/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "h1": 1,
+          "marker": 1,
+          "links": [],
+          "cta": true,
+          "forms": 0,
+          "sitemap": true,
+          "bytes": 75535,
+          "pass": true
+        },
+        "state": "PRIOR_WRITE_NOW_ORDINARY_PUBLIC_QA_PASS"
+      },
+      {
+        "goal": "آزمون کاربرد واقعی هنگام Failover برای استعلام ارتباط شعب",
+        "qa": {
+          "id": 777,
+          "url": "https://tehnet.ir/services/branch-connectivity/",
+          "status": 200,
+          "final": "https://tehnet.ir/services/branch-connectivity/",
+          "canonical": [
+            "https://tehnet.ir/services/branch-connectivity/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "h1": 1,
+          "marker": 1,
+          "links": [
+            {
+              "url": "https://tehnet.ir/office-failover-link-up-internet-down/",
+              "present": true
+            }
+          ],
+          "cta": false,
+          "forms": 0,
+          "sitemap": true,
+          "bytes": 63733,
+          "pass": false
+        },
+        "ctaReconciliation": {
+          "previousTargetNotPresent": true,
+          "currentTargets": [
+            "https://tehnet.ir/services/?tn_service_context=branch-design#service-request",
+            "https://tehnet.ir/services/?tn_service_context=branch-fault#service-request"
+          ],
+          "ordinaryTargetChecks": [
+            {
+              "context": "branch-fault",
+              "status": 200,
+              "final": "https://tehnet.ir/services/?tn_service_context=branch-fault",
+              "anchor": true,
+              "form_count": 1,
+              "canonical": [
+                "<link rel=\"canonical\" href=\"https://tehnet.ir/services/\" />"
+              ],
+              "context_occurrences": 2
+            },
+            {
+              "context": "branch-design",
+              "status": 200,
+              "final": "https://tehnet.ir/services/?tn_service_context=branch-design",
+              "anchor": true,
+              "form_count": 1,
+              "canonical": [
+                "<link rel=\"canonical\" href=\"https://tehnet.ir/services/\" />"
+              ],
+              "context_occurrences": 2
+            }
+          ],
+          "markerOnce": true,
+          "newInternalLink": true,
+          "formAnchorAndFormExist": true,
+          "formNotSubmitted": true,
+          "currentCTAChangedByActorUnknown": true
+        },
+        "state": "PRIOR_WRITE_NOW_PUBLIC_CONTENT_PASS_CTA_REPLACEMENT_TARGETS_HTTP200"
+      },
+      {
+        "goal": "تفکیک محدودیت لینک سیمی از وای‌فای پیش از خرید Access Point",
+        "qa": {
+          "id": 776,
+          "url": "https://tehnet.ir/services/enterprise-wifi/",
+          "status": 200,
+          "final": "https://tehnet.ir/services/enterprise-wifi/",
+          "canonical": [
+            "https://tehnet.ir/services/enterprise-wifi/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "h1": 1,
+          "marker": 1,
+          "links": [
+            {
+              "url": "https://tehnet.ir/office-link-capacity-three-tests/",
+              "present": true
+            }
+          ],
+          "cta": true,
+          "forms": 0,
+          "sitemap": true,
+          "bytes": 66398,
+          "pass": true
+        },
+        "state": "PRIOR_WRITE_NOW_ORDINARY_PUBLIC_QA_PASS"
+      },
+      {
+        "goal": "پیش‌فاکتور تجهیزات وابسته: سازگاری توان و اقلام موردنیاز، بدون فرض موجودی",
+        "qa": {
+          "id": 194,
+          "url": "https://tehnet.ir/b2b/",
+          "status": 200,
+          "final": "https://tehnet.ir/b2b/",
+          "canonical": [
+            "https://tehnet.ir/b2b/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "h1": 1,
+          "marker": 1,
+          "links": [
+            {
+              "url": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+              "present": true
+            }
+          ],
+          "cta": true,
+          "forms": 2,
+          "sitemap": true,
+          "bytes": 58274,
+          "pass": true
+        },
+        "state": "PRIOR_WRITE_NOW_ORDINARY_PUBLIC_QA_PASS"
+      },
+      {
+        "goal": "مرزبندی زمان و مالک استثنای موقت دسترسی در تحویل پروژه، صرفاً توضیح آموزشی",
+        "qa": {
+          "id": 774,
+          "url": "https://tehnet.ir/services/network-security/",
+          "status": 200,
+          "final": "https://tehnet.ir/services/network-security/",
+          "canonical": [
+            "https://tehnet.ir/services/network-security/"
+          ],
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "xrobots": null,
+          "h1": 1,
+          "marker": 1,
+          "links": [],
+          "cta": true,
+          "forms": 0,
+          "sitemap": true,
+          "bytes": 64856,
+          "pass": true
+        },
+        "state": "PRIOR_WRITE_NOW_ORDINARY_PUBLIC_QA_PASS"
+      }
+    ],
+    "knownEarlierFour": {
+      "countFullyVerifiedToday": 4,
+      "receipt": "fc63b1d19ec8377324ba6c802b6df81ff9b299c6",
+      "urls": [
+        "https://tehnet.ir/services/network-setup-tehran/",
+        "https://tehnet.ir/services/server-virtualization/",
+        "https://tehnet.ir/services/network-monitoring/",
+        "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/"
+      ],
+      "doNotCountAgain": true
+    },
+    "note": "5 prior patches now publicly verified including branch CTA replacement targets; no re-save or counting as fresh changes."
+  },
+  "inventory": {
+    "publicRESTPosts": 128,
+    "publicRESTPages": 47,
+    "postSitemap": 128,
+    "priorPostSitemap": 118,
+    "pageSitemap": 44,
+    "priorPageSitemap": 43,
+    "pageRESTvsSitemap": "47 vs 44, needs per-URL classification; not evidence of indexing error alone.",
+    "newPublicPostsUnattributed": [
+      {
+        "id": 1036,
+        "slug": "office-server-room-handover-inspection",
+        "title": "تحویل اتاق سرور شرکت؛ چک‌لیست بازدید و صورت‌جلسه برای مدیر دفتر",
+        "link": "https://tehnet.ir/office-server-room-handover-inspection/",
+        "date": "2026-12-28T23:30:55",
+        "modified": "2026-12-29T07:25:54"
+      },
+      {
+        "id": 1026,
+        "slug": "onsite-network-support-staffing-tehran",
+        "title": "پشتیبانی حضوری شبکه در تهران؛ کارشناس مقیم یا بازدید دوره‌ای؟",
+        "link": "https://tehnet.ir/onsite-network-support-staffing-tehran/",
+        "date": "2026-12-28T22:57:52",
+        "modified": "2026-12-29T07:25:47"
+      },
+      {
+        "id": 999,
+        "slug": "fortigate-renewal-scope-check",
+        "title": "تمدید لایسنس FortiGate شرکت؛ کدام هزینه را در قرارداد شبکه بیاوریم؟",
+        "link": "https://tehnet.ir/fortigate-renewal-scope-check/",
+        "date": "2026-12-28T22:43:48",
+        "modified": "2026-12-29T07:25:43"
+      },
+      {
+        "id": 997,
+        "slug": "network-help-desk-ticket-closure",
+        "title": "تیکت پشتیبانی شبکه شرکت؛ از اولین گزارش کاربر تا تأیید رفع خرابی",
+        "link": "https://tehnet.ir/network-help-desk-ticket-closure/",
+        "date": "2026-12-28T22:43:26",
+        "modified": "2026-12-29T07:25:38"
+      },
+      {
+        "id": 995,
+        "slug": "esxi-datastore-capacity-maintenance",
+        "title": "نگهداری سرور ESXi شرکت؛ وقتی فضای دیتاستور کم می‌شود چه گزارشی بخواهیم؟",
+        "link": "https://tehnet.ir/esxi-datastore-capacity-maintenance/",
+        "date": "2026-12-28T22:43:01",
+        "modified": "2026-12-29T07:25:31"
+      },
+      {
+        "id": 954,
+        "slug": "office-android-wifi-no-internet",
+        "title": "وای‌فای شرکت وصل است اما گوشی اندروید اینترنت ندارد؛ آزمون دو دستگاه",
+        "link": "https://tehnet.ir/office-android-wifi-no-internet/",
+        "date": "2026-12-28T20:41:35",
+        "modified": "2026-12-29T02:50:29"
+      },
+      {
+        "id": 953,
+        "slug": "windows-network-discovery-server-missing",
+        "title": "چرا سرور در Network ویندوز دیده نمی‌شود ولی پوشهٔ اشتراکی باز می‌شود؟",
+        "link": "https://tehnet.ir/windows-network-discovery-server-missing/",
+        "date": "2026-12-28T20:41:21",
+        "modified": "2026-12-29T02:50:26"
+      },
+      {
+        "id": 955,
+        "slug": "zabbix-prtg-branch-alert-pilot",
+        "title": "Zabbix یا PRTG برای شبکه شرکت؟ مقایسه با آزمایش قطعی یک شعبه",
+        "link": "https://tehnet.ir/zabbix-prtg-branch-alert-pilot/",
+        "date": "2026-12-28T20:40:38",
+        "modified": "2026-12-29T02:50:44"
+      },
+      {
+        "id": 952,
+        "slug": "windows-domain-join-dns-srv-check",
+        "title": "ویندوز به دامین وصل نمی‌شود؛ چطور DNS و رکورد SRV را بررسی کنیم؟",
+        "link": "https://tehnet.ir/windows-domain-join-dns-srv-check/",
+        "date": "2026-12-28T20:40:13",
+        "modified": "2026-12-29T02:50:18"
+      },
+      {
+        "id": 951,
+        "slug": "windows-share-access-denied-permissions",
+        "title": "پوشهٔ اشتراکی باز می‌شود ولی اجازهٔ ویرایش ندارم؛ مجوز Share و NTFS",
+        "link": "https://tehnet.ir/windows-share-access-denied-permissions/",
+        "date": "2026-12-28T20:39:20",
+        "modified": "2026-12-29T02:50:22"
+      }
+    ],
+    "newPublicPageUnattributed": [
+      {
+        "id": 985,
+        "slug": "server-support-tehran",
+        "title": "پشتیبانی و نگهداری دوره‌ای سرور شرکت‌ها در تهران",
+        "link": "https://tehnet.ir/services/server-support-tehran/",
+        "date": "2026-12-28T22:20:43",
+        "modified": "2026-12-28T22:45:17"
+      }
+    ],
+    "publicRecentlyModifiedPosts": 80,
+    "publicRecentlyModifiedPages": 11,
+    "actor": "No verified other-publisher receipt/shared queue ownership, avoid collisions."
+  },
+  "dedup": [
+    {
+      "id": "TN16",
+      "relatedId": 1026,
+      "url": "https://tehnet.ir/onsite-network-support-staffing-tehran/",
+      "reason": "New staffing decision topic overlaps existing onsite vs remote comparison; compare bodies before minimal targeted patch."
+    },
+    {
+      "id": "TN15",
+      "relatedId": 952,
+      "url": "https://tehnet.ir/windows-domain-join-dns-srv-check/",
+      "reason": "Adjacent DNS/domain joining; check that scope is not already covered."
+    },
+    {
+      "id": "supplement-windows-file-server-smb-ntfs-permissions-acceptance-matrix",
+      "relatedId": 951,
+      "url": "https://tehnet.ir/windows-share-access-denied-permissions/",
+      "reason": "New SMB/share and NTFS access article covers same subject; hold supplemental article pending exact body intent review."
+    }
+  ],
+  "competitorIntentEvidence": [
+    {
+      "url": "https://iranhelpdesk.com/service/خدمات-پشتیبانی-شبکه/",
+      "observation": "Competitive service page differentiates on-site, remote, schedule and needs assessment. New TehNet article 1026 already targets staffing, compare with support service/older article before any revision."
+    },
+    {
+      "url": "https://taraznet.com/",
+      "observation": "Competitor explains request to dispatch, report and contract follow-up. Validate current TehNet entry paths and reporting scope, do not claim unsupported services."
+    }
+  ],
+  "blockers": "Official existing editor read active; new post allowance zero; existing patches held because latest independent edits and shared ledger/owner locks not verified. Do not overwrite. No fresh search/analytics/index/lead observations.",
+  "counts": {
+    "newActionsAppliedAndPublicQAThisCycle": 0,
+    "priorActionsNewlyVerified": 5,
+    "newPostsThisCycle": 0,
+    "indexRequests": 0,
+    "knownEarlierFourPlusPriorFive": 9
+  },
+  "limitations": "HTML/source inspection and normal GET, no visual mobile/desktop check or end-to-end live form submission; no index or traffic claims. No costs, account/security or settings changes."
+}
