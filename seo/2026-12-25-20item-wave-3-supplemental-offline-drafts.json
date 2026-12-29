@@ -38,16 +38,15 @@
     }
   ],
   "reconciliation20261229": {
-    "asOf": "2026-12-29 08:00 Asia/Tehran",
-    "receipt": "411dfefc175a5f3141f33dac473ed4e913d29a75",
+    "asOf": "2026-12-29 11:00 Asia/Tehran",
+    "receipt": "1462171a4230bb156c83b89966a7c3bed7214bd6",
     "hold": [
       {
-        "id": "supplement-windows-file-server-smb-ntfs-permissions-acceptance-matrix",
-        "relatedId": 951,
-        "url": "https://tehnet.ir/windows-share-access-denied-permissions/",
-        "reason": "New SMB/share and NTFS access article covers same subject; hold supplemental article pending exact body intent review."
+        "id": "supplement SMB",
+        "decision": "HOLD_NEW_ARTICLE; LIVE_951_HAS_SAME_ACCESS_INTENT; DISTINCT_ROLE_MATRIX_ONLY_IF_PROVEN",
+        "evidence": "951 covers separate read/create/edit failures, two-role office example, Share and NTFS, safe positive/negative checks. Existing source only if unique matrix verified."
       }
     ],
-    "note": "No new publication; do not publish same permissions article until exact overlap resolved. Keep all existing draft source untouched."
+    "note": "Live 951 has same access problem and role example. Hold new article; compare unique matrix only with authorized shared reservation. All reserve source drafts preserved."
   }
 }
