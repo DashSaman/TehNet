@@ -1,0 +1,46 @@
+{
+  "cycle": "2026-12-30 14:08 Asia/Tehran",
+  "scope": "PUBLIC NONCONFIDENTIAL; read-only QA and candidate, not publication receipt",
+  "direct_live_actions_verified": 0,
+  "direct_publications": 0,
+  "index_requests": 0,
+  "wordpress_authenticated_read": true,
+  "native_recent_sample": "Same latest published ID881 as morning, no incremental publication in sample",
+  "ordinary_post_sitemap": {
+    "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "count": 209,
+    "includes_881_and_1299": true,
+    "previous_count": 209
+  },
+  "robots": {
+    "url": "https://tehnet.ir/robots.txt",
+    "observation": "Generic group blocks admin/log/shop transient and add-to-cart parameters, public article/service paths not disallowed in observed text; WP sitemap declared. Does not prove crawl or index."
+  },
+  "candidate_preflight": {
+    "id": 1299,
+    "url": "https://tehnet.ir/per-user-vs-device-bandwidth/",
+    "canonical": "self",
+    "robots_meta": "max-image-preview:large; no noindex/nofollow in observed meta",
+    "visible_H1": 1,
+    "desktop_viewport": [
+      1363,
+      936
+    ],
+    "overflow": false,
+    "existing_links": [
+      "https://tehnet.ir/office-guest-wifi-isolation/",
+      "https://tehnet.ir/data-cap-vs-bandwidth-contract/",
+      "https://tehnet.ir/network-renovation-vs-rebuild-decision/",
+      "https://tehnet.ir/office-lease-network-checklist/",
+      "https://tehnet.ir/lte-backup-office-capacity/",
+      "https://tehnet.ir/services/",
+      "https://tehnet.ir/learn/articles/"
+    ],
+    "finding": "Live article has related links and generic services footer but no direct specific service link in article. Confirms 11:10 candidate, not a new task. Preserve useful educational content.",
+    "primary": "https://manual.mikrotik.com/docs/firewall-and-quality-of-service/queues/",
+    "technical_support": "Official queue docs distinguish target/individual limit and sharing, supporting existing scenario. The content does not need generic rewrite.",
+    "proposed": "After reservation and backup, one useful contextual sentence linking to existing https://tehnet.ir/services/network-setup-tehran/ to scope guest device count/concurrent load, device limit and aggregate capacity. No duplicate page or invented promise. Compare live exact text then QA on desktop and mobile. Not applied."
+  },
+  "blocked": "Shared coordination/reconciliation not verified; no fresh authorized performance/lead data; no new numeric HTTP or mobile receipt. No new mutation/draft/cost/security changes.",
+  "next": "Reconcile existing work, validate direct contextual CTA and reserve as previously described; maintain primary queue and narrow supplemental holds."
+}
