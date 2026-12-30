@@ -1,0 +1,60 @@
+{
+  "cycle": "2026-12-30 11:10 Asia/Tehran",
+  "scope": "PUBLIC NONCONFIDENTIAL; read-only evidence, no publication receipt",
+  "direct_live_actions_verified": 0,
+  "direct_publications": 0,
+  "index_requests": 0,
+  "wordpress_authenticated": true,
+  "public_health": {
+    "sitemap": {
+      "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "listed_posts": 209,
+      "includes": "https://tehnet.ir/office-lease-network-checklist/",
+      "previous_cycle": 209
+    },
+    "recent_post_sample": "Already observed first publication today 881, no incremental new publication in this sample.",
+    "numeric_http": "browser did not expose current numeric response",
+    "tests": [
+      {
+        "url": "https://tehnet.ir/services/network-support-tehran/",
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large; no noindex/nofollow in observed meta",
+        "one_visible_h1": true,
+        "desktop_overflow": false,
+        "observation": "Existing handoff report sample, onsite/remote, request info, support contract and request CTA."
+      },
+      {
+        "url": "https://tehnet.ir/network-setup-tehran/",
+        "final_url": "https://tehnet.ir/services/network-setup-tehran/",
+        "self_canonical_at_destination": true,
+        "robots_meta": "max-image-preview:large; no noindex/nofollow in observed meta",
+        "one_visible_h1": true,
+        "desktop_overflow": false,
+        "observation": "Existing cable installation estimate, handoff, Wi-Fi scoping and quote CTA. Alias resolves to canonical; numeric redirect code not observed."
+      },
+      {
+        "url": "https://tehnet.ir/services/#service-request",
+        "anchor_exists": true,
+        "heading": "درخواست بررسی نیاز شبکه",
+        "form_submitted": false
+      }
+    ]
+  },
+  "competitive_evidence": [
+    {
+      "url": "https://clinicitc.com/enterprise-network-support-guide/",
+      "angle": "Clear scope, response versus resolution, contract reporting and responsibilities. Existing TehNet service already covers request and handoff; avoid generic duplicate."
+    }
+  ],
+  "new_candidate": {
+    "id": 1299,
+    "url": "https://tehnet.ir/per-user-vs-device-bandwidth/",
+    "source": "Authenticated native published content and native search URL",
+    "before": "179 words, scenario and two simultaneous-device tests, discussion of fair limits and NAT count, one contextual link to guest Wi-Fi isolation. No direct service link in native post body.",
+    "proposed": "After checking ordinary live post, exact one contextual sentence, e.g. «اگر کندی شبکه با ورود مهمان‌ها تکرار می‌شود، تعداد دستگاه‌های هم‌زمان، سقف هر دستگاه و ظرفیت کل اینترنت را برای بررسی طراحی Wi-Fi آماده کنید.» Link relevant service page https://tehnet.ir/services/network-setup-tehran/ once. Preserve current educational article and its guest Wi-Fi isolation link. Avoid promises, duplicate article, or form edit.",
+    "gate": "Verify no concurrent change; reserve with shared ledger; read backup; QA ordinary desktop/mobile/indexability, sitemap and actual link; currently not applied."
+  },
+  "queue": "Primary 20 already reconciled; existing supplemental reserve holds unchanged, do not duplicate.",
+  "blocked": "Shared publication coordination/reconciliation not verified; no fresh authorized search/analytics data, no mobile/numeric HTTP receipt. No new content or site mutation.",
+  "next": "Reconcile shared receipts, verify candidate ordinary page and live target; publish only after reservation and QA. No costs, account/security/infra changes."
+}
