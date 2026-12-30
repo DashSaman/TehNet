@@ -1,0 +1,46 @@
+{
+  "asOf": "2026-12-30 08:10 Asia/Tehran",
+  "scope": "Public nonconfidential morning health and publication reconciliation. No private accounts, metrics or host details. No new direct live write or index requests.",
+  "priorReceipt": "aec14ae8e299877caecf7062021d67c93cb61ff8",
+  "inventory": {
+    "publishedPriorVerified": 208,
+    "publishedPostSitemapOrdinary": 209,
+    "officialConnector": "Active and most recent 100 posts include one dated 30 Dec, ID 881; category count 209 (not standalone independent native enumeration)",
+    "ordinaryHomepage": "rendered public; commercial services and independent lead CTA visible, no form submission",
+    "ordinaryPostSitemap": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+    "lastmodTodayDistinct": 30,
+    "lastmodIncludesNewOne": true,
+    "qualification": "timestamp only, not count of verified substantive changes or attribution"
+  },
+  "newObserved": {
+    "id": 881,
+    "url": "https://tehnet.ir/office-lease-network-checklist/",
+    "native": "published, 588 words, original practical decision checklist with explicit hypothetical four-person scenario, links to cabling, internet acceptance, site-survey and commercial setup service",
+    "public": "ordinary public desktop shows one visible H1 height 79.1875, self-canonical, max-image-preview:large (no noindex/nofollow in observed robots meta), article decision worksheet and commercial CTA visible, no horizontal overflow, URL in ordinary sitemap",
+    "mobileAndNumericHTTP": "not independently measured in this session; no full local receipt",
+    "notDirectAgentPublish": true
+  },
+  "overnightModifiedSamples": [
+    "https://tehnet.ir/read-cable-certification-report/",
+    "https://tehnet.ir/office-guest-wifi-isolation/",
+    "https://tehnet.ir/network-help-desk-ticket-closure/",
+    "https://tehnet.ir/remote-network-support-vs-onsite/",
+    "https://tehnet.ir/restore-target-rpo-rto/"
+  ],
+  "evidence": [
+    "https://trustit.ir/network-support/",
+    "https://irannethub.com/support/",
+    "https://atanet.ir/support"
+  ],
+  "finding": "Competitors distinguish support model, response-time, visit frequency, scope and reporting. Prior service-page QA already found appropriate contract scope/CTA; compare latest revised commercial content and link exact relevant service before changes; no invented price/SLA, no repeat broad support articles. Some recent short entries merit individual useful-content review, not word-count rule.",
+  "reserve": "20 primary already reconciled; 2 narrow reserves AD System State vs full restore, Hyper-V checkpoint vs independent backup only when live dedup and shared release coordination pass; SMB same-intent hold. Microsoft primary https://learn.microsoft.com/windows-server/identity/ad-ds/manage/forest-recovery-guide/ad-forest-recovery-backing-up-system-state supports distinct task. No release without gate.",
+  "next": "Reconcile shared publication receipts and current changes before edits; desktop sample is not mobile/link/HTTP proof. Verify commercial support/installation relevance and CTA; use existing content not duplicate. No current authorized fresh analytics available; no reported ranking/traffic/lead or index claim.",
+  "counts": {
+    "newDirectPosts": 0,
+    "directLiveEdits": 0,
+    "fullyVerifiedDirectActions": 0,
+    "observedNewNativePosts": 1,
+    "observedSitemapLastmodToday": 30,
+    "indexRequests": 0
+  }
+}
