@@ -1,0 +1,220 @@
+{
+  "date_tehran": "2026-12-30 20:02",
+  "scope": "Daily end-of-day public/native reconciliation; observation not attribution; no direct mutations",
+  "direct_live_actions_today": 0,
+  "direct_publish_today": 0,
+  "direct_index_requests_today": 0,
+  "observed_new_native_today": 7,
+  "observed_new_since_17": 6,
+  "observed_new_today_is_not_completed_action_count": true,
+  "full_independent_qa_count_for_new_observed": 0,
+  "analytics": "Fresh GSC/GA4/lead data unavailable; prior limits remain; no estimated rank, lead or index claims",
+  "coordination": "Shared publication receipt/backup and reservation unavailable; recent live concurrent activity means no assumption of inactive independent publisher; do not write or duplicate.",
+  "limits": "12 articles opened at ordinary URLs, visible body/H1, canonical, robots meta and sitemap membership; destination existence in post/page sitemap is not direct HTTP or anchor verification, no mobile proof or fresh numeric HTTP; no index claim.",
+  "schedule_or_cost_changed": false,
+  "official_connected": true,
+  "post_sitemap": {
+    "prior": 209,
+    "current": 215,
+    "page_entries": 44
+  },
+  "earlier_today": {
+    "id": 881,
+    "url": "https://tehnet.ir/office-lease-network-checklist/",
+    "prior_public_desktop_verified": true
+  },
+  "new_articles": [
+    {
+      "id": 1359,
+      "url": "https://tehnet.ir/hpe-thermal-sensor-fan-iml/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 158.375,
+        "visible_article_approx_words_including_related": 382,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "rack-hot-air-recirculation",
+          "routeros-chr-restore-rehearsal",
+          "routeros-upgrade-preflight-lab",
+          "office-lease-network-checklist",
+          "office-vlan-migration-runbook",
+          "services",
+          "learn/articles"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    },
+    {
+      "id": 1357,
+      "url": "https://tehnet.ir/hpe-gen10-microsd-boot-device-inventory/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 158.375,
+        "visible_article_approx_words_including_related": 396,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "ilo-shared-port-handover",
+          "iis-host-binding-test",
+          "network-project-quote-intake-evidence",
+          "backup-missing-folder-scope",
+          "rdp-printer-redirection",
+          "vps-handover-boundaries",
+          "services",
+          "learn/articles"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    },
+    {
+      "id": 1355,
+      "url": "https://tehnet.ir/ubuntu-vpn-resolved-dns-routing-domain/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 158.375,
+        "visible_article_approx_words_including_related": 394,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "dns-cache-ttl-stale-answer",
+          "learn/mikrotik/mtcna/ip-dhcp-dns",
+          "learn/mikrotik/dhcp-dns-troubleshooting",
+          "ping-works-website-not-opening",
+          "internal-website-public-name-behavior",
+          "services/mikrotik-tehran",
+          "learn/articles/#t-dhcp-dns"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    },
+    {
+      "id": 1353,
+      "url": "https://tehnet.ir/sr-iov-vf-assignment-vm-acceptance/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 79.1875,
+        "visible_article_approx_words_including_related": 382,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "virtual-switch-port-group-parity",
+          "network-acceptance-meeting-minutes",
+          "sfp-combo-port-sharing",
+          "office-new-internet-acceptance-three-tests",
+          "network-rack-installation-acceptance-checklist",
+          "services/network-setup-tehran",
+          "services/network-tehran",
+          "learn/articles/#t-project"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    },
+    {
+      "id": 1351,
+      "url": "https://tehnet.ir/ad-replication-1722-source-destination/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 158.375,
+        "visible_article_approx_words_including_related": 386,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "windows-domain-join-dns-srv-check",
+          "learn/mikrotik/mtcna/static-routing",
+          "learn/mikrotik/mtcna/nat-masquerade",
+          "two-router-return-path",
+          "routeros-route-distance-failover-lab",
+          "services/mikrotik-tehran",
+          "services/network-support-tehran",
+          "learn/articles/#t-routing-nat"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    },
+    {
+      "id": 1349,
+      "url": "https://tehnet.ir/windows-smb-share-tcp-445-check/",
+      "status": "publish observed native",
+      "ordinary_public_desktop": {
+        "self_canonical": true,
+        "robots_meta": "max-image-preview:large",
+        "h1_count": 1,
+        "h1_visible_height_px": 158.375,
+        "visible_article_approx_words_including_related": 396,
+        "viewport_width_and_scroll_width": [
+          1348,
+          1348
+        ],
+        "in_normal_post_sitemap": true,
+        "body_links_observed": [
+          "windows-network-discovery-server-missing",
+          "windows-domain-join-dns-srv-check",
+          "iscsi-vs-smb-writers",
+          "windows-share-access-denied-permissions",
+          "windows-169254-no-dhcp-lease",
+          "windows-cmd-network-troubleshooting",
+          "services",
+          "learn/articles"
+        ],
+        "unique_destinations_in_post_or_page_sitemap": true,
+        "external_source_anchor_observed": false
+      },
+      "limitations": "No new numeric HTTP status, full per-link click/anchor test, 390px mobile test, backup or shared reservation/receipt. Not an independently verified completed action."
+    }
+  ],
+  "findings": [
+    "HPE 1359 and 1357 both use generic services path despite direct support intent; some unrelated automatic related suggestions (e.g. RouterOS training after thermal article). Narrow candidate to existing server support service, after backup and reservation; avoid changing template.",
+    "1349 TCP445 tests connectivity vs permissions and links the existing Windows Share/NTFS permission article. The previously held SMB/NTFS supplementary topic now has additional direct coverage; do not publish a second same-intent draft. Preserve both distinct troubleshooting stages.",
+    "No clickable primary source in observed article links; selected check for 1349 Microsoft guidance supports diagnosis of TCP 445 listener/route and separation of reachability from actual service/permissions. No advice to open SMB on public internet."
+  ],
+  "source_checks": [
+    {
+      "id": 1349,
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/tcp-three-way-handshake-fails",
+      "supports": "TCP 445 handshake troubleshooting and listener check"
+    }
+  ],
+  "prior_queue": "20 main actions reconciled previously, supplemental narrow candidates held. ID1299 and ID1303 improvement candidates pending; fresh posts not counted as old queue completion.",
+  "next": "Reconcile existing seven new posts against authorized publisher receipts; after shared reserve and backup prioritize relevant service CTA for HPE topics and targeted evidence links on original pages. Do not duplicate SMB/NTFS."
+}
