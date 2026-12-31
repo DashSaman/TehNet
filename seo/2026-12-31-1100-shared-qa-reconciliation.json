@@ -1,0 +1,399 @@
+{
+  "asOf": "2026-12-31 11:06 Asia/Tehran",
+  "scope": "Read-only coordination and public QA of previously applied native patch; no additional publication or modification of live website in this cycle. Local proof validation is not independent full editorial review or confirmed Google index.",
+  "p0": {
+    "REST": 200,
+    "/": 200,
+    "/services/network-support-tehran/": 200,
+    "/network-setup-tehran/": 200,
+    "/network-help-desk-ticket-closure/": 200,
+    "https://tehnet.ir/wp-sitemap.xml": 200,
+    "https://tehnet.ir/wp-sitemap-posts-post-1.xml": 200,
+    "https://tehnet.ir/wp-sitemap-posts-page-1.xml": 200,
+    "https://tehnet.ir/services/network-setup-tehran/": 200
+  },
+  "inventory": {
+    "prior0800Posts": 236,
+    "publicPosts": 242,
+    "sitemaps": {
+      "https://tehnet.ir/wp-sitemap-posts-post-1.xml": 242,
+      "https://tehnet.ir/wp-sitemap-posts-page-1.xml": 44
+    },
+    "uniqueNewToday": 27,
+    "uniqueNewSince0800": 6
+  },
+  "localProofs": [
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/gpo-drive-map-replace-user-context/",
+      "title": "چرا درایو شبکه با ورود به ویندوز پیدا می‌شود و بعد دوباره ناپدید می‌شود؟",
+      "wpId": 1361,
+      "published": "2026-12-31T01:24:14",
+      "modified": "2026-12-31T01:24:14",
+      "sitemap": true,
+      "proofHash": "ff6016ad66b590c30bfcb328604e939d427995a485dba8f58616cc7953348d0a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-network-printer-offline-status-vs-print/",
+      "title": "ویندوز پرینتر را آفلاین نشان می‌دهد ولی برگه چاپ می‌شود؛ کدام وضعیت درست است؟",
+      "wpId": 1367,
+      "published": "2026-12-31T01:27:17",
+      "modified": "2026-12-31T01:27:17",
+      "sitemap": true,
+      "proofHash": "6f980f8cb2af39ff835591e57315eaf8fd7575096a708424adb224deb68ff259",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+      "title": "چرا DHCP بعد از روشن شدن کامپیوتر BAD_ADDRESS ثبت می‌کند ولی دستگاه دومی پیدا نمی‌شود؟",
+      "wpId": 1365,
+      "published": "2026-12-31T01:26:45",
+      "modified": "2026-12-31T01:26:45",
+      "sitemap": true,
+      "proofHash": "ec47a052bdb530772a0b52df2e12bf69ed309118c47cbfd8e0571b464827ca97",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/pathping-intermediate-hop-loss-reading/",
+      "title": "چرا PathPing برای یک روتر افت بسته نشان می‌دهد ولی مقصد سالم است؟",
+      "wpId": 1369,
+      "published": "2026-12-31T01:27:50",
+      "modified": "2026-12-31T01:27:50",
+      "sitemap": true,
+      "proofHash": "5de52e03bfbe56b62d4d55265e80b3d43d5e264fb9d33fa2d5d1fe4c1f1ccc14",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/postgresql-restore-roles-owner-acceptance/",
+      "title": "چرا بکاپ PostgreSQL روی سرور تازه خطای نقش می‌دهد ولی روی سرور قبلی برمی‌گردد؟",
+      "wpId": 1363,
+      "published": "2026-12-31T01:26:10",
+      "modified": "2026-12-31T01:26:10",
+      "sitemap": true,
+      "proofHash": "13d1ce88b9716fcdc7b405a4523b218d1582308dba9fb7f4c6cc00dd508fc28b",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/exchange-online-group-expanded-message-trace/",
+      "title": "در گزارش Exchange Online وضعیت گروه Expanded است؛ چرا فقط یک همکار ایمیل را نگرفت؟",
+      "wpId": 1371,
+      "published": "2026-12-31T01:37:08",
+      "modified": "2026-12-31T01:37:08",
+      "sitemap": true,
+      "proofHash": "7b74d4d879206cbb23e26ee36ef88288129b9cf047253ac4710789d2278e777c",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/microsoft-365-dkim-signing-domain-header-check/",
+      "title": "چرا DKIM ایمیل شرکت تأیید شده اما نام دامنهٔ دیگری در امضا دیده می‌شود؟",
+      "wpId": 1373,
+      "published": "2026-12-31T01:38:17",
+      "modified": "2026-12-31T01:38:17",
+      "sitemap": true,
+      "proofHash": "dab5de7275bf139e02afc884c20a18bdcd8976d4f66ad248cd42bafab06439e3",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/dhcp-renew-rebind-lease-expiry/",
+      "title": "چرا با قطع سرور DHCP بعضی رایانه‌ها تا چند ساعت شبکه دارند؟",
+      "wpId": 1386,
+      "published": "2026-12-31T04:16:24",
+      "modified": "2026-12-31T04:16:24",
+      "sitemap": true,
+      "proofHash": "6966ca1237f8f33e8a36496e23557ba6f66f4fa00b8f95c37aa7c8959a5d2c08",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/wsus-cloned-computers-alternating-console/",
+      "title": "چرا دو رایانه بعد از نصب با یک تصویر در کنسول WSUS جای هم را می‌گیرند؟",
+      "wpId": 1388,
+      "published": "2026-12-31T04:16:30",
+      "modified": "2026-12-31T04:16:30",
+      "sitemap": true,
+      "proofHash": "f82f17f85d0ef8a033bbcdceae6aa49d0deb36ad7aa40208dc46f38f7b37a96e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/postgresql-dump-snapshot-business-cutoff/",
+      "title": "چرا سفارش ثبت‌شده پیش از پایان pg_dump در نسخهٔ بازیابی‌شده نیست؟",
+      "wpId": 1390,
+      "published": "2026-12-31T04:16:36",
+      "modified": "2026-12-31T04:16:36",
+      "sitemap": true,
+      "proofHash": "4cdce6a3b76caefecaa9188d8fa2ff5721be10e02844c09fe1a273ff412102da",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/prometheus-silent-sensor-missing-series/",
+      "title": "چرا هشدار دمای سرور بعد از قطع دادهٔ حسگر ناپدید شد؟",
+      "wpId": 1392,
+      "published": "2026-12-31T04:17:06",
+      "modified": "2026-12-31T04:17:06",
+      "sitemap": true,
+      "proofHash": "89b88f2ca3d57f2f3825ce9cf34487cc9cbbf747e08c669bb6332f6f7b20bcf9",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/cable-tester-nvp-length-calibration/",
+      "title": "چرا دستگاه تست برای یک کابل ثابت دو طول متفاوت نشان می‌دهد؟",
+      "wpId": 1394,
+      "published": "2026-12-31T04:46:42",
+      "modified": "2026-12-31T04:46:42",
+      "sitemap": true,
+      "proofHash": "5457ed2d0786c2759c535cb35a2d8cae8a080787e164afadc27d7bd3803c9159",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/linux-log-file-unlinked-disk-space/",
+      "title": "چرا پس از حذف فایل بزرگ لاگ در لینوکس فضای دیسک آزاد نشد؟",
+      "wpId": 1396,
+      "published": "2026-12-31T04:46:49",
+      "modified": "2026-12-31T04:46:49",
+      "sitemap": true,
+      "proofHash": "8b91409c5812b5f78a8fedaf6f8ca28cf0d200ed9e5c4df934b362125a2e8237",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/ansible-changed-second-run-idempotence/",
+      "title": "چرا اجرای دوم Playbook در Ansible باز هم changed نشان می‌دهد؟",
+      "wpId": 1398,
+      "published": "2026-12-31T07:11:21",
+      "modified": "2026-12-31T07:13:13",
+      "sitemap": true,
+      "proofHash": "176a90c67b54693c93ea01a4bb4e8b88c67fe3b71fff8fb5df2866219f5c99a1",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/phone-pc-port-security-address-budget/",
+      "title": "تلفن کار می‌کند اما رایانهٔ پشت آن وصل نمی‌شود؛ سهم آدرس‌های مجاز پورت را چطور بسنجیم؟",
+      "wpId": 1400,
+      "published": "2026-12-31T07:11:25",
+      "modified": "2026-12-31T07:11:25",
+      "sitemap": true,
+      "proofHash": "297bfe2b34860e30bac1d27fa774d1b1f06ebe100725e1d1489184ca29f9564e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/vm-backup-consistency-transaction-test/",
+      "title": "ماشین مجازی از بکاپ بالا آمد؛ از کجا بفهمیم تراکنش‌ها هم سالم برگشته‌اند؟",
+      "wpId": 1404,
+      "published": "2026-12-31T07:11:35",
+      "modified": "2026-12-31T07:11:35",
+      "sitemap": true,
+      "proofHash": "1d65eb278c6e094ccbb31d8a8621f8214bfb99ec23ec40d876dbe081a1196bc8",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/compose-database-startup-readiness/",
+      "title": "چرا برنامهٔ Docker Compose در شروع اول به پایگاه داده وصل نمی‌شود اما با اجرای دوباره کار می‌کند؟",
+      "wpId": 1402,
+      "published": "2026-12-31T07:11:30",
+      "modified": "2026-12-31T07:11:30",
+      "sitemap": true,
+      "proofHash": "a4673af2d3b2b2c35f6a7a4e6b8bb1c8cf8e08fe9babe54c1282626e818ac61e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/hyper-v-checkpoint-delete-avhdx-merge/",
+      "title": "چرا بعد از حذف Checkpoint در Hyper-V فضای دیسک فوراً آزاد نمی‌شود؟",
+      "wpId": 1409,
+      "published": "2026-12-31T07:23:18",
+      "modified": "2026-12-31T07:23:18",
+      "sitemap": true,
+      "proofHash": "dd4f5674ab9b890513135fdbcbabcca3624e5027815f990b1012d7252a4293e8",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/mikrotik-pcc-one-download-two-links/",
+      "title": "چرا دانلود تکی در میکروتیک با دو اینترنت از سرعت یک خط بالاتر نمی‌رود؟",
+      "wpId": 1411,
+      "published": "2026-12-31T07:23:22",
+      "modified": "2026-12-31T07:23:22",
+      "sitemap": true,
+      "proofHash": "ae8838462b0520bd94ac7035d2a9626b6d67b6891c682220e7a25d7ea46bfda0",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/snmp-interface-counter-wrap-gap/",
+      "title": "چرا نمودار مصرف لینک در SNMP وسط روز افت می‌کند؟ آزمون سرریز شمارندهٔ رابط",
+      "wpId": 1407,
+      "published": "2026-12-31T07:23:13",
+      "modified": "2026-12-31T07:23:13",
+      "sitemap": true,
+      "proofHash": "de996e8abf33d3b04796aac6d5ae9a7b70ede878db2dcbe2f9e04a77cd9858ed",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/smb-file-in-use-open-handle-owner/",
+      "title": "فایل اشتراکی در حال استفاده است؛ چه کسی هنوز آن را روی سرور ویندوز باز دارد؟",
+      "wpId": 1413,
+      "published": "2026-12-31T07:24:34",
+      "modified": "2026-12-31T07:24:34",
+      "sitemap": true,
+      "proofHash": "32cd844985a2e03cd73d15e639137aef62f45f41c9bbd3683d8054bf2a016cf6",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/hidden-ssid-office-laptop-network-profile/",
+      "title": "وای‌فای شرکت از فهرست لپ‌تاپ ناپدید شده؛ مشکل از نام مخفی است یا اتصال؟",
+      "wpId": 1416,
+      "published": "2026-12-31T10:22:55",
+      "modified": "2026-12-31T10:22:55",
+      "sitemap": true,
+      "proofHash": "f72d811adeb0da16a5b712f94e436e47cab7e8df7f79b84e8cd956cdf361049b",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/ipv4-slash31-router-transit-address-pair/",
+      "title": "چرا در یک لینک نقطه‌به‌نقطه با پیشوند ۳۱، هر دو نشانی IPv4 قابل استفاده‌اند؟",
+      "wpId": 1418,
+      "published": "2026-12-31T10:23:01",
+      "modified": "2026-12-31T10:23:01",
+      "sitemap": true,
+      "proofHash": "8a1ad77fd5f8febeecd768824d5bef8130870e42765ffe5ffc5538fc9ce5c5f1",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/edge-secure-dns-internal-name-policy-check/",
+      "title": "چرا نام داخلی شرکت در ویندوز پیدا می‌شود ولی در Edge باز نمی‌شود؟ بررسی DNS امن",
+      "wpId": 1420,
+      "published": "2026-12-31T10:23:08",
+      "modified": "2026-12-31T10:23:08",
+      "sitemap": true,
+      "proofHash": "c0a5cecc0ad3122830f1ab36e58075496907795041854f60d5809f842ecf723a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/veeam-retry-final-result-email-notifications/",
+      "title": "دو ایمیل متناقض از یک بکاپ Veeam؛ کدام تلاش نتیجهٔ نهایی را نشان می‌دهد؟",
+      "wpId": 1422,
+      "published": "2026-12-31T10:25:36",
+      "modified": "2026-12-31T10:25:36",
+      "sitemap": true,
+      "proofHash": "ce5182e6f1ef192cb168ca4144fb17b585d02d4973958372ed1f553d7d9b3eae",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/proxmox-lxc-bind-mount-restore-scope/",
+      "title": "چرا بعد از بازیابی کانتینر Proxmox فایل‌های مسیر متصل به میزبان برنمی‌گردند؟",
+      "wpId": 1424,
+      "published": "2026-12-31T10:39:12",
+      "modified": "2026-12-31T10:39:12",
+      "sitemap": true,
+      "proofHash": "1133e44fe30992defd2b08cc39367b76125854986535c04b3c72461c604e3327",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/ups-watts-va-dual-load-limits/",
+      "title": "چرا با وجود ظرفیت کافی بر حسب ولت‌آمپر، بار دفتر از توان مجاز UPS بیشتر است؟",
+      "wpId": 1426,
+      "published": "2026-12-31T10:39:18",
+      "modified": "2026-12-31T10:39:18",
+      "sitemap": true,
+      "proofHash": "cbb24be3424f082630158aa341c3a7718234f7caddf4504206af5ae2f2523083",
+      "proofFlagsAndDigestsMatch": true
+    }
+  ],
+  "directVerified": {
+    "wpId": 1303,
+    "goal": "Clarify email delivery diagnosis and support handoff with Microsoft documentation",
+    "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+    "beforeDigest": "0ccc915c35fae50beeabedb1b16925f1cfb12f312e7307a9a8e7890b94471783",
+    "afterDigest": "d7b4ffa939a26e46ee7feb247389069c744755af4aadf7066a2391e704f6112b",
+    "backupCommit": "befce26f723dffe15d384381668912aae91e6e60",
+    "priorReceipt": "bfcc47e21d106c13ff58b84990f0e6b571360baf",
+    "viewportChecks": [
+      {
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 1440,
+        "http": 200,
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": 1,
+        "heading": 1,
+        "links": [
+          1,
+          1,
+          1
+        ],
+        "overflow": false,
+        "bodyLength": 2877
+      },
+      {
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 390,
+        "http": 200,
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": 1,
+        "heading": 1,
+        "links": [
+          1,
+          1,
+          1
+        ],
+        "overflow": false,
+        "bodyLength": 2792
+      }
+    ],
+    "links": {
+      "source": 200,
+      "cta": 200,
+      "old": 200
+    },
+    "sitemap": true,
+    "nativeExactReadback": true,
+    "sharedTag": "20261231-07",
+    "sharedState": "live",
+    "proofHash": "bbdd9b9bc0501364463c941257e7b2a8b396a0720ea6cfb0b0166037cbf2da09",
+    "fullyVerified": true
+  },
+  "daily": {
+    "localNewPublications": 27,
+    "directExistingPageImprovements": 1,
+    "uniqueActions": 28,
+    "newlyReconciledThisCycle": 7,
+    "additionalDirectWritesThisCycle": 0,
+    "additionalDirectNewPostsThisCycle": 0
+  },
+  "gscAccess": {
+    "state": "authorization unavailable",
+    "freshGSC": false,
+    "ga4": "not verified",
+    "actualLeads": "not measured",
+    "indexRequests": 0
+  },
+  "next": "Daily count near upper target; publication of additional volume not justified without refreshed demand/overlap/quality evidence. Coordinate next natural cycle with shared ledger; prioritize commercial pages and verified last-mile evidence; do not replay this edit, re-reserve or re-index solely for count. Prior offline queue remains preserved.",
+  "qaNote": "Incorrect generic /sitemap_index.xml returned 404; actual WordPress /wp-sitemap.xml and post/page maps verified 200. No sitemap issue inferred from generic path."
+}
