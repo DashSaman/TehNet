@@ -1,0 +1,1316 @@
+{
+  "asOf": "2026-12-31 17:05 Asia/Tehran",
+  "scope": "Reconcile existing coordinated publications and independently check all 23 latest ordinary public pages at 1440/390. One exact official scoped native edit per site, not yet visible on ordinary public pages, no duplicate daily URL count. No new direct article; no paid actions, no cache bypass, no Google indexing requests/account/infra/theme/form changes.",
+  "p0": {
+    "REST": 200,
+    "/wp-sitemap.xml": 200,
+    "/wp-sitemap-posts-post-1.xml": 200,
+    "/wp-sitemap-posts-page-1.xml": 200,
+    "/": 200,
+    "/services/network-support-tehran/": 200,
+    "/services/network-setup-tehran/": 200,
+    "/services/": 200,
+    "/windows-wlan-report-disconnect-session-timeline/": 200,
+    "/office-wifi-acceptance-checklist/": 200
+  },
+  "priorityPages": [
+    {
+      "path": "/",
+      "title": "خدمات شبکه | راه‌اندازی شبکه و پشتیبانی شبکه – تهران نتورک | TehNet",
+      "canonical": [
+        "https://tehnet.ir/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    },
+    {
+      "path": "/services/network-support-tehran/",
+      "title": "پشتیبانی شبکه شرکت‌ها در تهران | قرارداد ماهانه و رفع خرابی",
+      "canonical": [
+        "https://tehnet.ir/services/network-support-tehran/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    },
+    {
+      "path": "/services/network-setup-tehran/",
+      "title": "راه‌اندازی شبکه شرکت در تهران | برآورد هزینه کابل‌کشی و نصب",
+      "canonical": [
+        "https://tehnet.ir/services/network-setup-tehran/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    },
+    {
+      "path": "/services/",
+      "title": "خدمات شبکه: راه‌اندازی و پشتیبانی شبکه و خدمات میکروتیک – تهران نتورک | TehNet",
+      "canonical": [
+        "https://tehnet.ir/services/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    },
+    {
+      "path": "/windows-wlan-report-disconnect-session-timeline/",
+      "title": "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز – تهران نتورک | TehNet",
+      "canonical": [
+        "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    },
+    {
+      "path": "/office-wifi-acceptance-checklist/",
+      "title": "چک‌لیست تحویل Wi-Fi دفتر به تفکیک اتاق، پوشش و رومینگ – تهران نتورک | TehNet",
+      "canonical": [
+        "https://tehnet.ir/office-wifi-acceptance-checklist/"
+      ],
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "xrobots": null
+    }
+  ],
+  "inventory": {
+    "prior1400Posts": 250,
+    "publicRESTPosts": 262,
+    "publicSitemaps": {
+      "/wp-sitemap-posts-post-1.xml": 262,
+      "/wp-sitemap-posts-page-1.xml": 44
+    },
+    "newDayUniqueLiveNativeAndProof": 47,
+    "newDayUniqueSitemapAndProof": 47,
+    "priorDirectExistingPatchVerified": 1,
+    "pendingSitemap": 0,
+    "newCohortPublicViewportPass": 12,
+    "dayUniqueTechnicalVerified": 48,
+    "newSince14": 12,
+    "additionalSitemapReconciled": 8,
+    "directNewWritesThisCycle": 1,
+    "directWritesFullyPublicVerified": 0
+  },
+  "localProofs": [
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/gpo-drive-map-replace-user-context/",
+      "title": "چرا درایو شبکه با ورود به ویندوز پیدا می‌شود و بعد دوباره ناپدید می‌شود؟",
+      "wpId": 1361,
+      "published": "2026-12-31T01:24:14",
+      "modified": "2026-12-31T01:24:14",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ff6016ad66b590c30bfcb328604e939d427995a485dba8f58616cc7953348d0a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-network-printer-offline-status-vs-print/",
+      "title": "ویندوز پرینتر را آفلاین نشان می‌دهد ولی برگه چاپ می‌شود؛ کدام وضعیت درست است؟",
+      "wpId": 1367,
+      "published": "2026-12-31T01:27:17",
+      "modified": "2026-12-31T01:27:17",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "6f980f8cb2af39ff835591e57315eaf8fd7575096a708424adb224deb68ff259",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+      "title": "چرا DHCP بعد از روشن شدن کامپیوتر BAD_ADDRESS ثبت می‌کند ولی دستگاه دومی پیدا نمی‌شود؟",
+      "wpId": 1365,
+      "published": "2026-12-31T01:26:45",
+      "modified": "2026-12-31T01:26:45",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ec47a052bdb530772a0b52df2e12bf69ed309118c47cbfd8e0571b464827ca97",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/pathping-intermediate-hop-loss-reading/",
+      "title": "چرا PathPing برای یک روتر افت بسته نشان می‌دهد ولی مقصد سالم است؟",
+      "wpId": 1369,
+      "published": "2026-12-31T01:27:50",
+      "modified": "2026-12-31T01:27:50",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "5de52e03bfbe56b62d4d55265e80b3d43d5e264fb9d33fa2d5d1fe4c1f1ccc14",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/postgresql-restore-roles-owner-acceptance/",
+      "title": "چرا بکاپ PostgreSQL روی سرور تازه خطای نقش می‌دهد ولی روی سرور قبلی برمی‌گردد؟",
+      "wpId": 1363,
+      "published": "2026-12-31T01:26:10",
+      "modified": "2026-12-31T01:26:10",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "13d1ce88b9716fcdc7b405a4523b218d1582308dba9fb7f4c6cc00dd508fc28b",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/exchange-online-group-expanded-message-trace/",
+      "title": "در گزارش Exchange Online وضعیت گروه Expanded است؛ چرا فقط یک همکار ایمیل را نگرفت؟",
+      "wpId": 1371,
+      "published": "2026-12-31T01:37:08",
+      "modified": "2026-12-31T01:37:08",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "7b74d4d879206cbb23e26ee36ef88288129b9cf047253ac4710789d2278e777c",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/microsoft-365-dkim-signing-domain-header-check/",
+      "title": "چرا DKIM ایمیل شرکت تأیید شده اما نام دامنهٔ دیگری در امضا دیده می‌شود؟",
+      "wpId": 1373,
+      "published": "2026-12-31T01:38:17",
+      "modified": "2026-12-31T01:38:17",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "dab5de7275bf139e02afc884c20a18bdcd8976d4f66ad248cd42bafab06439e3",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/dhcp-renew-rebind-lease-expiry/",
+      "title": "چرا با قطع سرور DHCP بعضی رایانه‌ها تا چند ساعت شبکه دارند؟",
+      "wpId": 1386,
+      "published": "2026-12-31T04:16:24",
+      "modified": "2026-12-31T04:16:24",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "6966ca1237f8f33e8a36496e23557ba6f66f4fa00b8f95c37aa7c8959a5d2c08",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/wsus-cloned-computers-alternating-console/",
+      "title": "چرا دو رایانه بعد از نصب با یک تصویر در کنسول WSUS جای هم را می‌گیرند؟",
+      "wpId": 1388,
+      "published": "2026-12-31T04:16:30",
+      "modified": "2026-12-31T04:16:30",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "f82f17f85d0ef8a033bbcdceae6aa49d0deb36ad7aa40208dc46f38f7b37a96e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/postgresql-dump-snapshot-business-cutoff/",
+      "title": "چرا سفارش ثبت‌شده پیش از پایان pg_dump در نسخهٔ بازیابی‌شده نیست؟",
+      "wpId": 1390,
+      "published": "2026-12-31T04:16:36",
+      "modified": "2026-12-31T04:16:36",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "4cdce6a3b76caefecaa9188d8fa2ff5721be10e02844c09fe1a273ff412102da",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/prometheus-silent-sensor-missing-series/",
+      "title": "چرا هشدار دمای سرور بعد از قطع دادهٔ حسگر ناپدید شد؟",
+      "wpId": 1392,
+      "published": "2026-12-31T04:17:06",
+      "modified": "2026-12-31T04:17:06",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "89b88f2ca3d57f2f3825ce9cf34487cc9cbbf747e08c669bb6332f6f7b20bcf9",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/cable-tester-nvp-length-calibration/",
+      "title": "چرا دستگاه تست برای یک کابل ثابت دو طول متفاوت نشان می‌دهد؟",
+      "wpId": 1394,
+      "published": "2026-12-31T04:46:42",
+      "modified": "2026-12-31T04:46:42",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "5457ed2d0786c2759c535cb35a2d8cae8a080787e164afadc27d7bd3803c9159",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/linux-log-file-unlinked-disk-space/",
+      "title": "چرا پس از حذف فایل بزرگ لاگ در لینوکس فضای دیسک آزاد نشد؟",
+      "wpId": 1396,
+      "published": "2026-12-31T04:46:49",
+      "modified": "2026-12-31T04:46:49",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "8b91409c5812b5f78a8fedaf6f8ca28cf0d200ed9e5c4df934b362125a2e8237",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/ansible-changed-second-run-idempotence/",
+      "title": "چرا اجرای دوم Playbook در Ansible باز هم changed نشان می‌دهد؟",
+      "wpId": 1398,
+      "published": "2026-12-31T07:11:21",
+      "modified": "2026-12-31T07:13:13",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "176a90c67b54693c93ea01a4bb4e8b88c67fe3b71fff8fb5df2866219f5c99a1",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/phone-pc-port-security-address-budget/",
+      "title": "تلفن کار می‌کند اما رایانهٔ پشت آن وصل نمی‌شود؛ سهم آدرس‌های مجاز پورت را چطور بسنجیم؟",
+      "wpId": 1400,
+      "published": "2026-12-31T07:11:25",
+      "modified": "2026-12-31T07:11:25",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "297bfe2b34860e30bac1d27fa774d1b1f06ebe100725e1d1489184ca29f9564e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/vm-backup-consistency-transaction-test/",
+      "title": "ماشین مجازی از بکاپ بالا آمد؛ از کجا بفهمیم تراکنش‌ها هم سالم برگشته‌اند؟",
+      "wpId": 1404,
+      "published": "2026-12-31T07:11:35",
+      "modified": "2026-12-31T07:11:35",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "1d65eb278c6e094ccbb31d8a8621f8214bfb99ec23ec40d876dbe081a1196bc8",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/compose-database-startup-readiness/",
+      "title": "چرا برنامهٔ Docker Compose در شروع اول به پایگاه داده وصل نمی‌شود اما با اجرای دوباره کار می‌کند؟",
+      "wpId": 1402,
+      "published": "2026-12-31T07:11:30",
+      "modified": "2026-12-31T07:11:30",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "a4673af2d3b2b2c35f6a7a4e6b8bb1c8cf8e08fe9babe54c1282626e818ac61e",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/hyper-v-checkpoint-delete-avhdx-merge/",
+      "title": "چرا بعد از حذف Checkpoint در Hyper-V فضای دیسک فوراً آزاد نمی‌شود؟",
+      "wpId": 1409,
+      "published": "2026-12-31T07:23:18",
+      "modified": "2026-12-31T07:23:18",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "dd4f5674ab9b890513135fdbcbabcca3624e5027815f990b1012d7252a4293e8",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/mikrotik-pcc-one-download-two-links/",
+      "title": "چرا دانلود تکی در میکروتیک با دو اینترنت از سرعت یک خط بالاتر نمی‌رود؟",
+      "wpId": 1411,
+      "published": "2026-12-31T07:23:22",
+      "modified": "2026-12-31T07:23:22",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ae8838462b0520bd94ac7035d2a9626b6d67b6891c682220e7a25d7ea46bfda0",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/snmp-interface-counter-wrap-gap/",
+      "title": "چرا نمودار مصرف لینک در SNMP وسط روز افت می‌کند؟ آزمون سرریز شمارندهٔ رابط",
+      "wpId": 1407,
+      "published": "2026-12-31T07:23:13",
+      "modified": "2026-12-31T07:23:13",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "de996e8abf33d3b04796aac6d5ae9a7b70ede878db2dcbe2f9e04a77cd9858ed",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/smb-file-in-use-open-handle-owner/",
+      "title": "فایل اشتراکی در حال استفاده است؛ چه کسی هنوز آن را روی سرور ویندوز باز دارد؟",
+      "wpId": 1413,
+      "published": "2026-12-31T07:24:34",
+      "modified": "2026-12-31T07:24:34",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "32cd844985a2e03cd73d15e639137aef62f45f41c9bbd3683d8054bf2a016cf6",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+      "title": "تشخیص وضعیت تحویل پیام با Message trace برای ارجاع پشتیبانی",
+      "wpId": 1303,
+      "published": "2026-12-29T18:57:38",
+      "modified": "2026-12-31T08:11:44",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "bbdd9b9bc0501364463c941257e7b2a8b396a0720ea6cfb0b0166037cbf2da09",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/hidden-ssid-office-laptop-network-profile/",
+      "title": "وای‌فای شرکت از فهرست لپ‌تاپ ناپدید شده؛ مشکل از نام مخفی است یا اتصال؟",
+      "wpId": 1416,
+      "published": "2026-12-31T10:22:55",
+      "modified": "2026-12-31T10:22:55",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "f72d811adeb0da16a5b712f94e436e47cab7e8df7f79b84e8cd956cdf361049b",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/ipv4-slash31-router-transit-address-pair/",
+      "title": "چرا در یک لینک نقطه‌به‌نقطه با پیشوند ۳۱، هر دو نشانی IPv4 قابل استفاده‌اند؟",
+      "wpId": 1418,
+      "published": "2026-12-31T10:23:01",
+      "modified": "2026-12-31T10:23:01",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "8a1ad77fd5f8febeecd768824d5bef8130870e42765ffe5ffc5538fc9ce5c5f1",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/edge-secure-dns-internal-name-policy-check/",
+      "title": "چرا نام داخلی شرکت در ویندوز پیدا می‌شود ولی در Edge باز نمی‌شود؟ بررسی DNS امن",
+      "wpId": 1420,
+      "published": "2026-12-31T10:23:08",
+      "modified": "2026-12-31T10:23:08",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "c0a5cecc0ad3122830f1ab36e58075496907795041854f60d5809f842ecf723a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/veeam-retry-final-result-email-notifications/",
+      "title": "دو ایمیل متناقض از یک بکاپ Veeam؛ کدام تلاش نتیجهٔ نهایی را نشان می‌دهد؟",
+      "wpId": 1422,
+      "published": "2026-12-31T10:25:36",
+      "modified": "2026-12-31T10:25:36",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ce5182e6f1ef192cb168ca4144fb17b585d02d4973958372ed1f553d7d9b3eae",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/proxmox-lxc-bind-mount-restore-scope/",
+      "title": "چرا بعد از بازیابی کانتینر Proxmox فایل‌های مسیر متصل به میزبان برنمی‌گردند؟",
+      "wpId": 1424,
+      "published": "2026-12-31T10:39:12",
+      "modified": "2026-12-31T10:39:12",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "1133e44fe30992defd2b08cc39367b76125854986535c04b3c72461c604e3327",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-10",
+      "url": "https://tehnet.ir/ups-watts-va-dual-load-limits/",
+      "title": "چرا با وجود ظرفیت کافی بر حسب ولت‌آمپر، بار دفتر از توان مجاز UPS بیشتر است؟",
+      "wpId": 1426,
+      "published": "2026-12-31T10:39:18",
+      "modified": "2026-12-31T10:39:18",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "cbb24be3424f082630158aa341c3a7718234f7caddf4504206af5ae2f2523083",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/windows-share-1219-existing-session-check/",
+      "title": "خطای ۱۲۱۹ ویندوز هنگام باز کردن پوشهٔ دوم روی همان سرور از کجاست؟",
+      "wpId": 1430,
+      "published": "2026-12-31T13:18:46",
+      "modified": "2026-12-31T13:18:46",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "5ff1e1a112b3a6045c69d473a94aef703bbf23ac451ffc22e41788fd4f602f7c",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/unison-two-replica-file-conflict-check/",
+      "title": "دو نسخهٔ یک فایل در Unison تغییر کرده‌اند؛ چرا همگام‌سازی متوقف می‌شود؟",
+      "wpId": 1428,
+      "published": "2026-12-31T13:18:39",
+      "modified": "2026-12-31T13:18:39",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "f2a685cbbfc05a44a7ce38fb3509ab38e53a0b5a2b6d2ce7b2a3948ab17cc36d",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/office-wifi-policy-profile-returns-after-forget/",
+      "title": "چرا شبکهٔ وای‌فای شرکت پس از حذف از لپ‌تاپ دوباره در فهرست ذخیره‌شده دیده می‌شود؟",
+      "wpId": 1432,
+      "published": "2026-12-31T13:18:54",
+      "modified": "2026-12-31T13:18:54",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "4c495f2a96a3723943dfa75bb19b1ccf795c299b1c0d3f0c5139d969a378d39d",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+      "title": "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز",
+      "wpId": 1434,
+      "published": "2026-12-31T13:19:01",
+      "modified": "2026-12-31T13:19:01",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "abe740ff7ec7b5ff2053449bab17fadad8dee10825ac58c365b151c1d2a52dad",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/sftp-resume-partial-file-source-version-match/",
+      "title": "دانلود SFTP نیمه‌کاره ماند؛ چه زمانی ادامهٔ فایل به نسخهٔ خراب منجر می‌شود؟",
+      "wpId": 1438,
+      "published": "2026-12-31T13:27:02",
+      "modified": "2026-12-31T13:27:02",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "93e8d8a5cc6a11a75ed13c2a3aeecb3f8471b3eb6023b17423725a1fa8912da6",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/postgresql-statement-time-total-mean-call-count/",
+      "title": "در PostgreSQL کدام پرس‌وجو را اول بررسی کنیم؛ کندترین اجرا یا بیشترین زمان کل؟",
+      "wpId": 1440,
+      "published": "2026-12-31T13:27:09",
+      "modified": "2026-12-31T13:27:09",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ad0548af38cd3ec324858b174a8c80d9bcf066fe8f87b0cfe14cbe71a0190e48",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/mac-ethernet-wifi-service-order-office-check/",
+      "title": "مک‌بوک به کابل و وای‌فای وصل است؛ اولویت شبکه را کجا ببینیم؟",
+      "wpId": 1436,
+      "published": "2026-12-31T13:26:55",
+      "modified": "2026-12-31T13:26:55",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "b703dae33625e190d4db3416b649afcdb0958eb396633790240baa9d1861e843",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-13",
+      "url": "https://tehnet.ir/prometheus-blackbox-scrape-up-probe-failed/",
+      "title": "در Prometheus چرا up یک است ولی probe_success صفر؟",
+      "wpId": 1442,
+      "published": "2026-12-31T13:33:02",
+      "modified": "2026-12-31T13:33:02",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "b4a683e6e7f3a8c9419ec33a779e8a3a29ced28f161989cff02dd96defe160fa",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+      "title": "بعد از تغییر نیم‌سرور، چرا فهرست NS دامنه با ارجاع دامنهٔ بالادست فرق دارد؟",
+      "wpId": 1444,
+      "published": "2026-12-31T16:17:05",
+      "modified": "2026-12-31T16:17:05",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "1d8ade6e54be38904d582e56f17d3d0f87fe1a7e85d25e398a15081f51beaf3f",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/windows-smb-negotiated-dialect-per-share/",
+      "title": "نسخهٔ واقعی SMB را برای همان پوشهٔ اشتراکی ویندوز چطور ببینیم؟",
+      "wpId": 1448,
+      "published": "2026-12-31T16:17:18",
+      "modified": "2026-12-31T16:17:18",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "7ba8cc03e4cce8873ed6003207cee02140f9773d38a96ae499b3394c149ef17a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/s3-object-lock-version-identity-backup/",
+      "title": "چرا با وجود Object Lock محتوای فایل پشتیبان در S3 عوض شده است؟",
+      "wpId": 1450,
+      "published": "2026-12-31T16:17:26",
+      "modified": "2026-12-31T16:17:26",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "4381523992ca5f4c46333602d047a6d77006117375a36ba2435d7f393346bb0a",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/mysql-dump-restore-routines-events-inventory/",
+      "title": "چرا پس از بازیابی MySQL جدول‌ها برگشته‌اند اما روال‌ها و کارهای زمان‌بندی‌شده غایب‌اند؟",
+      "wpId": 1446,
+      "published": "2026-12-31T16:17:12",
+      "modified": "2026-12-31T16:19:25",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "a77181b1f79ce113b37e57d8cf36581a0fb089a374ca2eb4e1c656cac142181c",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "title": "رویداد ۴۰۱۳ بعد از روشن شدن کنترل‌کنندهٔ دامنه؛ تأخیر موقت است یا مشکل ادامه دارد؟",
+      "wpId": 1453,
+      "published": "2026-12-31T16:22:04",
+      "modified": "2026-12-31T16:22:04",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "7e33fb4c8991979f5147e0b637ea207357f26a6ca240e34e120815baa9f9d9b4",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/kvm-libvirt-session-system-empty-list/",
+      "title": "چرا فهرست ماشین‌های KVM در virt-manager و virsh یکسان نیست؟",
+      "wpId": 1455,
+      "published": "2026-12-31T16:22:13",
+      "modified": "2026-12-31T16:22:13",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "17d8385faf7e79c45694c8f9a1931ff00ad15a957279a5eb0b6adee17e51978c",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/docker-vmm-mac-amd64-vs-arm64-test/",
+      "title": "چرا یک ایمیج در Docker VMM روی مک با تراشهٔ اپل کند اجرا می‌شود؟",
+      "wpId": 1457,
+      "published": "2026-12-31T16:22:21",
+      "modified": "2026-12-31T16:22:21",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "2223d4a7f4153eb553093b39d4c1a5ace99b4f7278c1aaa4daad92915bd894c3",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/ad-home-directory-home-drive-mismatch/",
+      "title": "پوشهٔ شخصی کاربر روی سرور هست؛ چرا درایو خانگی او در ویندوز دیده نمی‌شود؟",
+      "wpId": 1461,
+      "published": "2026-12-31T16:25:44",
+      "modified": "2026-12-31T16:25:44",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "19d551dce933b8dff456f7b17f368907c879fe8d4c2082e371b6cb50a5b39a8f",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/time-uptime-vs-successful-requests/",
+      "title": "چرا با وجود آپتایم خوب، درخواست‌های کاربران در ساعت شلوغی شکست می‌خورند؟",
+      "wpId": 1459,
+      "published": "2026-12-31T16:25:36",
+      "modified": "2026-12-31T16:25:36",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "8055a867a37323253e998f262691587c80bcfc649ce8cbc6c4b0776e0cc117c0",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/hyper-v-dynamic-memory-cold-start-ram/",
+      "title": "چرا ماشین Hyper-V با وجود حافظهٔ پویا از حالت خاموش روشن نمی‌شود؟",
+      "wpId": 1463,
+      "published": "2026-12-31T16:25:51",
+      "modified": "2026-12-31T16:25:51",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "e549fe22ea10c15b8caeb6e4e9982b9e8fb12589f6b1a63d012647aac5982893",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/syslog-pri-facility-severity-reading/",
+      "title": "چرا عدد اول دو پیام Syslog با شدت خطای یکسان فرق می‌کند؟",
+      "wpId": 1465,
+      "published": "2026-12-31T16:28:04",
+      "modified": "2026-12-31T16:28:04",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "ef314fe155239163dd07f23585273f5c5ecbe1f5dda78b76a1f05788c427fbfd",
+      "proofFlagsAndDigestsMatch": true
+    },
+    {
+      "tag": "20261231-16",
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "title": "چرا ویندوز با وجود RAM آزاد هشدار کمبود حافظه می‌دهد؟",
+      "wpId": 1467,
+      "published": "2026-12-31T16:28:11",
+      "modified": "2026-12-31T16:28:11",
+      "sitemap": true,
+      "state": "live",
+      "proofHash": "bb6a761ab0937025497f1971afdd4a94457f3be87d322315c6b1e87cc1729d77",
+      "proofFlagsAndDigestsMatch": true
+    }
+  ],
+  "cohortPublicQA": [
+    {
+      "url": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "بعد از تغییر نیم‌سرور، چرا فهرست NS دامنه با ارجاع دامنهٔ بالادست فرق دارد؟"
+          ],
+          "articleWords": 315,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "بعد از تغییر نیم‌سرور، چرا فهرست NS دامنه با ارجاع دامنهٔ بالادست فرق دارد؟"
+          ],
+          "articleWords": 315,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/windows-smb-negotiated-dialect-per-share/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-smb-negotiated-dialect-per-share/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "نسخهٔ واقعی SMB را برای همان پوشهٔ اشتراکی ویندوز چطور ببینیم؟"
+          ],
+          "articleWords": 333,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-smb-negotiated-dialect-per-share/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "نسخهٔ واقعی SMB را برای همان پوشهٔ اشتراکی ویندوز چطور ببینیم؟"
+          ],
+          "articleWords": 333,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/s3-object-lock-version-identity-backup/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/s3-object-lock-version-identity-backup/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا با وجود Object Lock محتوای فایل پشتیبان در S3 عوض شده است؟"
+          ],
+          "articleWords": 329,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/network-support-tehran/",
+            "https://tehnet.ir/services/remote-support/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/s3-object-lock-version-identity-backup/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا با وجود Object Lock محتوای فایل پشتیبان در S3 عوض شده است؟"
+          ],
+          "articleWords": 329,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/network-support-tehran/",
+            "https://tehnet.ir/services/remote-support/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/mysql-dump-restore-routines-events-inventory/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/mysql-dump-restore-routines-events-inventory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا پس از بازیابی MySQL جدول‌ها برگشته‌اند اما روال‌ها و کارهای زمان‌بندی‌شده غایب‌اند؟"
+          ],
+          "articleWords": 330,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/network-support-tehran/",
+            "https://tehnet.ir/services/remote-support/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/mysql-dump-restore-routines-events-inventory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا پس از بازیابی MySQL جدول‌ها برگشته‌اند اما روال‌ها و کارهای زمان‌بندی‌شده غایب‌اند؟"
+          ],
+          "articleWords": 330,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/network-support-tehran/",
+            "https://tehnet.ir/services/remote-support/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "رویداد ۴۰۱۳ بعد از روشن شدن کنترل‌کنندهٔ دامنه؛ تأخیر موقت است یا مشکل ادامه دارد؟"
+          ],
+          "articleWords": 323,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "رویداد ۴۰۱۳ بعد از روشن شدن کنترل‌کنندهٔ دامنه؛ تأخیر موقت است یا مشکل ادامه دارد؟"
+          ],
+          "articleWords": 323,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/kvm-libvirt-session-system-empty-list/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/kvm-libvirt-session-system-empty-list/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا فهرست ماشین‌های KVM در virt-manager و virsh یکسان نیست؟"
+          ],
+          "articleWords": 345,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/kvm-libvirt-session-system-empty-list/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا فهرست ماشین‌های KVM در virt-manager و virsh یکسان نیست؟"
+          ],
+          "articleWords": 345,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/docker-vmm-mac-amd64-vs-arm64-test/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/docker-vmm-mac-amd64-vs-arm64-test/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا یک ایمیج در Docker VMM روی مک با تراشهٔ اپل کند اجرا می‌شود؟"
+          ],
+          "articleWords": 328,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/docker-vmm-mac-amd64-vs-arm64-test/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا یک ایمیج در Docker VMM روی مک با تراشهٔ اپل کند اجرا می‌شود؟"
+          ],
+          "articleWords": 328,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/ad-home-directory-home-drive-mismatch/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/ad-home-directory-home-drive-mismatch/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "پوشهٔ شخصی کاربر روی سرور هست؛ چرا درایو خانگی او در ویندوز دیده نمی‌شود؟"
+          ],
+          "articleWords": 348,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/ad-home-directory-home-drive-mismatch/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "پوشهٔ شخصی کاربر روی سرور هست؛ چرا درایو خانگی او در ویندوز دیده نمی‌شود؟"
+          ],
+          "articleWords": 348,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/time-uptime-vs-successful-requests/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/time-uptime-vs-successful-requests/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا با وجود آپتایم خوب، درخواست‌های کاربران در ساعت شلوغی شکست می‌خورند؟"
+          ],
+          "articleWords": 335,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/time-uptime-vs-successful-requests/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا با وجود آپتایم خوب، درخواست‌های کاربران در ساعت شلوغی شکست می‌خورند؟"
+          ],
+          "articleWords": 335,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/hyper-v-dynamic-memory-cold-start-ram/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/hyper-v-dynamic-memory-cold-start-ram/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا ماشین Hyper-V با وجود حافظهٔ پویا از حالت خاموش روشن نمی‌شود؟"
+          ],
+          "articleWords": 352,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/hyper-v-dynamic-memory-cold-start-ram/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا ماشین Hyper-V با وجود حافظهٔ پویا از حالت خاموش روشن نمی‌شود؟"
+          ],
+          "articleWords": 352,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/syslog-pri-facility-severity-reading/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/syslog-pri-facility-severity-reading/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا عدد اول دو پیام Syslog با شدت خطای یکسان فرق می‌کند؟"
+          ],
+          "articleWords": 342,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/syslog-pri-facility-severity-reading/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا عدد اول دو پیام Syslog با شدت خطای یکسان فرق می‌کند؟"
+          ],
+          "articleWords": 342,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    },
+    {
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "viewports": [
+        {
+          "width": 1440,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا ویندوز با وجود RAM آزاد هشدار کمبود حافظه می‌دهد؟"
+          ],
+          "articleWords": 328,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        },
+        {
+          "width": 390,
+          "http": 200,
+          "canonical": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": [
+            "چرا ویندوز با وجود RAM آزاد هشدار کمبود حافظه می‌دهد؟"
+          ],
+          "articleWords": 328,
+          "headingCount": 3,
+          "cta": [
+            "https://tehnet.ir/services/mikrotik-tehran/"
+          ],
+          "external": [],
+          "overflow": false
+        }
+      ]
+    }
+  ],
+  "observations": [
+    "8 previously sitemap-pending now reconciled; all 12 new ordinary pages pass basic technical QA; no clickable primary external links detected in article selector, CTA present but predominantly generic.",
+    "Mismatch: DNS Event 4013 and Windows committed-memory article both link to MikroTik service, not a directly evidenced service match. Check template-vs-body provenance first; no broad template changes. Candidate authoritative sources recorded; if suitable later, narrow contextual support link with official backup/reservation/gates."
+  ],
+  "directPatch": {
+    "wpId": 1434,
+    "url": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+    "goal": "ارجاع دلیل پایان نشست بی‌سیم به پشتیبان سازمانی",
+    "beforeCommit": "ba7cd7e26a6d149dcd3503ad5af97ab448669850",
+    "reservation": {
+      "tag": "20261231-16",
+      "heading": "ارجاع دلیل پایان نشست بی‌سیم به پشتیبان سازمانی",
+      "state": "reserved; returncode verified; do not re-reserve or verify until normal public body marker and source/CTA/old links visible"
+    },
+    "nativeMatchOnce": true,
+    "nativeStatus": "publish",
+    "nativeExactReadback": true,
+    "beforeDigest": "555aa14bd6df93a136336cb77f07a37fbdb705e95fb81c8f028048014f292ce6",
+    "afterDigest": "22a0b129c83b54c962575f5468e0acac8142222802aeae2692ecad5bf5b33430",
+    "nativeAfter": "<!-- wp:paragraph -->\n<p>جلسه ساعت ده و دوازده دقیقه قطع شده و تا رسیدن مسئول شبکه، وای‌فای دوباره وصل است. آزمایش سرعت در این لحظه وضع زمان حادثه را نشان نمی‌دهد. پیش از بستن درخواست، ساعت نمایش‌داده‌شده در لپ‌تاپ، محل نشستن کاربر و زمان قطع صدا از دید نفر دوم را بنویسید. برای خواندن گزارش، ساعت‌ها را به یک منطقهٔ زمانی برگردانید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">نشست درست را پیدا کنید</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>در ویندوز ۱۰ یا ۱۱، مسئول مجاز می‌تواند در خط فرمان با دسترسی مدیریتی دستور netsh wlan show wlanreport را اجرا کند. مسیر فایل گزارش محلی در خروجی ظاهر می‌شود. گزارش رویدادهای بی‌سیم سه روز اخیر را بر اساس نشست دسته‌بندی می‌کند. در نمودار خلاصه، رویداد نزدیک ساعت حادثه را انتخاب و زمان شروع، مدت و دلیل قطع همان نشست را در بخش Wireless Sessions بررسی کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">اگر ساعت‌ها به هم نخوردند</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>فرض کنید جلسه در ساعت ده و دوازده دقیقه متوقف شده، ولی نشست فعال از ده تا ده و چهل ادامه یافته است. در این صورت گزارش در ساعت ده و دوازده دقیقه پایان ارتباط بی‌سیم را نشان نمی‌دهد. وضعیت دسترسی به شبکهٔ داخلی و سرویس جلسه را در همان دقیقه جست‌وجو کنید. باقی ماندن یک نشست، کیفیت مناسب تبادل صدا در همهٔ لحظه‌های آن را هم تضمین نمی‌کند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>چه چیزی برای پیگیری کافی است؟</strong><br>اگر رویداد قطع و اتصال مجدد با ساعت مشکل هم‌زمان است، دلیل ثبت‌شده و مدت فاصله تا نشست بعدی را همراه محل دستگاه به مسئول شبکه بدهید. همین بازه را با لپ‌تاپ دوم در همان اتاق تطبیق دهید. گزارش کامل می‌تواند نام حساب، مشخصات دستگاه و شبکه‌های اطراف را در بر داشته باشد. فقط سطرهای لازم را پس از پوشاندن مشخصات شخصی به پرونده اضافه کنید.<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/office-wifi-acceptance-checklist/\">چک‌لیست تحویل Wi-Fi دفتر به تفکیک اتاق، پوشش و رومینگ</a></p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><a href=\"https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report\">راهنمای رسمی تحلیل گزارش بی‌سیم ویندوز</a> بخش‌های دلیل قطع و مدت نشست را توضیح می‌دهد. اگر با تطبیق زمان و محدودهٔ اثر هنوز منشأ مشکل مشخص نیست، برای <a href=\"https://tehnet.ir/services/network-support-tehran/\">درخواست بررسی پشتیبانی شبکهٔ شرکت</a> خلاصهٔ زمان حادثه، محل دستگاه، وضعیت دستگاه دوم و سطر پاک‌سازی‌شدهٔ گزارش را ارسال کنید؛ گزارش کامل یا اطلاعات محرمانه لازم نیست.</p>\n<!-- /wp:paragraph -->",
+    "publicBefore": [
+      {
+        "width": 1440,
+        "http": 200,
+        "canonical": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": [
+          "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز"
+        ],
+        "articleWords": 363,
+        "markerCount": 0,
+        "source": 0,
+        "cta": 0,
+        "old": 1,
+        "related": null,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "http": 200,
+        "canonical": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": [
+          "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز"
+        ],
+        "articleWords": 363,
+        "markerCount": 0,
+        "source": 0,
+        "cta": 0,
+        "old": 1,
+        "related": null,
+        "overflow": false
+      }
+    ],
+    "publicAfter": [
+      {
+        "width": 1440,
+        "http": 200,
+        "canonical": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": [
+          "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز"
+        ],
+        "articleWords": 363,
+        "markerCount": 0,
+        "source": 0,
+        "cta": 0,
+        "old": 1,
+        "related": null,
+        "overflow": false
+      },
+      {
+        "width": 390,
+        "http": 200,
+        "canonical": "https://tehnet.ir/windows-wlan-report-disconnect-session-timeline/",
+        "robots": [
+          "max-image-preview:large"
+        ],
+        "h1": [
+          "وای‌فای لپ‌تاپ چه ساعتی قطع شد؟ خواندن دلیل پایان نشست در گزارش ویندوز"
+        ],
+        "articleWords": 363,
+        "markerCount": 0,
+        "source": 0,
+        "cta": 0,
+        "old": 1,
+        "related": null,
+        "overflow": false
+      }
+    ],
+    "linkTargets": {
+      "source": "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report",
+      "sourceStatus": 200,
+      "cta": "https://tehnet.ir/services/network-support-tehran/",
+      "ctaStatus": 200,
+      "old": "https://tehnet.ir/office-wifi-acceptance-checklist/",
+      "oldStatus": 200
+    },
+    "sitemap": true,
+    "fullyVerified": false,
+    "state": "NATIVE_PATCH_STORED_PUBLIC_MARKER_NOT_YET_VISIBLE; HOLD NATURAL CACHE, NO REPLAY",
+    "sources": [
+      "https://support.microsoft.com/en-us/windows/experience/connectivity-networking/analyze-the-wireless-network-report"
+    ]
+  },
+  "searchSample": {
+    "query": "قرارداد پشتیبانی شبکه سازمانی تهران رفع قطعی وای فای شرکت",
+    "sample": "Current web-research retrieval: TehNet absent from returned six samples; competitors emphasize contracts and scope. No inference about Google position or total indexing.",
+    "competitors": [
+      "https://www.parag.pro/services/network-support",
+      "https://varianet.ir/services/network-support/"
+    ]
+  },
+  "nextQualityCandidates": [
+    {
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-dns-event-id-4013",
+      "problem": "MikroTik CTA not relevant to AD-integrated DNS startup; investigate existing native post/template before scoped source and link correction."
+    },
+    {
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "problem": "MikroTik CTA not relevant to Windows commit limits; investigate source/body before scoped link correction."
+    }
+  ],
+  "analytics": {
+    "newGSC": false,
+    "ga4": "not verified",
+    "actualLeads": "not measured",
+    "indexRequests": 0
+  },
+  "next": "At next natural cycle inspect exact ordinary URL at 1440/390; marker once, source/CTA/old (and MyTel related) links visible, selfcanonical/indexable/no overflow/status200/sitemap and targets200; native raw exact after and saved backup proof. If pass, use existing reservation only, save actual proof, gap_queue.py verify once. Do not rewrite, replay, purge, bypass or index. Do not count same URL twice. Above numerical daily target; prioritize quality, conversion, measurement over expansion."
+}
