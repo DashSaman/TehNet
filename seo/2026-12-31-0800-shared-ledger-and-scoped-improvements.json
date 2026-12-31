@@ -1,0 +1,742 @@
+{
+  "asOf": "2026-12-31 08:14 Asia/Tehran",
+  "scope": "Reconcile existing coordinated publications and one scoped existing-post edit per site; proof flags and public inventory are not independent all-article editorial review or confirmed Google indexing. No paid actions, account, infrastructure, template, security changes or form submissions.",
+  "inventory": {
+    "prior30Dec20": 215,
+    "publicPosts": 236,
+    "publicPageSitemap": 44,
+    "publicRESTTotal": 236,
+    "newTodayUnique": 21,
+    "publishedDatesAndSitemapMatching": 21,
+    "localProofHashAndFlagsMatching": 21,
+    "prior30DecSevenRecovered": 7
+  },
+  "p0": [
+    {
+      "url": "https://tehnet.ir/",
+      "status": 200,
+      "final": "https://tehnet.ir/",
+      "locs": null,
+      "mwiInSitemap": null,
+      "canonical": "https://tehnet.ir/",
+      "h1": 1,
+      "noindex": false,
+      "xrobots": null,
+      "total": null,
+      "rest": null
+    },
+    {
+      "url": "https://tehnet.ir/services/network-support-tehran/",
+      "status": 200,
+      "final": "https://tehnet.ir/services/network-support-tehran/",
+      "locs": null,
+      "mwiInSitemap": null,
+      "canonical": "https://tehnet.ir/services/network-support-tehran/",
+      "h1": 1,
+      "noindex": false,
+      "xrobots": null,
+      "total": null,
+      "rest": null
+    },
+    {
+      "url": "https://tehnet.ir/services/network-setup-tehran/",
+      "status": 200,
+      "final": "https://tehnet.ir/services/network-setup-tehran/",
+      "locs": null,
+      "mwiInSitemap": null,
+      "canonical": "https://tehnet.ir/services/network-setup-tehran/",
+      "h1": 1,
+      "noindex": false,
+      "xrobots": null,
+      "total": null,
+      "rest": null
+    },
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "status": 200,
+      "final": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+      "locs": 236,
+      "mwiInSitemap": false,
+      "canonical": {},
+      "h1": null,
+      "noindex": null,
+      "xrobots": null,
+      "total": null,
+      "rest": null
+    },
+    {
+      "url": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+      "status": 200,
+      "final": "https://tehnet.ir/wp-sitemap-posts-page-1.xml",
+      "locs": 44,
+      "mwiInSitemap": false,
+      "canonical": {},
+      "h1": null,
+      "noindex": null,
+      "xrobots": null,
+      "total": null,
+      "rest": null
+    },
+    {
+      "url": "https://tehnet.ir/wp-json/wp/v2/posts?per_page=1&_fields=id,link,date",
+      "status": 200,
+      "final": "https://tehnet.ir/wp-json/wp/v2/posts?per_page=1&_fields=id,link,date",
+      "locs": null,
+      "mwiInSitemap": null,
+      "canonical": {},
+      "h1": null,
+      "noindex": null,
+      "xrobots": "noindex",
+      "total": "236",
+      "rest": "[{\"id\":1413,\"date\":\"2026-12-31T07:24:34\",\"link\":\"https:\\/\\/tehnet.ir\\/smb-file-in-use-open-handle-owner\\/\"}]"
+    }
+  ],
+  "localProofToday": [
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/gpo-drive-map-replace-user-context/",
+      "proofFilename": "T0045-verified.json",
+      "proofSha256": "ff6016ad66b590c30bfcb328604e939d427995a485dba8f58616cc7953348d0a",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "e69560754a98e3e2c340fcb2e66deec397833b2e010beb07fb42c385d6e17b7f",
+      "after": "528e559e88a09ba74938ebeb60b1785ea58f1a8184dd4a54f6ae6b66cae9d49b",
+      "publicSitemap": true,
+      "wpId": 1361,
+      "date": "2026-12-31T01:24:14",
+      "modified": "2026-12-31T01:24:14"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-network-printer-offline-status-vs-print/",
+      "proofFilename": "T0381-verified.json",
+      "proofSha256": "6f980f8cb2af39ff835591e57315eaf8fd7575096a708424adb224deb68ff259",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "d61c0f3c18543fa7ac80c803ee096da8bc55ebc88c6056e960dfcfdf5e07291d",
+      "after": "f5becdad1201e5f8d47cc1bf62d80a9a2462d909beee8b1652e0c8ee4ef03a43",
+      "publicSitemap": true,
+      "wpId": 1367,
+      "date": "2026-12-31T01:27:17",
+      "modified": "2026-12-31T01:27:17"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+      "proofFilename": "T0164-verified.json",
+      "proofSha256": "ec47a052bdb530772a0b52df2e12bf69ed309118c47cbfd8e0571b464827ca97",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "f5fde94f78ecea859d9fcf13684503bee7fada39f8880104a2336415ce96cdbb",
+      "after": "fc23370138aadfc4ad7f99c67f575eef69167ad6ca63b0b8a31f3a261bffd36c",
+      "publicSitemap": true,
+      "wpId": 1365,
+      "date": "2026-12-31T01:26:45",
+      "modified": "2026-12-31T01:26:45"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/pathping-intermediate-hop-loss-reading/",
+      "proofFilename": "T0471-verified.json",
+      "proofSha256": "5de52e03bfbe56b62d4d55265e80b3d43d5e264fb9d33fa2d5d1fe4c1f1ccc14",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "00fb1af5d3b681fedc69d16d05f7f6b2900c0cbf29542a8f368b0355c81029f4",
+      "after": "75823a1c49411fdbdf2499bcfbc6255c1e771dbbfa114acdc2744a96e7410df0",
+      "publicSitemap": true,
+      "wpId": 1369,
+      "date": "2026-12-31T01:27:50",
+      "modified": "2026-12-31T01:27:50"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/postgresql-restore-roles-owner-acceptance/",
+      "proofFilename": "T0056-verified.json",
+      "proofSha256": "13d1ce88b9716fcdc7b405a4523b218d1582308dba9fb7f4c6cc00dd508fc28b",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "9bfc73ebd7860f9a977e7f28ca827427cec8b308de221eb2b4fd407b4a6f9ccc",
+      "after": "d8b15aec1046636e29a949bd7e91eafb6435c61554c323425819f078384c9379",
+      "publicSitemap": true,
+      "wpId": 1363,
+      "date": "2026-12-31T01:26:10",
+      "modified": "2026-12-31T01:26:10"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/exchange-online-group-expanded-message-trace/",
+      "proofFilename": "T0286-verified.json",
+      "proofSha256": "7b74d4d879206cbb23e26ee36ef88288129b9cf047253ac4710789d2278e777c",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "335daea6e9f5e9a4ce9bb3d24536b4271e4ff43bf188033ca641332f470c906c",
+      "after": "25387cc01857c0de43fde1863ca8c72d1d8b23df1b3082f7c230521ec5fddb47",
+      "publicSitemap": true,
+      "wpId": 1371,
+      "date": "2026-12-31T01:37:08",
+      "modified": "2026-12-31T01:37:08"
+    },
+    {
+      "tag": "20261231-01",
+      "url": "https://tehnet.ir/microsoft-365-dkim-signing-domain-header-check/",
+      "proofFilename": "T0347-verified.json",
+      "proofSha256": "dab5de7275bf139e02afc884c20a18bdcd8976d4f66ad248cd42bafab06439e3",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "ab970648fc4cc4ff419971d8f39822e7d9d21b5edf50bafa4531d97cc881a698",
+      "after": "0cafcb38c0d86d3ede5781aea8e703d357bbe86f07a30126fb89cfe422c88fb1",
+      "publicSitemap": true,
+      "wpId": 1373,
+      "date": "2026-12-31T01:38:17",
+      "modified": "2026-12-31T01:38:17"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/dhcp-renew-rebind-lease-expiry/",
+      "proofFilename": "T0447-verified.json",
+      "proofSha256": "6966ca1237f8f33e8a36496e23557ba6f66f4fa00b8f95c37aa7c8959a5d2c08",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "9d110c2d61e1443066859a784871ce9744a74fc2cc7c0b06e6cd063e25271e5a",
+      "after": "ac4e5cf0448dd9e09efa63542b59e55b07bc2fa5da1566b0d93a6ad768949ae5",
+      "publicSitemap": true,
+      "wpId": 1386,
+      "date": "2026-12-31T04:16:24",
+      "modified": "2026-12-31T04:16:24"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/wsus-cloned-computers-alternating-console/",
+      "proofFilename": "T0119-verified.json",
+      "proofSha256": "f82f17f85d0ef8a033bbcdceae6aa49d0deb36ad7aa40208dc46f38f7b37a96e",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "90da7a13206ef2eab99fc2e5d9c519ea46b878d810662cea2029b39d97fee01e",
+      "after": "72dd2776905b143e844c1bdd954880085d920e9bfec5434eb5b69ca8dc163b4e",
+      "publicSitemap": true,
+      "wpId": 1388,
+      "date": "2026-12-31T04:16:30",
+      "modified": "2026-12-31T04:16:30"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/postgresql-dump-snapshot-business-cutoff/",
+      "proofFilename": "T0385-verified.json",
+      "proofSha256": "4cdce6a3b76caefecaa9188d8fa2ff5721be10e02844c09fe1a273ff412102da",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "75ce49a8203ab7c83a7f3716edbf484f778eb2ffae414d17ead5fa5fc6eb7b3c",
+      "after": "c42fec9960567c20ff5d00f89e14b13fdeb796c86951314d0f9e862585b10cc3",
+      "publicSitemap": true,
+      "wpId": 1390,
+      "date": "2026-12-31T04:16:36",
+      "modified": "2026-12-31T04:16:36"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/prometheus-silent-sensor-missing-series/",
+      "proofFilename": "T0350-verified.json",
+      "proofSha256": "89b88f2ca3d57f2f3825ce9cf34487cc9cbbf747e08c669bb6332f6f7b20bcf9",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "43c148a084f136c98b5ff1302e15240d3dfaed5049276c7851c4af525817922f",
+      "after": "053bc90bdf7ae475c571ed0166b005ac0ca31daf363df30f8643e3d020ab4721",
+      "publicSitemap": true,
+      "wpId": 1392,
+      "date": "2026-12-31T04:17:06",
+      "modified": "2026-12-31T04:17:06"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/cable-tester-nvp-length-calibration/",
+      "proofFilename": "T0446-verified.json",
+      "proofSha256": "5457ed2d0786c2759c535cb35a2d8cae8a080787e164afadc27d7bd3803c9159",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "5da4710b0e5e14320ad712977f89f00b2fbe30051385021f26e8c8d9509a40f0",
+      "after": "723a4645ac405476df8343b263ef6a12998cff6443401e9db835687742012116",
+      "publicSitemap": true,
+      "wpId": 1394,
+      "date": "2026-12-31T04:46:42",
+      "modified": "2026-12-31T04:46:42"
+    },
+    {
+      "tag": "20261231-04",
+      "url": "https://tehnet.ir/linux-log-file-unlinked-disk-space/",
+      "proofFilename": "T0474-verified.json",
+      "proofSha256": "8b91409c5812b5f78a8fedaf6f8ca28cf0d200ed9e5c4df934b362125a2e8237",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "6cff3312422769ac5bd57c7afb62b525ece0270a0ec89d188a96db70b879d711",
+      "after": "b4d0e8b3d187e001ba8db7d5266ba92551d2f6b3e6a0b218691e589eef2a995b",
+      "publicSitemap": true,
+      "wpId": 1396,
+      "date": "2026-12-31T04:46:49",
+      "modified": "2026-12-31T04:46:49"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/ansible-changed-second-run-idempotence/",
+      "proofFilename": "T0021-verified.json",
+      "proofSha256": "176a90c67b54693c93ea01a4bb4e8b88c67fe3b71fff8fb5df2866219f5c99a1",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "86d0a6a7b6a9b7cff9f8cc636ccd3a433b9e9b3c8bf6f58e66ec4ac04ba949be",
+      "after": "26adac2cd1a13f84646d285742513966654352afb5b9a947f2ca099955525bed",
+      "publicSitemap": true,
+      "wpId": 1398,
+      "date": "2026-12-31T07:11:21",
+      "modified": "2026-12-31T07:13:13"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/phone-pc-port-security-address-budget/",
+      "proofFilename": "T0046-verified.json",
+      "proofSha256": "297bfe2b34860e30bac1d27fa774d1b1f06ebe100725e1d1489184ca29f9564e",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "d629e973d7b4df8ee5ffa0f03b0e952e4c9ab1262102f3432a63a7de944c653b",
+      "after": "53eeb0276123667dba1f98b6a33bb70f80b3a394c6bd30ad05b3b35bff4725c9",
+      "publicSitemap": true,
+      "wpId": 1400,
+      "date": "2026-12-31T07:11:25",
+      "modified": "2026-12-31T07:11:25"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/vm-backup-consistency-transaction-test/",
+      "proofFilename": "T0148-verified.json",
+      "proofSha256": "1d65eb278c6e094ccbb31d8a8621f8214bfb99ec23ec40d876dbe081a1196bc8",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "7e1924367b86cc32d64f0997f1a8c8a8dfeb4942c0d0deb524c2deeef9c01a39",
+      "after": "cc8d1cef77daa46d1e4c59d75e5f9adaf40ffa0414a8c5eb96aaead9ae64d583",
+      "publicSitemap": true,
+      "wpId": 1404,
+      "date": "2026-12-31T07:11:35",
+      "modified": "2026-12-31T07:11:35"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/compose-database-startup-readiness/",
+      "proofFilename": "T0051-verified.json",
+      "proofSha256": "a4673af2d3b2b2c35f6a7a4e6b8bb1c8cf8e08fe9babe54c1282626e818ac61e",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "fc73aeedf32ec8aa7f712aff14c5a7639b8bd2624017cacffee6de9caf09728c",
+      "after": "a74a773c232193088d19d2bd61ec6f3e29a8d4fb7740abcda5357ad324a69a62",
+      "publicSitemap": true,
+      "wpId": 1402,
+      "date": "2026-12-31T07:11:30",
+      "modified": "2026-12-31T07:11:30"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/hyper-v-checkpoint-delete-avhdx-merge/",
+      "proofFilename": "T0414-verified.json",
+      "proofSha256": "dd4f5674ab9b890513135fdbcbabcca3624e5027815f990b1012d7252a4293e8",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "2956a51d07f1caa04810f67985b94dfa59cd9e3f0b10065b6a5b7a1563caa8f5",
+      "after": "f2690630d1b008ce3e6883d44ddee0e53f996e480802bdcf79df18655385fb58",
+      "publicSitemap": true,
+      "wpId": 1409,
+      "date": "2026-12-31T07:23:18",
+      "modified": "2026-12-31T07:23:18"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/mikrotik-pcc-one-download-two-links/",
+      "proofFilename": "T0433-verified.json",
+      "proofSha256": "ae8838462b0520bd94ac7035d2a9626b6d67b6891c682220e7a25d7ea46bfda0",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "e27c9dc3c25a53c275e281438e2d5c48139e5569fdd393f559b25d65c400625c",
+      "after": "3a1208afc919fce3db38193e7f60371626dba9b80e07965b618a5959779a9253",
+      "publicSitemap": true,
+      "wpId": 1411,
+      "date": "2026-12-31T07:23:22",
+      "modified": "2026-12-31T07:23:22"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/snmp-interface-counter-wrap-gap/",
+      "proofFilename": "T0457-verified.json",
+      "proofSha256": "de996e8abf33d3b04796aac6d5ae9a7b70ede878db2dcbe2f9e04a77cd9858ed",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "fe9f77a5e5cadea04823701f3332dd24eb16bd9ba250bec265aedc5ef065636d",
+      "after": "20967d5dfddd2cb27e402ba805ed2e891ee7597abe402053f38a796dd457ce8d",
+      "publicSitemap": true,
+      "wpId": 1407,
+      "date": "2026-12-31T07:23:13",
+      "modified": "2026-12-31T07:23:13"
+    },
+    {
+      "tag": "20261231-07",
+      "url": "https://tehnet.ir/smb-file-in-use-open-handle-owner/",
+      "proofFilename": "T0372-verified.json",
+      "proofSha256": "32cd844985a2e03cd73d15e639137aef62f45f41c9bbd3683d8054bf2a016cf6",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "abf8c1a4d67752d3205dcaf7902d3bada4eb972b353f35d3d930820d688da08a",
+      "after": "7af7e52555430db7d3c53e4f46fe15ec2984318fd5e64776ec45ae00d5bc0618",
+      "publicSitemap": true,
+      "wpId": 1413,
+      "date": "2026-12-31T07:24:34",
+      "modified": "2026-12-31T07:24:34"
+    }
+  ],
+  "prior30DecRecovered": [
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/windows-smb-share-tcp-445-check/",
+      "proofFilename": "T0001-verified.json",
+      "proofSha256": "d1eed46cbba6102a7489a8578a2434274bdbd1f0da0f0b5a31fea639d7d641ef",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "5b979b1887a10e8fb5292fe2589ef8f8753b8bc785ebbf2ddfb060b4316f471b",
+      "after": "59b0f353ad66f75d1b8cce52f48403c324303eff16b9dbfe58068a12c38b3773",
+      "publicSitemap": true,
+      "wpId": 1349,
+      "date": "2026-12-30T19:21:31",
+      "modified": "2026-12-30T19:21:31"
+    },
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/ad-replication-1722-source-destination/",
+      "proofFilename": "T0005-verified.json",
+      "proofSha256": "2c3532fe792256442a6d4fd0afc313ee032b5e5177558f8c7bf4b25be1b570d2",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "dc15d21fd9bc1c9f8345ee3a1aab426f0e31e19cc1b59ccf075d53e05b77d3fb",
+      "after": "a3d16b4073efee4c5170243a7e1e9bcd6c205288bcbb46ed4c1c7a3d8e5ce800",
+      "publicSitemap": true,
+      "wpId": 1351,
+      "date": "2026-12-30T19:21:46",
+      "modified": "2026-12-30T19:21:46"
+    },
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/ubuntu-vpn-resolved-dns-routing-domain/",
+      "proofFilename": "T0017-verified.json",
+      "proofSha256": "c778f06812a5511c629bed6ec4f77409fc0db6f8a6deb5dd22f5a0cd0e6a5749",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "7336b473638591d1d730fdf2d169fff033a02d9fbbf7a0c12b938612ec6d7682",
+      "after": "c367739097d4d34bec4ac4096b5fc9ced42f79b247fd6f85cb52600a1006964d",
+      "publicSitemap": true,
+      "wpId": 1355,
+      "date": "2026-12-30T19:26:20",
+      "modified": "2026-12-30T19:26:20"
+    },
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/sr-iov-vf-assignment-vm-acceptance/",
+      "proofFilename": "T0015-verified.json",
+      "proofSha256": "2ffdc22870f684d0ad74d4956466d1fb30c0ee13c8486dd8f7d8f96c9531bb99",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "7a8d5fbfc77d5b055e42d612ea4a51c398ea92c022b13fdf89b787ae12f01bd1",
+      "after": "b601d6c7b3bcc4704011887a0890fa4911ae341dbb1709b250ecb58a7032e2a6",
+      "publicSitemap": true,
+      "wpId": 1353,
+      "date": "2026-12-30T19:26:13",
+      "modified": "2026-12-30T19:26:13"
+    },
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/hpe-gen10-microsd-boot-device-inventory/",
+      "proofFilename": "T0004-verified.json",
+      "proofSha256": "32ef96178bb855e5487e1584ba3db40b37652a82c51472a17759ea03b1339702",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "2a671bb0eaa582062394240def318423577e58575b123d27a125f3851a0c4b98",
+      "after": "7e43d1ab31cdeeb8db249f19fc99c63095f3cc3d5b870bb69eb87b14bf7dd611",
+      "publicSitemap": true,
+      "wpId": 1357,
+      "date": "2026-12-30T19:31:12",
+      "modified": "2026-12-30T19:31:12"
+    },
+    {
+      "tag": "20261230-19",
+      "url": "https://tehnet.ir/hpe-thermal-sensor-fan-iml/",
+      "proofFilename": "T0007-verified.json",
+      "proofSha256": "e886f47c056ec0541a00beff29d7e2a1aa39314cb0b4ff2ab344cfc15b4fe3f6",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "42a27c5ff0a41143adce70c3810cc4463d0eef4ff8ff72885de329ccddf02156",
+      "after": "5c60a39f687eb234968822ab231540a799abedf6d1c27f9ee33fdc6563ce2acd",
+      "publicSitemap": true,
+      "wpId": 1359,
+      "date": "2026-12-30T19:31:19",
+      "modified": "2026-12-30T19:31:19"
+    },
+    {
+      "tag": "owner-repair-20261230-T881",
+      "url": "https://tehnet.ir/office-lease-network-checklist/",
+      "proofFilename": "checked.json",
+      "proofSha256": "6163924d8c120336178f78682522e08b62944187e813b0ca6965df2abc1adef9",
+      "proofMatches": true,
+      "qaFlags": true,
+      "digests": true,
+      "before": "7d16e8a379677a6a54ecaa90271f402cae23619a0963d2a5ddc97d3b097ff279",
+      "after": "e82c5c4309715465702fbe7825783f3801f56d108fd5e01c4c56a76bbd9b336a",
+      "publicSitemap": true,
+      "wpId": 881,
+      "date": "2026-12-30T02:36:39",
+      "modified": "2026-12-30T02:36:39"
+    }
+  ],
+  "independentSample": [
+    {
+      "url": "https://tehnet.ir/hyper-v-checkpoint-delete-avhdx-merge/",
+      "status": 200,
+      "canonical": [
+        "https://tehnet.ir/hyper-v-checkpoint-delete-avhdx-merge/"
+      ],
+      "h1": 1,
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "observedLinks": [
+        "https://tehnet.ir/backup-full-diff-chain/",
+        "https://tehnet.ir/linux-log-file-unlinked-disk-space/",
+        "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+        "https://tehnet.ir/trunking-cover-maintenance/",
+        "https://tehnet.ir/routeros-route-distance-failover-lab/",
+        "https://tehnet.ir/services/",
+        "https://tehnet.ir/learn/articles/"
+      ],
+      "quality": "Narrow practical use case; generic service link and no primary-source anchor in samples; Hyper-V topic distinct from backup."
+    },
+    {
+      "url": "https://tehnet.ir/smb-file-in-use-open-handle-owner/",
+      "status": 200,
+      "canonical": [
+        "https://tehnet.ir/smb-file-in-use-open-handle-owner/"
+      ],
+      "h1": 1,
+      "robots": [
+        "max-image-preview:large"
+      ],
+      "observedLinks": [
+        "https://tehnet.ir/windows-share-access-denied-permissions/",
+        "https://tehnet.ir/windows-network-discovery-server-missing/",
+        "https://tehnet.ir/nas-vs-windows-file-server-buying-guide/",
+        "https://tehnet.ir/nvr-playback-export-player/",
+        "https://tehnet.ir/hpe-thermal-sensor-fan-iml/",
+        "https://tehnet.ir/remoteapp-local-save-location/",
+        "https://tehnet.ir/services/",
+        "https://tehnet.ir/learn/articles/"
+      ],
+      "quality": "Narrow practical use case; generic service link and no primary-source anchor in samples; Hyper-V topic distinct from backup."
+    }
+  ],
+  "directPatch": {
+    "wpId": 1303,
+    "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+    "goal": "Decision handoff for NDR vs trace vs mailbox delivery, not DKIM setup.",
+    "beforeCommit": "befce26f723dffe15d384381668912aae91e6e60",
+    "reservation": {
+      "tag": "20261231-07",
+      "heading": "تشخیص وضعیت تحویل پیام با Message trace برای ارجاع پشتیبانی",
+      "state": "reserved; do not re-reserve or verify until ordinary body and links visible"
+    },
+    "nativeMatchOnce": true,
+    "nativeExactReadback": true,
+    "nativeStatus": "publish",
+    "beforeDigest": "0ccc915c35fae50beeabedb1b16925f1cfb12f312e7307a9a8e7890b94471783",
+    "afterDigest": "d7b4ffa939a26e46ee7feb247389069c744755af4aadf7066a2391e704f6112b",
+    "nativeAfter": "<!-- wp:paragraph -->\n<p>فرستنده روی صفحهٔ خود عبارت «ارسال شد» را می‌بیند و گیرنده سند را در صندوق ورودی پیدا نمی‌کند. برای تعیین مرحلهٔ توقف، ابتدا ببینید فرستنده گزارش عدم تحویل گرفته یا خیر. تحویل پیام به سرویس خروجی شرکت با دیده شدن آن در صندوق شخص دیگر فاصله دارد.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">رسید برگشتی چه چیزی می‌گوید؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>در نمونهٔ مجاز، گیرندهٔ ناموفق، ساعت، شناسهٔ پیام و سطر وضعیت را از گزارش بخوانید. وضعیت گسترش‌یافته که با چهار آغاز می‌شود معمولاً نشانهٔ مشکل گذراست و شروع با پنج به شکست پایدار همان تلاش اشاره دارد. توضیح همراه کد برای تمایز نشانی اشتباه و خط‌مشی دریافت لازم است.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">اگر پیامی برنگشت</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>از مسئول ایمیل مقصد بخواهید با شناسه و ساعت، دریافت، قرنطینه و مسیر تحویل را در محدودهٔ مجاز بررسی کند. گیرنده پوشهٔ ناخواسته و قاعده‌های جابه‌جایی خودش را ببیند. برای آزمون از متن ساده و شناسهٔ تمرین استفاده کنید. ارسال چندبارهٔ سند اصلی به نشانی‌های دیگر راه مطمئنی برای پیدا کردن محل توقف نیست.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">سه وضعیت برای تعیین مسئول پیگیری پیام</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p><strong>مثال فرضی:</strong> اگر وضعیت گزارش 4.x.x است، زمان تلاش مجدد و توضیح خطا را بررسی کنید؛ اگر 5.x.x است، پس از خواندن دلیل دقیق، مشکل نشانی، سیاست یا مقصد را از هم جدا کنید و بدون رفع علت دوباره همان سند را نفرستید. اگر گزارشی برنگشته است، تحویل به صندوق ورودی را از عبارت «ارسال شد» فرض نکنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>در محیط Exchange Online، مدیر دارای مجوز می‌تواند با بازهٔ زمانی کوتاه، فرستنده، گیرنده و شناسهٔ پیام، نتیجهٔ Message trace و جزئیات رویداد را بررسی کند. وضعیت Delivered هم لزوماً محل نهایی پیام در پوشهٔ ورودی یا ناخواسته را تعیین نمی‌کند؛ قواعد و قرنطینه را با مسئول مجاز بررسی کنید. مرجع: <a href=\"https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac\">راهنمای رسمی Message trace مایکروسافت</a>.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>برای <a href=\"https://tehnet.ir/services/network-support-tehran/\">درخواست بررسی پشتیبانی شبکه سازمانی</a>، زمان و منطقهٔ زمانی، کد برگشتی (در صورت وجود)، وضعیت ثبت‌شده و تعداد کاربران درگیر را بدون رمز عبور یا محتوای پیام محرمانه آماده کنید تا حدود بررسی و مسئول ارجاع مشخص شود.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p>در همین زمینه بخوانید <br><a href=\"https://tehnet.ir/network-help-desk-ticket-closure/\">تیکت پشتیبانی شبکه شرکت؛ از اولین گزارش کاربر تا تأیید رفع خرابی</a></p>\n<!-- /wp:paragraph -->",
+    "publicBefore": [
+      {
+        "requested": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 1440,
+        "status": 200,
+        "xrobots": null,
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": "max-image-preview:large",
+        "h1": [
+          {
+            "text": "ایمیل شرکت برگشت می‌خورد یا به پوشهٔ هرزنامه می‌رود؟ راه خواندن رسید تحویل",
+            "visible": true
+          }
+        ],
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "articleHeadings": [
+          "رسید برگشتی چه چیزی می‌گوید؟",
+          "اگر پیامی برنگشت"
+        ],
+        "bodyLength": 1410,
+        "tableVisible": false,
+        "articleLinks": [
+          "https://tehnet.ir/network-help-desk-ticket-closure/",
+          "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+          "https://tehnet.ir/microsoft-365-dkim-signing-domain-header-check/",
+          "https://tehnet.ir/rdp-printer-redirection/",
+          "https://tehnet.ir/iscsi-vs-smb-writers/",
+          "https://tehnet.ir/services/",
+          "https://tehnet.ir/learn/articles/"
+        ],
+        "markers": {
+          "rfc": false,
+          "trace": false,
+          "mwi": false
+        }
+      },
+      {
+        "requested": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 390,
+        "status": 200,
+        "xrobots": null,
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": "max-image-preview:large",
+        "h1": [
+          {
+            "text": "ایمیل شرکت برگشت می‌خورد یا به پوشهٔ هرزنامه می‌رود؟ راه خواندن رسید تحویل",
+            "visible": true
+          }
+        ],
+        "viewport": 390,
+        "scrollWidth": 390,
+        "articleHeadings": [
+          "رسید برگشتی چه چیزی می‌گوید؟",
+          "اگر پیامی برنگشت"
+        ],
+        "bodyLength": 1410,
+        "tableVisible": false,
+        "articleLinks": [
+          "https://tehnet.ir/network-help-desk-ticket-closure/",
+          "https://tehnet.ir/business-file-server-backup-restore-acceptance/",
+          "https://tehnet.ir/microsoft-365-dkim-signing-domain-header-check/",
+          "https://tehnet.ir/rdp-printer-redirection/",
+          "https://tehnet.ir/iscsi-vs-smb-writers/",
+          "https://tehnet.ir/services/",
+          "https://tehnet.ir/learn/articles/"
+        ],
+        "markers": {
+          "rfc": false,
+          "trace": false,
+          "mwi": false
+        }
+      }
+    ],
+    "publicAfter": [
+      {
+        "requested": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 1440,
+        "status": 200,
+        "cache": null,
+        "xrobots": null,
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": "max-image-preview:large",
+        "h1Count": 1,
+        "h1Visible": true,
+        "viewport": 1440,
+        "scrollWidth": 1440,
+        "markerCount": 0,
+        "sourceVisible": 0,
+        "ctaVisible": 0,
+        "oldLinkVisible": 1,
+        "bodyLength": 1410
+      },
+      {
+        "requested": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "width": 390,
+        "status": 200,
+        "cache": null,
+        "xrobots": null,
+        "url": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "canonical": "https://tehnet.ir/mail-bounce-versus-spam/",
+        "robots": "max-image-preview:large",
+        "h1Count": 1,
+        "h1Visible": true,
+        "viewport": 390,
+        "scrollWidth": 390,
+        "markerCount": 0,
+        "sourceVisible": 0,
+        "ctaVisible": 0,
+        "oldLinkVisible": 1,
+        "bodyLength": 1410
+      }
+    ],
+    "linksAndSitemap": [
+      {
+        "requested": "https://tehnet.ir/network-help-desk-ticket-closure/",
+        "status": 200,
+        "final": "https://tehnet.ir/network-help-desk-ticket-closure/",
+        "mInSitemap": null,
+        "tInSitemap": null
+      },
+      {
+        "requested": "https://tehnet.ir/services/network-support-tehran/",
+        "status": 200,
+        "final": "https://tehnet.ir/services/network-support-tehran/",
+        "mInSitemap": null,
+        "tInSitemap": null
+      },
+      {
+        "requested": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+        "status": 200,
+        "final": "https://tehnet.ir/wp-sitemap-posts-post-1.xml",
+        "mInSitemap": false,
+        "tInSitemap": true
+      }
+    ],
+    "fullyVerified": false,
+    "state": "NATIVE_PATCH_STORED_PUBLIC_MARKER_NOT_YET_VISIBLE; HOLD NATURAL CACHE, NO REPLAY",
+    "sources": [
+      "https://learn.microsoft.com/en-us/exchange/monitoring/trace-an-email-message/message-trace-modern-eac"
+    ],
+    "competitorEvidence": "Competitor Iran Helpdesk commercial support emphasizes scoped assessment/request; retained TehNet service CTA, no price claims."
+  },
+  "daily": {
+    "directVerified": 0,
+    "directExistingNativeWrites": 1,
+    "directNewPosts": 0,
+    "independentLocalSharedProofPublicMatched": 21,
+    "googleIndexRequests": 0,
+    "actualIndexStatus": "unknown",
+    "validatedLeads": "unavailable",
+    "cost": 0
+  },
+  "gscAccess": "Direct authorization absent; recent performance/GA4/validated leads unavailable. No private GSC statistics in this public report.",
+  "next": "Next natural cycle, ordinary URL desktop/mobile: actual heading once, source+CTA+old link visible, H1 self canonical indexable/200/sitemap and no overflow; if exact, verify existing shared reservation once with actual before/after hashes and backup. Do not republish, repeat patch, purge or bypass. Prioritize contextual and evidence improvements, no duplicate articles.",
+  "queueState": {
+    "main20": "all reconciled; do not repeat",
+    "supplemental": "SMB overlapped; Hyper-V checkpoint vs independent backup and AD System State only possible narrow candidates after live dedup, avoid new article now; Hyper-V merge new article observed",
+    "quota": "WPWriter zero new post credits; small existing patch free."
+  }
+}
