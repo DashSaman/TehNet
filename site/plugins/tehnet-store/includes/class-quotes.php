@@ -36,6 +36,25 @@ final class TehNet_Store_Quotes {
         return $errors===[] ? ['ok'=>true,'company'=>$company,'contact'=>$contact,'phone'=>$phone,'email'=>$email,'items'=>$clean,'notes'=>$notes] : ['ok'=>false,'errors'=>array_unique($errors)];
     }
 
+    /** Keep every selected row intact; reject partial or malformed input instead of silently dropping it. */
+    public static function parse_items($pids,$qtys): ?array {
+        if (!is_array($pids) || !is_array($qtys) || count($pids)>5 || count($qtys)>5) { return null; }
+        $keys=array_unique(array_merge(array_keys($pids),array_keys($qtys)));
+        if (count($keys)>5) { return null; }
+        $items=[];
+        foreach ($keys as $index) {
+            $pid=$pids[$index]??''; $qty=$qtys[$index]??'';
+            if (!is_string($pid) || !is_string($qty)) { return null; }
+            $pid=trim($pid); $qty=trim($qty);
+            if ($pid==='' && $qty==='') { continue; }
+            if (!preg_match('/^[1-9][0-9]*$/D',$pid) || !preg_match('/^\\d{1,6}(\\.\\d{1,2})?$/D',$qty) || (float)$qty<=0) { return null; }
+            $product_id=filter_var($pid,FILTER_VALIDATE_INT,['options'=>['min_range'=>1]]);
+            if ($product_id===false) { return null; }
+            $items[]=['product_id'=>$product_id,'qty'=>$qty];
+        }
+        return $items;
+    }
+
     public function register(): void {
         add_action('init',[self::class,'install']);
         add_shortcode('tn_b2b_quote',[$this,'shortcode']);
@@ -71,17 +90,16 @@ final class TehNet_Store_Quotes {
         check_admin_referer('tn_quote');
         if (!TehNet_Store_Policy::throttle('quote',3,3600)) { wp_die('تعداد درخواست‌های شما زیاد است؛ کمی بعد دوباره تلاش کنید.',429); }
         $field=static fn(string $key):string => isset($_POST[$key])&&is_string($_POST[$key])?sanitize_text_field(wp_unslash($_POST[$key])):'';
-        $items=[]; $pids=$_POST['tn_item_product']??[]; $qtys=$_POST['tn_item_qty']??[];
-        if (is_array($pids)&&is_array($qtys)) {
-            foreach ($pids as $index=>$pid) {
-                if (!is_scalar($pid) || !isset($qtys[$index]) || !is_scalar($qtys[$index]) || trim((string)$qtys[$index])==='') { continue; }
-                $items[]=['product_id'=>absint($pid),'qty'=>sanitize_text_field(wp_unslash((string)$qtys[$index]))];
-            }
-        }
+        $items=self::parse_items(wp_unslash($_POST['tn_item_product']??[]),wp_unslash($_POST['tn_item_qty']??[]));
+        if ($items===null) { wp_die('برای هر کالای انتخاب‌شده، مقدار معتبر وارد کنید و حداکثر ۵ قلم ثبت کنید.',400); }
         $hp=$field('tn_hp');
         $valid=self::validate_request($field('tn_company'),$field('tn_contact'),$field('tn_phone'),$field('tn_email'),$items,$field('tn_notes'));
         if ($hp!=='' || !$valid['ok']) { wp_die('اطلاعات درخواست نامعتبر است.',400); }
         TehNet_Store_Recaptcha::enforce();
+        foreach ($valid['items'] as $item) {
+            $product=wc_get_product($item['product_id']);
+            if (!$product || $product->get_status()!=='publish') { wp_die('یکی از کالاهای انتخاب‌شده در دسترس نیست؛ فهرست کالاها را دوباره بررسی کنید.',400); }
+        }
         $id=wp_insert_post(['post_type'=>self::CPT,'post_status'=>'private','post_title'=>'B2B — '.$valid['company']],true);
         if (is_wp_error($id)) { wp_die('ثبت درخواست انجام نشد.',500); }
         update_post_meta($id,'_tn_company',$valid['company']);
