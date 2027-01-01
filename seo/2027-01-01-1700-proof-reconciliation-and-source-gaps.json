@@ -1,0 +1,976 @@
+{
+  "asOf": "2027-01-01 17:00 Tehran cycle",
+  "scope": "Public nonconfidential TehNet operational receipt; no new direct write in this cycle.",
+  "prior": {
+    "receipt": "e21f0181cdb8f012149334426c4d16ac4e22ac03",
+    "verifiedTechnical": 47
+  },
+  "p0": {
+    "site": "tehnet.ir",
+    "totals": {
+      "posts": 351,
+      "pages": 47
+    },
+    "checks": {
+      "/wp-sitemap.xml": 200,
+      "/wp-sitemap-posts-post-1.xml": 200,
+      "/wp-sitemap-posts-page-1.xml": 200,
+      "/": 200,
+      "/wp-json/": "ConnectionError",
+      "/services/network-support-tehran/": "ConnectionError",
+      "/network-setup-tehran/": "ConnectionError",
+      "/ad-replication-1722-source-destination/": 200,
+      "/server-dimm-slot-plan/": 200
+    },
+    "seconds": {
+      "/wp-sitemap.xml": 0.81,
+      "/wp-sitemap-posts-post-1.xml": 0.83,
+      "/wp-sitemap-posts-page-1.xml": 0.91,
+      "/": 3.89,
+      "/wp-json/": 13.2,
+      "/services/network-support-tehran/": 18.05,
+      "/network-setup-tehran/": 16.7,
+      "/ad-replication-1722-source-destination/": 10.38,
+      "/server-dimm-slot-plan/": 4.66
+    },
+    "mapcounts": {
+      "/wp-sitemap.xml": 0,
+      "/wp-sitemap-posts-post-1.xml": 351,
+      "/wp-sitemap-posts-page-1.xml": 44
+    },
+    "posts_sitemap": 351,
+    "rest_errors": []
+  },
+  "inventory": {
+    "posts": 351,
+    "pages": 47,
+    "postUrlsInSitemap": 351,
+    "nonTransactionalPageUrlsInSitemap": 44,
+    "datedJan1": 63,
+    "technicalUniqueVerifiedToday": 63,
+    "deltaFrom14": 16,
+    "directPublicVerifiedToday": 0,
+    "newDirectWritesThisCycle": 0,
+    "qualification": "REST date+sitemap+shared saved proof flags and hash; not independent re-render/quality, index or business impact."
+  },
+  "localProofs": [
+    {
+      "url": "https://tehnet.ir/windows-hidden-network-adapter-old-static-ip/",
+      "id": 1522,
+      "date": "2027-01-01T01:22:27",
+      "tag": "20270101-01",
+      "title": "چرا ویندوز بعد از مهاجرت ماشین مجازی می‌گوید این IP روی کارت دیگری است؟",
+      "proofSha256": "0f34d2be8dff285ffe5783622e5ae0a01dcf804e721b02f4ce1339e1c75aee2a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/hyper-v-systeminfo-requirements-hypervisor-detected/",
+      "id": 1524,
+      "date": "2027-01-01T01:27:26",
+      "tag": "20270101-01",
+      "title": "چرا فهرست پیش‌نیازهای Hyper-V در خروجی systeminfo دیده نمی‌شود؟",
+      "proofSha256": "e23634c4c9858e891d8c59a0f59f27f4274d17aaf198ea0d65f56311da6bc797",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/snmp-trap-inform-acknowledgement-delivery/",
+      "id": 1526,
+      "date": "2027-01-01T01:28:37",
+      "tag": "20270101-01",
+      "title": "تفاوت Trap و Inform در SNMP چیست و چطور دریافت هشدار را تأیید کنیم؟",
+      "proofSha256": "e2fdb5bfd756ad5090f54a063e9583541ae78edd663eb77c15cb11e30f2908ef",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ping-reply-ttl-versus-round-trip-time/",
+      "id": 1528,
+      "date": "2027-01-01T01:29:48",
+      "tag": "20270101-01",
+      "title": "عدد TTL در پاسخ پینگ چه چیزی دربارهٔ مسیر برگشت می‌گوید؟",
+      "proofSha256": "ea9d79557a20b3ddfd913b7b75ae0e99e813b4a0b54c7500643bb84ca1206425",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-adapter-statistics-errors-discards/",
+      "id": 1530,
+      "date": "2027-01-01T01:31:00",
+      "tag": "20270101-01",
+      "title": "وقتی شبکهٔ یک رایانه کند است، خطا و دورریز کارت شبکه را چطور بسنجیم؟",
+      "proofSha256": "f33760cc6a7276403bcff2691395e41440ef585a6020f2f28f128859e12fe3a8",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/active-directory-lastlogon-lastlogontimestamp-audit/",
+      "id": 1532,
+      "date": "2027-01-01T01:32:11",
+      "tag": "20270101-01",
+      "title": "چرا زمان آخرین ورود کاربر در دو کنترل‌کنندهٔ دامنه یکسان نیست؟",
+      "proofSha256": "517771c5a68666071589e49050ec8f1d08b33a726805746b0ff40f700ace2d39",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-phone-link-photos-work-calls-bluetooth/",
+      "id": 1534,
+      "date": "2027-01-01T01:33:25",
+      "tag": "20270101-01",
+      "title": "چرا عکس‌های گوشی در Phone Link دیده می‌شوند ولی تماس روی رایانه کار نمی‌کند؟",
+      "proofSha256": "72b8513957ab72a3576f238ecd80f6490e56adc4a2adeefe3c14ed23232b7da0",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/domain-controller-system-state-bare-metal-scope/",
+      "id": 1536,
+      "date": "2027-01-01T01:34:36",
+      "tag": "20270101-01",
+      "title": "آیا پشتیبان System State برای بازگرداندن کل سرور دامنه کافی است؟",
+      "proofSha256": "6a7a01bc71ea27d964eb2a2a5474cb8b79003a466c7c1a0dfd3a02ed499f115d",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/active-directory-distribution-vs-security-group-share/",
+      "id": 1538,
+      "date": "2027-01-01T01:35:47",
+      "tag": "20270101-01",
+      "title": "چرا اعضای یک گروه ایمیل لزوماً به پوشهٔ مشترک دسترسی ندارند؟",
+      "proofSha256": "bc1dd4ba386f8a46ba7667edc17988de0ab868d764db71d23e8671f52572a118",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-update-cache-uninstall-installed-kb/",
+      "id": 1540,
+      "date": "2027-01-01T01:36:59",
+      "tag": "20270101-01",
+      "title": "آیا پاک کردن کش Windows Update یک به‌روزرسانی نصب‌شده را برمی‌گرداند؟",
+      "proofSha256": "d713880f4508e7710873dc4620ae347831dcc6e875cecb929b675be655a7eb58",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/iphone-control-center-wifi-bluetooth-disconnect-office/",
+      "id": 1542,
+      "date": "2027-01-01T07:06:05",
+      "tag": "20270101-07",
+      "title": "چرا آیفون بعد از قطع وای‌فای در Control Center دوباره به شبکهٔ دفتر وصل می‌شود؟",
+      "proofSha256": "22c50e932a8aebed124ee38b27ec9a9662eb71ec34e874ae87470f680ec3010a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/vpn-home-office-overlapping-subnets-remote-access/",
+      "id": 1544,
+      "date": "2027-01-01T07:07:20",
+      "tag": "20270101-07",
+      "title": "چرا با VPN شرکت، سرور از اینترنت گوشی باز می‌شود اما از وای‌فای خانه نه؟",
+      "proofSha256": "9bace5917856be412f45d44e347fc7258ede53e9b2024b1bacc2913abd7d7e2a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/outlook-pop3-download-missing-webmail-copy/",
+      "id": 1546,
+      "date": "2027-01-01T07:08:18",
+      "tag": "20270101-07",
+      "title": "چرا بعد از باز کردن Outlook روی یک رایانه، ایمیل از وب‌میل ناپدید می‌شود؟",
+      "proofSha256": "8acb997cf2720dec9c6609ac65cee17610356b6af87d3c3d80cf07f6bfd0feb3",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/wifi7-4096-qam-distance-office-test/",
+      "id": 1548,
+      "date": "2027-01-01T07:09:13",
+      "tag": "20270101-07",
+      "title": "چرا مزیت 4K QAM در وای‌فای ۷ پشت دیوار اتاق جلسه کمتر می‌شود؟",
+      "proofSha256": "818e606c2f7f6aca2f97305d3f39ffc17132e9ca5d4971d80463fe5c03ddd027",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/usb-ethernet-25g-link-speed-dock-bottleneck/",
+      "id": 1550,
+      "date": "2027-01-01T07:10:09",
+      "tag": "20270101-07",
+      "title": "چرا مبدل اترنت لینک ۲٫۵ گیگابیت نشان می‌دهد ولی از طریق هاب USB کند است؟",
+      "proofSha256": "56e0a4afb8dcb4906bb27257638ef56792fb4de795fe8fea811c1db3f279d93a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/linux-vps-vmstat-steal-time-slow-request/",
+      "id": 1552,
+      "date": "2027-01-01T07:11:07",
+      "tag": "20270101-07",
+      "title": "ستون st در vmstat چه ارتباطی با کندی سرور مجازی لینوکسی دارد؟",
+      "proofSha256": "ddda33ad6d04dcdc295aff19e34b8103050fe24ebd5453e23277e523651acb3a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/wifi-extender-full-bars-weak-router-link/",
+      "id": 1556,
+      "date": "2027-01-01T10:23:13",
+      "tag": "20270101-10",
+      "title": "چرا کنار تقویت‌کنندهٔ وای‌فای آنتن کامل داریم ولی ارتباط کند است؟",
+      "proofSha256": "7ed302a8bbd970c23cece4d4e10bbee0f7e103efb88721fd244a9689509bd4bf",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/mobile-modem-usb-charges-no-network-adapter/",
+      "id": 1558,
+      "date": "2027-01-01T10:24:19",
+      "tag": "20270101-10",
+      "title": "چرا مودم همراه با کابل USB شارژ می‌شود ولی در ویندوز اتصال شبکه نمی‌سازد؟",
+      "proofSha256": "fa7047ee82dd479eecb49eedda51ecd71d4c234965dc665a0fab8b3201a8dd22",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/travel-router-hotel-login-captive-portal/",
+      "id": 1560,
+      "date": "2027-01-01T10:25:16",
+      "tag": "20270101-10",
+      "title": "روتر مسافرتی به وای‌فای هتل وصل است اما صفحهٔ ورود باز نمی‌شود",
+      "proofSha256": "3bdcf98f5d98cb306f2b68fc296cdf9d5f39058a9731ca760c633236ff3597df",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/deco-ethernet-backhaul-wiring-router-ap-mode/",
+      "id": 1562,
+      "date": "2027-01-01T10:26:14",
+      "tag": "20270101-10",
+      "title": "چرا گره Deco با وجود کابل هنوز از مسیر بی‌سیم استفاده می‌کند؟",
+      "proofSha256": "bb041623ac2e97b6bb82b9d301f44738b3e6f83b997945bd47d98e7fc8f1939d",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-ssd-vs-nvme-bus-media-inventory/",
+      "id": 1564,
+      "date": "2027-01-01T10:27:11",
+      "tag": "20270101-10",
+      "title": "چرا ویندوز یک دیسک را هم SSD و هم NVMe گزارش می‌کند؟",
+      "proofSha256": "f65cb202d9358c04b37eabec7ef7d15f9baae9a016f2881cc66948cf6aa269a8",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-wifi-fails-only-after-sleep/",
+      "id": 1566,
+      "date": "2027-01-01T10:28:14",
+      "tag": "20270101-10",
+      "title": "چرا وای‌فای لپ‌تاپ ویندوزی فقط بعد از بیدار شدن از خواب قطع می‌ماند؟",
+      "proofSha256": "57d23b0e68edf35ef423b91704bd5fc5caa7d3bdd75d87de4ea95b86f5ac5b77",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/router-led-night-mode-internet-still-working/",
+      "id": 1568,
+      "date": "2027-01-01T10:29:12",
+      "tag": "20270101-10",
+      "title": "چرا چراغ‌های روتر هر شب خاموش می‌شوند ولی اینترنت برقرار است؟",
+      "proofSha256": "8920bd4dd525efb078d46eec93ec359e2fa6b8fbe0393d7fee717123994d39f9",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/hyper-v-p2v-generation-boot-firmware-check/",
+      "id": 1570,
+      "date": "2027-01-01T10:30:12",
+      "tag": "20270101-10",
+      "title": "بعد از تبدیل سرور فیزیکی به ماشین Hyper-V، نسل ماشین را از روی چه شواهدی انتخاب کنیم؟",
+      "proofSha256": "594962a067f5b74d77d170d3cf7f13a41826ebf903e3ba48a4ee2bb1aa1f4022",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ubuntu-resolv-conf-local-stub-127-0-0-53/",
+      "id": 1572,
+      "date": "2027-01-01T10:31:14",
+      "tag": "20270101-10",
+      "title": "چرا اوبونتو به‌جای DNS شرکت نشانی 127.0.0.53 را نشان می‌دهد؟",
+      "proofSha256": "e1bc3ff6b9daa57347c1695bd7c6117114b9eec7fa0b9b89703474b7f8307c04",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-laptop-esim-profile-or-portable-router/",
+      "id": 1574,
+      "date": "2027-01-01T10:32:16",
+      "tag": "20270101-10",
+      "title": "برای اینترنت لپ‌تاپ، پروفایل eSIM روی خود ویندوز فعال می‌شود یا روی مودم همراه؟",
+      "proofSha256": "4f02a022478f5c755e32202bd26246bb477682d2578276d2370626f99c23ca7d",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/wifi-7-dual-band-no-6ghz-radio/",
+      "id": 1576,
+      "date": "2027-01-01T10:33:47",
+      "tag": "20270101-10",
+      "title": "چرا در مشخصات بعضی روترهای وای‌فای ۷ باند ۶ گیگاهرتز نیست؟",
+      "proofSha256": "31d05eacfb66e0c20d205a36d566271ccaaca96a6fa48ca17d82e65e93a381b7",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/om2-om3-10g-sr-fiber-reach-check/",
+      "id": 1578,
+      "date": "2027-01-01T10:34:46",
+      "tag": "20270101-10",
+      "title": "برای ارتقای فیبر بین دو طبقه به ۱۰ گیگابیت، عبارت «مالتی‌مود» کافی است؟",
+      "proofSha256": "065f9fca80d398424c6412dcf9874adc88d1dd193b819dacb2e52cfbf4302adf",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/esxi-installed-guest-iso-datastore-dependency/",
+      "id": 1580,
+      "date": "2027-01-01T10:35:44",
+      "tag": "20270101-10",
+      "title": "چرا ماشین مجازی بعد از انتقال هنوز به محل فایل نصب اوبونتو وابسته است؟",
+      "proofSha256": "2af16f476dca743a601008acf4a62b6d2b70a5315d1de5630998a926189a0c43",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/duplicity-list-current-files-restore-time-evidence/",
+      "id": 1582,
+      "date": "2027-01-01T10:36:42",
+      "tag": "20270101-10",
+      "title": "چرا نام فایل در فهرست Duplicity هست ولی هنوز نمی‌توان بازیابی آن را تأیید کرد؟",
+      "proofSha256": "78df3f8bd6e14cf2a575ff899ef0a7f22f73d570505ce1ea18fb80b65aa071b8",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/cable-marking-foil-pairs-uutp-ftp-order/",
+      "id": 1584,
+      "date": "2027-01-01T10:37:40",
+      "tag": "20270101-10",
+      "title": "چطور از روی نوشتهٔ کابل شبکه بفهمیم فویل دور هر زوج است یا دور کل کابل؟",
+      "proofSha256": "c1cbf50a9da1c5a0cc973ecbf44a0c7fcb9dd96684c0ed857a63cb3e3ff7a938",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-home-remote-desktop-client-host-difference/",
+      "id": 1586,
+      "date": "2027-01-01T10:38:38",
+      "tag": "20270101-10",
+      "title": "چرا روی ویندوز Home برنامهٔ Remote Desktop هست ولی نمی‌توان به آن وصل شد؟",
+      "proofSha256": "75cf0f2748f39a0ab60295ff8904e068aa0f53e5bfec8fb5948a728bb2d71cc4",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-server-rdp-third-admin-session-capacity/",
+      "id": 1588,
+      "date": "2027-01-01T10:39:40",
+      "tag": "20270101-10",
+      "title": "چرا اتصال همکار سوم به دسکتاپ سرور ویندوز رد می‌شود؟",
+      "proofSha256": "2f459100bc651167a8cbc26ace2343c2204baeb30c3ddce742991c79c9f9be3e",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/cctv-tester-tvi-ip-input-resolution-check/",
+      "id": 1590,
+      "date": "2027-01-01T10:40:38",
+      "tag": "20270101-10",
+      "title": "وقتی تستر دوربین تصویر نمی‌دهد، از کجا بفهمیم ورودی و سیگنال سازگارند؟",
+      "proofSha256": "3dfe0f5ce846295e9d045a9efddfcce50884eee00a8bd03227681ccd16ecbeef",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/vmware-snapshot-memory-or-guest-file-system-quiesce/",
+      "id": 1592,
+      "date": "2027-01-01T10:41:36",
+      "tag": "20270101-10",
+      "title": "در اسنپ‌شات VMware، ذخیرهٔ حافظه با آماده‌سازی فایل‌سیستم مهمان چه فرقی دارد؟",
+      "proofSha256": "14669ab65071016d3f01e41b6d23a16c4561311c72c39bcde710009a81991a4b",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-san-duplicate-disk-mpio-lun-paths/",
+      "id": 1594,
+      "date": "2027-01-01T10:42:32",
+      "tag": "20270101-10",
+      "title": "چرا بعد از اتصال مسیر دوم به SAN، ویندوز یک دیسک را دوبار نشان می‌دهد؟",
+      "proofSha256": "0ac0b1cccbbea75f61d8c925e4f91b1796606ae7ccc0131377d807d848bd4dcb",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/hpe-xl290n-suv-usb-power-limit/",
+      "id": 1596,
+      "date": "2027-01-01T13:10:08",
+      "tag": "20270101-13",
+      "title": "چرا حافظهٔ USB روی کابل SUV سرور HPE XL290n Gen10 Plus شناسایی نمی‌شود؟",
+      "proofSha256": "54ec3a58631d4bf6ad4c93256a785074cd0a3bad1daddf12731745079c710920",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-smb-guest-rejection-event-31017/",
+      "id": 1598,
+      "date": "2027-01-01T13:11:26",
+      "tag": "20270101-13",
+      "title": "خطای An Extended Error در پوشهٔ اشتراکی ویندوز چه زمانی به ورود مهمان مربوط است؟",
+      "proofSha256": "9aa7a9e43b1f7be6c3e627bf218810c517d96e4562f8117e52414bf87c774e48",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/tp-link-access-point-mode-parental-controls-qos/",
+      "id": 1600,
+      "date": "2027-01-01T13:12:43",
+      "tag": "20270101-13",
+      "title": "چرا بعد از تغییر روتر TP-Link به حالت اکسس پوینت، کنترل والدین و QoS ناپدید می‌شوند؟",
+      "proofSha256": "31f6ad9b4a7c68d7e24663954a9d6a60dfaa0c3242423683f4954e614dd0452d",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/wifi-wpa3-only-older-device-transition-check/",
+      "id": 1602,
+      "date": "2027-01-01T13:15:35",
+      "tag": "20270101-13",
+      "title": "بعد از فعال کردن WPA3 چرا فقط دستگاه‌های قدیمی به وای‌فای وصل نمی‌شوند؟",
+      "proofSha256": "57c9b774a0d6ec397e4c7194898e6949e5d6a26e687be1e1d5a80bd99f29bccc",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/rack-pdu-per-outlet-metering-vs-switching/",
+      "id": 1604,
+      "date": "2027-01-01T13:16:59",
+      "tag": "20270101-13",
+      "title": "آیا از نمایشگر پاور ماژول رک می‌شود مصرف هر سرور را جدا خواند؟",
+      "proofSha256": "490ca17961dad6cccd143e042bade2b485ac29211d3885f667b13f3d499cdfa4",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/windows-server-update-rebootrequired-result/",
+      "id": 1606,
+      "date": "2027-01-01T13:18:16",
+      "tag": "20270101-13",
+      "title": "آیا نصب موفق آپدیت ویندوز سرور یعنی دیگر نیازی به ری‌استارت نیست؟",
+      "proofSha256": "3acb158d54c48627ea0989b0532fa42d31252c828498a152a7a992a543b0c7be",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/dl580-gen9-mirrored-memory-usable-capacity/",
+      "id": 1608,
+      "date": "2027-01-01T13:19:42",
+      "tag": "20270101-13",
+      "title": "چرا در سرور DL580 Gen9 همهٔ رم‌ها دیده می‌شوند ولی فقط نیمی از ظرفیت قابل استفاده است؟",
+      "proofSha256": "bb7f0170cee6c3387539860602bc348ed122b4bbeede3f957718131b0a02bad5",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ups-transfer-time-switch-restarts-on-outage/",
+      "id": 1610,
+      "date": "2027-01-01T13:20:59",
+      "tag": "20270101-13",
+      "title": "چرا سوئیچ درست لحظهٔ رفتن برق ری‌استارت می‌شود ولی UPS روشن می‌ماند؟",
+      "proofSha256": "d669f0585da2117a433cc78df6058be9045ab730e1bee90ec5e6fac19d6d8cff",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/starlink-ethernet-adapter-or-router-3-lan/",
+      "id": 1612,
+      "date": "2027-01-01T13:22:16",
+      "tag": "20270101-13",
+      "title": "برای اتصال روتر دفتر به استارلینک، آداپتور اترنت لازم است یا پورت خود روتر کافی است؟",
+      "proofSha256": "c04de1c461ca7c5085cc2a55bd5ea7c010a2f9a89939a4a55ff89a7f4af55baa",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/xiaomi-ra75-ethernet-port-ap-or-extender/",
+      "id": 1614,
+      "date": "2027-01-01T13:23:34",
+      "tag": "20270101-13",
+      "title": "کابل شبکهٔ تقویت‌کنندهٔ شیائومی RA75 را به روتر بزنیم یا به تلویزیون؟",
+      "proofSha256": "d415c5248bb643f37ed8c3a71cf60ff792f4ddf18dfc772c568bc5e828912053",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/samsung-galaxy-home-wifi-inspection-walk-test/",
+      "id": 1616,
+      "date": "2027-01-01T13:24:51",
+      "tag": "20270101-13",
+      "title": "چطور با گوشی گلکسی پیش از نصب دستگاه، نقاط ضعیف وای‌فای را پیدا کنیم؟",
+      "proofSha256": "33884eaf8169bccb30bf918418bb62e5dc5544aea7c862bef6ac72bf463bfdbf",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/eset-firewall-missing-or-managed/",
+      "id": 1618,
+      "date": "2027-01-01T16:11:03",
+      "tag": "20270101-16",
+      "title": "چرا گزینهٔ فایروال در ESET پیدا نمی‌شود یا قابل تغییر نیست؟",
+      "proofSha256": "42d3a9386508c555d8aaa4a90a528e5e484a0d52df285500593159707c174407",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ad-security-group-member-added-audit/",
+      "id": 1620,
+      "date": "2027-01-01T16:12:46",
+      "tag": "20270101-16",
+      "title": "چه کسی کاربر را به گروه امنیتی اکتیو دایرکتوری اضافه کرده است؟",
+      "proofSha256": "c731d8900486ed847a002ecece7672ef2391cecc74428dc8a79cc03e81af961e",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/workgroup-local-account-share-access/",
+      "id": 1622,
+      "date": "2027-01-01T16:13:10",
+      "tag": "20270101-16",
+      "title": "در Workgroup کدام حساب برای باز کردن پوشهٔ مشترک معتبر است؟",
+      "proofSha256": "b5c5483dc550d19451ba8ab3f72b18a62ac646cc98e7529b61f55cf252e13a74",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/sophos-red-split-tunnel-internet-loss/",
+      "id": 1624,
+      "date": "2027-01-01T16:13:33",
+      "tag": "20270101-16",
+      "title": "چرا با قطع تونل Sophos RED اینترنت شعبه هم قطع می‌شود؟",
+      "proofSha256": "37b3f290c3c661f5ef663d688e6e546ef9fae7ade6b79b47e0d2369e1c36cafd",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ai-ticket-summary-evidence-check/",
+      "id": 1626,
+      "date": "2027-01-01T16:13:55",
+      "tag": "20270101-16",
+      "title": "چطور خطای خلاصه‌سازی هوش مصنوعی را پیش از بستن تیکت شبکه پیدا کنیم؟",
+      "proofSha256": "85e880db01ced71d3f36bb15277b859f6e9036e9ca11d9a9df03809711baf283",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/local-ai-workstation-concurrent-users-test/",
+      "id": 1628,
+      "date": "2027-01-01T16:14:18",
+      "tag": "20270101-16",
+      "title": "برای چند کاربر هوش مصنوعی محلی، یک ورک‌استیشن کافی است؟",
+      "proofSha256": "59042f9bddbd353c89b9d2b833a670920762d00b1b7cb589587471b2c6225dc5",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/hpe-oneview-staged-vs-active-firmware/",
+      "id": 1630,
+      "date": "2027-01-01T16:36:06",
+      "tag": "20270101-16",
+      "title": "در HPE OneView بستهٔ Firmware آماده شده است؛ چطور بفهمیم نسخهٔ جدید واقعاً فعال است؟",
+      "proofSha256": "619f2c15d35354c49155702e7a40c19caa4ff4337bb7c220a263abbfc0081183",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/catalyst-2960x-9200-stack-migration-check/",
+      "id": 1632,
+      "date": "2027-01-01T16:37:00",
+      "tag": "20270101-16",
+      "title": "آیا موقع جایگزینی Catalyst 2960-X می‌توان سوئیچ 9200 را به همان استک اضافه کرد؟",
+      "proofSha256": "ef9064fe03e898747c0e552480d176ad60f74206f4d781aec5138556a310d129",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ilo5-installation-queue-pending-expired/",
+      "id": 1634,
+      "date": "2027-01-01T16:37:50",
+      "tag": "20270101-16",
+      "title": "چرا صف نصب iLO 5 روی Pending یا Expired مانده است؟",
+      "proofSha256": "77d711a1476f2de2af5deb8dc9411cf599b2594cf669ab5635d93345a1a37b00",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/sdwan-bfd-up-application-sla-path/",
+      "id": 1636,
+      "date": "2027-01-01T16:38:30",
+      "tag": "20270101-16",
+      "title": "چرا تونل SD-WAN وصل است ولی تماس صوتی از مسیر ضعیف می‌گذرد؟",
+      "proofSha256": "387b645e8030931b20991d459028346cd1eaea02f0f7ec55b9caa83560b9d1aa",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/dl380-rack-rail-rear-clearance-cma/",
+      "id": 1638,
+      "date": "2027-01-01T16:39:18",
+      "tag": "20270101-16",
+      "title": "آیا درِ پشت رک پس از نصب DL380 و بازوی کابل بسته می‌شود؟",
+      "proofSha256": "bf763a2cfefaab622d284476e71cb1f9ab8218146182cddeffe4deb736eaf853",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/sophos-ha-ipsec-tunnel-vs-session-failover/",
+      "id": 1640,
+      "date": "2027-01-01T16:39:56",
+      "tag": "20270101-16",
+      "title": "پس از جابه‌جایی Sophos HA چرا تونل IPsec برقرار است ولی برنامه دوباره وصل می‌شود؟",
+      "proofSha256": "daf721eda6c1ef428edca66d62b85257766c9e0c6c907c81d10a36a8bcf7ec96",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/dl380-gen10-sff-lff-cage-controller-fit/",
+      "id": 1642,
+      "date": "2027-01-01T16:40:27",
+      "tag": "20270101-16",
+      "title": "آیا جای خالی جلوی DL380 Gen10 برای افزودن دیسک کافی است؟",
+      "proofSha256": "6807475327f4274eab62e3912819f3fe713da48a6550b0e78ac598b47af9e26a",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/synology-dsm-ups-safe-mode-before-runtime/",
+      "id": 1644,
+      "date": "2027-01-01T16:45:26",
+      "tag": "20270101-16",
+      "title": "چرا فایل‌های NAS سینولوژی قبل از تمام شدن باتری UPS از دسترس خارج می‌شوند؟",
+      "proofSha256": "016509b18edc4c860bfef7884536daf0597cf8e793715df6b8c27bd3655d05e8",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/poe-copper-clad-aluminium-acceptance/",
+      "id": 1646,
+      "date": "2027-01-01T16:45:57",
+      "tag": "20270101-16",
+      "title": "کابل شبکه تست اتصال را پاس کرده است؛ برای تشخیص ریسک CCA در مسیر PoE چه بخواهیم؟",
+      "proofSha256": "715dce4fd7cc95602c1fa18054bcf0af6a1ed386ff0113c67fdafac32d1453dc",
+      "proofFlagsValid": true,
+      "sitemap": true
+    },
+    {
+      "url": "https://tehnet.ir/ceiling-access-point-wall-mount-coverage-test/",
+      "id": 1648,
+      "date": "2027-01-01T16:46:27",
+      "tag": "20270101-16",
+      "title": "اگر اکسس‌پوینت سقفی را روی دیوار بزنیم پوشش کدام اتاق‌ها عوض می‌شود؟",
+      "proofSha256": "6c209630de783da86df86c2dfd6fcc4d90200438276314904eeaac57c647b11c",
+      "proofFlagsValid": true,
+      "sitemap": true
+    }
+  ],
+  "pendingDirectPatches": [
+    {
+      "wpId": 1453,
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "goal": "مسیر ارجاع اختلال DNS اکتیو دایرکتوری به پشتیبان",
+      "beforeDigest": "4547ec23b4eae6e7688d8ceed52ef9b63631ac2ccbb83f28e4e875ae00e81c1c",
+      "afterDigest": "b08e06106105e0e4d4b4047896329ca228a374daf0d88db83f9fecef05a3549c",
+      "backupCommit": "4e7c3c0cf0156fb2a9b74c1a16f12b51a152535c",
+      "reservation": {
+        "tag": "20270101-07",
+        "heading": "مسیر ارجاع اختلال DNS اکتیو دایرکتوری به پشتیبان",
+        "state": "reserved"
+      },
+      "currentNativeExact": true,
+      "publicBefore": [
+        {
+          "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "width": 1440,
+          "http": 200,
+          "xrobots": "",
+          "canonical": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": 1,
+          "words": 323,
+          "links": [
+            {
+              "url": "https://tehnet.ir/ad-replication-1722-source-destination/",
+              "text": "خطای ۱۷۲۲ در تکثیر اکتیو دایرکتوری؛ از کدام کنترل‌کننده شروع کنیم؟"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/mtcna/ip-dhcp-dns/",
+              "text": "آدرس‌دهی IP، DHCP و DNS در میکروتیک — MTCNA"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/dhcp-dns-troubleshooting/",
+              "text": "عیب‌یابی DHCP و DNS در MikroTik"
+            },
+            {
+              "url": "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+              "text": "چرا DHCP بعد از روشن شدن کامپیوتر BAD_ADDRESS ثبت می‌کند ولی دستگاه دومی پیدا نمی‌شود؟"
+            },
+            {
+              "url": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+              "text": "بعد از تغییر نیم‌سرور، چرا فهرست NS دامنه با ارجاع دامنهٔ بالادست فرق دارد؟"
+            },
+            {
+              "url": "https://tehnet.ir/services/mikrotik-tehran/",
+              "text": "پیکربندی DHCP و DNS در میکروتیک"
+            },
+            {
+              "url": "https://tehnet.ir/learn/articles/#t-dhcp-dns",
+              "text": "مقالات بیشتر دربارهٔ DHCP، DNS و آدرس‌دهی"
+            }
+          ],
+          "overflow": false
+        },
+        {
+          "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "width": 390,
+          "http": 200,
+          "xrobots": "",
+          "canonical": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": 1,
+          "words": 323,
+          "links": [
+            {
+              "url": "https://tehnet.ir/ad-replication-1722-source-destination/",
+              "text": "خطای ۱۷۲۲ در تکثیر اکتیو دایرکتوری؛ از کدام کنترل‌کننده شروع کنیم؟"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/mtcna/ip-dhcp-dns/",
+              "text": "آدرس‌دهی IP، DHCP و DNS در میکروتیک — MTCNA"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/dhcp-dns-troubleshooting/",
+              "text": "عیب‌یابی DHCP و DNS در MikroTik"
+            },
+            {
+              "url": "https://tehnet.ir/windows-dhcp-bad-address-arp-probe-4199/",
+              "text": "چرا DHCP بعد از روشن شدن کامپیوتر BAD_ADDRESS ثبت می‌کند ولی دستگاه دومی پیدا نمی‌شود؟"
+            },
+            {
+              "url": "https://tehnet.ir/dns-delegation-parent-child-ns-mismatch/",
+              "text": "بعد از تغییر نیم‌سرور، چرا فهرست NS دامنه با ارجاع دامنهٔ بالادست فرق دارد؟"
+            },
+            {
+              "url": "https://tehnet.ir/services/mikrotik-tehran/",
+              "text": "پیکربندی DHCP و DNS در میکروتیک"
+            },
+            {
+              "url": "https://tehnet.ir/learn/articles/#t-dhcp-dns",
+              "text": "مقالات بیشتر دربارهٔ DHCP، DNS و آدرس‌دهی"
+            }
+          ],
+          "overflow": false
+        }
+      ],
+      "publicAfter": [
+        {
+          "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "width": 1440,
+          "error": "TimeoutError: Navigation timeout of 20000 ms exceeded"
+        },
+        {
+          "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+          "width": 390,
+          "error": "TimeoutError: Navigation timeout of 20000 ms exceeded"
+        }
+      ],
+      "sitemap": true,
+      "linkTargets": {
+        "cta": "ConnectionError",
+        "old": 200,
+        "source": 200
+      },
+      "fullyVerified": false,
+      "state": "native publish readback exact; regular public navigation timeout; no replay; reservation retained"
+    },
+    {
+      "wpId": 1467,
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "goal": "تحویل شواهد سقف حافظهٔ متعهد به پشتیبان ویندوز",
+      "beforeDigest": "590fa1250813cafc3267dbc96be5830b3f68383e0239d08373b78f83ecbe5532",
+      "afterDigest": "b87733543ec5c26acd82e88504e6a235f8a891b5aec8aa328c469652bcb2a0a6",
+      "backupCommit": "4e7c3c0cf0156fb2a9b74c1a16f12b51a152535c",
+      "reservation": {
+        "tag": "20270101-07",
+        "heading": "تحویل شواهد سقف حافظهٔ متعهد به پشتیبان ویندوز",
+        "state": "reserved"
+      },
+      "currentNativeExact": true,
+      "publicBefore": [
+        {
+          "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "width": 1440,
+          "http": 200,
+          "xrobots": "",
+          "canonical": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": 1,
+          "words": 330,
+          "links": [
+            {
+              "url": "https://tehnet.ir/server-dimm-slot-plan/",
+              "text": "چرا با افزودن رم به سرور، سرعت ثبت‌شدهٔ حافظه کم می‌شود؟"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/",
+              "text": "شروع با RouterOS و Winbox؛ راهنمای نوشتاری"
+            },
+            {
+              "url": "https://tehnet.ir/prometheus-alert-pending-label-change-for/",
+              "text": "چرا هشدار Prometheus با وجود تداوم مشکل در حالت pending می‌ماند؟"
+            },
+            {
+              "url": "https://tehnet.ir/linux-memavailable-low-free-memory/",
+              "text": "وقتی حافظهٔ آزاد لینوکس کم است از روی MemAvailable چه می‌فهمیم؟"
+            },
+            {
+              "url": "https://tehnet.ir/mtcna-learning-path/",
+              "text": "مسیر یادگیری میکروتیک؛ دوره MTCNA تهران نتورک"
+            },
+            {
+              "url": "https://tehnet.ir/certificate-san-office-alias/",
+              "text": "چرا گواهی سایت داخلی با نام کامل معتبر است و با نام کوتاه هشدار می‌دهد؟"
+            },
+            {
+              "url": "https://tehnet.ir/services/mikrotik-tehran/",
+              "text": "خدمات میکروتیک"
+            },
+            {
+              "url": "https://tehnet.ir/learn/articles/#t-routeros-basics",
+              "text": "مقالات بیشتر دربارهٔ کار با RouterOS و آزمایشگاه"
+            }
+          ],
+          "overflow": false
+        },
+        {
+          "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "width": 390,
+          "http": 200,
+          "xrobots": "",
+          "canonical": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "robots": [
+            "max-image-preview:large"
+          ],
+          "h1": 1,
+          "words": 330,
+          "links": [
+            {
+              "url": "https://tehnet.ir/server-dimm-slot-plan/",
+              "text": "چرا با افزودن رم به سرور، سرعت ثبت‌شدهٔ حافظه کم می‌شود؟"
+            },
+            {
+              "url": "https://tehnet.ir/learn/mikrotik/mtcna/routeros-winbox/",
+              "text": "شروع با RouterOS و Winbox؛ راهنمای نوشتاری"
+            },
+            {
+              "url": "https://tehnet.ir/prometheus-alert-pending-label-change-for/",
+              "text": "چرا هشدار Prometheus با وجود تداوم مشکل در حالت pending می‌ماند؟"
+            },
+            {
+              "url": "https://tehnet.ir/linux-memavailable-low-free-memory/",
+              "text": "وقتی حافظهٔ آزاد لینوکس کم است از روی MemAvailable چه می‌فهمیم؟"
+            },
+            {
+              "url": "https://tehnet.ir/mtcna-learning-path/",
+              "text": "مسیر یادگیری میکروتیک؛ دوره MTCNA تهران نتورک"
+            },
+            {
+              "url": "https://tehnet.ir/certificate-san-office-alias/",
+              "text": "چرا گواهی سایت داخلی با نام کامل معتبر است و با نام کوتاه هشدار می‌دهد؟"
+            },
+            {
+              "url": "https://tehnet.ir/services/mikrotik-tehran/",
+              "text": "خدمات میکروتیک"
+            },
+            {
+              "url": "https://tehnet.ir/learn/articles/#t-routeros-basics",
+              "text": "مقالات بیشتر دربارهٔ کار با RouterOS و آزمایشگاه"
+            }
+          ],
+          "overflow": false
+        }
+      ],
+      "publicAfter": [
+        {
+          "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "width": 1440,
+          "error": "TimeoutError: Navigation timeout of 20000 ms exceeded"
+        },
+        {
+          "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+          "width": 390,
+          "error": "TimeoutError: Navigation timeout of 20000 ms exceeded"
+        }
+      ],
+      "sitemap": true,
+      "linkTargets": {
+        "cta": "ConnectionError",
+        "old": 200,
+        "source": 200
+      },
+      "fullyVerified": false,
+      "state": "native publish readback exact; regular public navigation timeout; no replay; reservation retained"
+    }
+  ],
+  "analytics": "No verified current search/traffic/conversion or indexation data. No indexing requests.",
+  "competition": [
+    {
+      "url": "https://pikosystem.com/managed-it/",
+      "signal": "Contract scope, response types, remote/onsite and reporting buyer decision. Compare existing service before edit, no copied guarantee."
+    }
+  ],
+  "nativeSampleGaps": [
+    {
+      "id": 1636,
+      "url": "https://tehnet.ir/sdwan-bfd-up-application-sla-path/",
+      "wordCount": 222,
+      "existingInternal": "https://tehnet.ir/office-failover-link-up-internet-down/",
+      "gap": "Native only one related guide; missing Cisco primary source and direct enterprise support pathway. Document AAR metrics/policy match/time window, no change to customer's deployed policy.",
+      "source": "https://www.cisco.com/c/en/us/td/docs/routers/sdwan/26x-later/policies/policies-configuration-guide/AAR/sla-aar.html",
+      "cta": "https://tehnet.ir/services/network-support-tehran/",
+      "status": "held service CTA/health failure; no edit"
+    },
+    {
+      "id": 1646,
+      "url": "https://tehnet.ir/poe-copper-clad-aluminium-acceptance/",
+      "wordCount": 244,
+      "existingInternal": "https://tehnet.ir/poe-budget-camera-phone-ap/",
+      "gap": "Native only one related guide; missing test-vendor evidence and verified procurement CTA. Fluke differentiates CCA and standard cable risk; do not infer CCA from one resistance value or prescribe unsupported thresholds.",
+      "source": "https://www.flukenetworks.com/blog/cabling-chronicles/cca-not-worth-savings-or-risk",
+      "cta": "https://tehnet.ir/services/network-support-tehran/",
+      "status": "held; no edit"
+    }
+  ],
+  "holds": [
+    "Home/REST list/maps 200, but ordinary priority service CTA/setup and generic REST root failed. Pending main 2 patches native exact but 4 normal browser viewports timeout; source and old targets 200; no full public confirmation.",
+    "63 technical publications already above daily quality target, quality still needs review. No count-forcing new content; no replay, cache purge or re-reservation."
+  ],
+  "next": "Once healthy verify two reserved morning patches without re-writing; prioritize source/CTA conversion gaps in existing useful articles rather than extra articles."
+}
