@@ -1,0 +1,30 @@
+{
+  "asOf": "2027-01-01 morning Tehran",
+  "items": [
+    {
+      "wpId": 1453,
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "heading": "مسیر ارجاع اختلال DNS اکتیو دایرکتوری به پشتیبان",
+      "original": "<!-- wp:paragraph -->\n<p>ممکن است بعد از روشن شدن کنترل‌کنندهٔ دامنه، سرویس DNS در حال اجرا باشد و هنوز به پرس‌وجوهای ناحیهٔ دامنه پاسخ ندهد. در محیطی که ناحیه‌ها در Active Directory نگهداری می‌شوند، رویداد ۴۰۱۳ می‌تواند هنگام انتظار برای همگام‌سازی اولیه ثبت شود. آخرین وضعیت را با زمان همان راه‌اندازی مقایسه کنید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">یک خط زمانی از همان سرور بسازید</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>زمان روشن شدن، اولین و آخرین رویداد ۴۰۱۳ و زمان آخرین تکثیر موفق بخش‌های مربوط به DNS را یادداشت کنید. ساعت ثبت رویدادها را روی یک مبنا بخوانید. موفقیتی که به پیش از راه‌اندازی فعلی تعلق دارد، آماده شدن این نوبت را نشان نمی‌دهد. در محیط چندسروری مشخص کنید کدام شریک تکثیر هنگام شروع در دسترس بوده است.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">پاسخ را از همان کنترل‌کننده بخوانید</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>با کمک مدیر دامنه، بارگذاری ناحیه و پاسخ مستقیم همان سرویس به یک رکورد شناخته‌شدهٔ داخلی را بررسی کنید. سپس رکورد سرویس لازم برای یافتن کنترل‌کننده را بسنجید. اگر رایانهٔ کاربر از DNS جایگزین پاسخ گرفته باشد، موفقیت ورود کاربر به‌تنهایی آمادگی سرور اول را ثابت نمی‌کند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>چه زمانی بررسی را ادامه دهیم؟</strong><br>اگر پس از همگامی، ناحیه بارگذاری شده و پاسخ مستقیم پایدار است، مدت تأخیر را برای مقایسه با راه‌اندازی‌های بعدی ثبت کنید. اگر رویداد تکرار می‌شود و رکوردها همچنان پاسخ ندارند، خطای تکثیر همان بخش و دسترسی به DNS شریک را پیگیری کنید. برای کوتاه کردن انتظار، شرط همگام‌سازی اولیه را غیرفعال نکنید.<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/ad-replication-1722-source-destination/\">خطای ۱۷۲۲ در تکثیر اکتیو دایرکتوری؛ از کدام کنترل‌کننده شروع کنیم؟</a></p>\n<!-- /wp:paragraph -->",
+      "exactPatch": {
+        "old": "<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/ad-replication-1722-source-destination/\">",
+        "new": "<br><br><a href=\"https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-dns-event-id-4013\">مستند رسمی مایکروسافت درباره رخداد ۴۰۱۳</a> این وضعیت را در بستر انتظار DNS برای Active Directory بررسی می‌کند. اگر پاسخ DNS داخلی همچنان قطع است، در درخواست <a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه سازمانی</a> خط زمانی راه‌اندازی، نام مستعار کنترل‌کننده‌های درگیر، نتیجه پاسخ مستقیم همان DNS و وضعیت تکثیر را بدون رمز یا داده حساس ارائه کنید؛ این مسیر از تغییر تنظیمات روتر بدون شاهد دقیق‌تر است.<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/ad-replication-1722-source-destination/\">"
+      },
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-dns-event-id-4013",
+      "cta": "https://tehnet.ir/services/network-support-tehran/"
+    },
+    {
+      "wpId": 1467,
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "heading": "تحویل شواهد سقف حافظهٔ متعهد به پشتیبان ویندوز",
+      "original": "<!-- wp:paragraph -->\n<p>کاربر هنگام باز کردن یک برنامه با هشدار کمبود حافظه روبه‌رو می‌شود، در حالی که در Task Manager هنوز بخشی از RAM در دسترس است. برای بررسی این تناقض، مقدار Available را در کنار دو عدد Committed بخوانید. این بخش‌ها دو محدودیت متفاوت را نشان می‌دهند.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">دو عدد Committed چه می‌گویند؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>در بخش Performance و نمای Memory، عدد اول مقدار حافظه‌ای است که ویندوز در سطح سیستم متعهد به پشتیبانی از آن شده و عدد دوم سقف فعلی این تعهد است. این سقف به حافظهٔ فیزیکی و فایل‌های صفحه‌بندی وابسته است. مقدار Available به حافظهٔ فیزیکی در دسترس مربوط می‌شود. فاصلهٔ دو عدد Committed را معادل فضای خالی دیسک یا RAM آزاد نگیرید.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:heading -->\n<h2 class=\"wp-block-heading\">هنگام بروز خطا چه چیزی ثبت کنیم؟</h2>\n<!-- /wp:heading -->\n\n<!-- wp:paragraph -->\n<p>قبل از اجرای کار معمول و هنگام مشاهدهٔ پیام، همین سه مقدار را با ساعت و متن دقیق خطا ثبت کنید. اگر تعهد به سقف نزدیک شده، مقدار Commit size فرایندها را طی همان کار مقایسه کنید. برنامه‌ای که بیشترین حافظهٔ فیزیکی را در لحظه اشغال کرده لزوماً بیشترین افزایش تعهد را ایجاد نکرده است.</p>\n<!-- /wp:paragraph -->\n\n<!-- wp:paragraph -->\n<p><strong>نتیجه را به اقدام درست وصل کنید</strong><br>اگر سقف نزدیک است، فضای خالی محل فایل صفحه‌بندی و سیاست فعلی مدیریت آن را به مدیر سیستم گزارش دهید. اگر فاصلهٔ زیادی تا سقف باقی مانده، محدودیت خود برنامه یا نوع درخواست حافظه را جدا بررسی کنید. برای بازتولید هشدار، فایل صفحه‌بندی را غیرفعال نکنید و برنامه‌های دارای کار ذخیره‌نشده را نبندید.<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/server-dimm-slot-plan/\">چرا با افزودن رم به سرور، سرعت ثبت‌شدهٔ حافظه کم می‌شود؟</a></p>\n<!-- /wp:paragraph -->",
+      "exactPatch": {
+        "old": "<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/server-dimm-slot-plan/\">",
+        "new": "<br><br><a href=\"https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file\">مستند رسمی مایکروسافت درباره Page File و System Commit</a> تفاوت سقف تعهد و حافظه فیزیکی را توضیح می‌دهد. برای درخواست <a href=\"https://tehnet.ir/services/network-support-tehran/\">پشتیبانی شبکه و سیستم‌های سازمانی</a> زمان هشدار، دو عدد Committed، Available، فضای دیسک و افزایش Commit size در فرایندهای مرتبط را در بازه قبل و هنگام مشکل ثبت کنید؛ این شواهد به تصمیم بین بررسی برنامه، فایل صفحه‌بندی یا ظرفیت واقعی سیستم کمک می‌کند.<br><br>راهنمای مرتبط <a href=\"https://tehnet.ir/server-dimm-slot-plan/\">"
+      },
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "cta": "https://tehnet.ir/services/network-support-tehran/"
+    }
+  ],
+  "scope": "Public article content only; before snapshot, not evidence of publication."
+}
