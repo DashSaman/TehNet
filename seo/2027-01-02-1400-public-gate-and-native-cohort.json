@@ -1,0 +1,838 @@
+{
+  "schema": 1,
+  "cycle": "2027-01-02 14:00 Asia/Tehran",
+  "scope": "public nonconfidential; read-only reconciliation of existing work, not new publication",
+  "site": "https://tehnet.ir",
+  "previous": {
+    "receipt": "seo/2027-01-02-1100-public-gate-and-native-cohort.json",
+    "commit": "772bf0dc93c66b5a473776c63a29b9798753bfeb",
+    "nativeAndSavedProof": 32,
+    "lastConfirmedInventory": {
+      "date": "2027-01-01",
+      "posts": 358,
+      "pages": 47,
+      "mappedPosts": 358,
+      "mappedPages": 44
+    }
+  },
+  "publicGate": {
+    "site": "tehnet.ir",
+    "totals": {},
+    "checks": {
+      "/wp-sitemap.xml": "ReadTimeout",
+      "/wp-sitemap-posts-post-1.xml": "ReadTimeout",
+      "/wp-sitemap-posts-page-1.xml": "ReadTimeout",
+      "/": "ReadTimeout",
+      "/wp-json/": "ReadTimeout",
+      "/services/network-support-tehran/": "ReadTimeout",
+      "/network-setup-tehran/": "ReadTimeout",
+      "/ad-replication-1722-source-destination/": "ReadTimeout",
+      "/server-dimm-slot-plan/": "ReadTimeout",
+      "/windows-dns-event-4013-boot-timeline/": "ReadTimeout",
+      "/windows-committed-limit-available-memory/": "ReadTimeout"
+    },
+    "seconds": {
+      "/wp-sitemap.xml": 12.3,
+      "/wp-sitemap-posts-post-1.xml": 12.28,
+      "/wp-sitemap-posts-page-1.xml": 12.27,
+      "/": 12.28,
+      "/wp-json/": 12.3,
+      "/services/network-support-tehran/": 12.3,
+      "/network-setup-tehran/": 12.26,
+      "/ad-replication-1722-source-destination/": 12.3,
+      "/server-dimm-slot-plan/": 12.66,
+      "/windows-dns-event-4013-boot-timeline/": 12.62,
+      "/windows-committed-limit-available-memory/": 12.3
+    },
+    "redirects": {},
+    "mapcounts": {},
+    "posts_sitemap": 0,
+    "rest_errors": [
+      [
+        "posts",
+        "ReadTimeout"
+      ],
+      [
+        "pages",
+        "ReadTimeout"
+      ]
+    ],
+    "verdict": "BLOCKED",
+    "inventory": "unknown; REST and maps unavailable, 0 matches is not evidence of empty sitemap",
+    "observed": "one bounded normal public pass; 11 routes and 2 REST lists ReadTimeout, not a confirmed sitewide outage or origin cause"
+  },
+  "cohort": {
+    "uniqueToday": 44,
+    "byTag": {
+      "20270102-01": 3,
+      "20270102-04": 5,
+      "20270102-07": 8,
+      "20270102-10": 16,
+      "20270102-13": 12
+    },
+    "newVs11": 12,
+    "localSavedProofValid": 44,
+    "nativeWPWriterUniquePublishedTitlePrefixMatches": 44,
+    "independentCurrentPublicDateSitemapQAPassed": 0,
+    "interpretation": "Native list omits exact URLs and truncates titles; unique title-prefix + publish/date reconciled to saved local URL proof. Not independent current public QA or editorial quality confirmation.",
+    "items": [
+      {
+        "url": "https://tehnet.ir/rdp-disconnect-idle-session-time-limit/",
+        "title": "چرا ریموت دسکتاپ سرور در فاصله‌های زمانی مشخص قطع می‌شود؟",
+        "tag": "20270102-01",
+        "proofValid": true,
+        "proofSha256": "8058645ac417b3d5c25daa4e7d33fe73d8cfb077e5eab5871692c551adaa16b0",
+        "native": {
+          "title": "چرا ریموت دسکتاپ سرور در فاصله‌های زمانی مشخص ق...",
+          "id": 1674,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 271
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/qnap-qts-snapshot-reserved-pool-free-space/",
+        "title": "چرا بعد از حذف Snapshot در QNAP فضای آزاد Storage Pool بیشتر نمی‌شود؟",
+        "tag": "20270102-01",
+        "proofValid": true,
+        "proofSha256": "a2e75448b806bd0c26af6a633d0001e4e4773114069efaf633fe17b519f3e497",
+        "native": {
+          "title": "چرا بعد از حذف Snapshot در QNAP فضای آزاد Stora...",
+          "id": 1676,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 274
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/rdp-clipboard-large-file-over-2gb/",
+        "title": "چرا در ریموت دسکتاپ متن کپی می‌شود ولی فایل بزرگ‌تر از ۲ گیگابایت منتقل نمی‌شود؟",
+        "tag": "20270102-01",
+        "proofValid": true,
+        "proofSha256": "431c5411fe5b6d224e4bfc3f95d4578436bf084cc437d71130b6b7c578f8cf20",
+        "native": {
+          "title": "چرا در ریموت دسکتاپ متن کپی می‌شود ولی فایل بزر...",
+          "id": 1678,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 275
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/rack-pdu-c13-c19-server-cord-ends/",
+        "title": "برای خروجی C13 یا C19 رک چه کابل برقی به سرور می‌خورد؟",
+        "tag": "20270102-04",
+        "proofValid": true,
+        "proofSha256": "9e4b70c55cd537ec801f524394d8e76fb0ce900b98dfdda00581d6552421ec1e",
+        "native": {
+          "title": "برای خروجی C13 یا C19 رک چه کابل برقی به سرور م...",
+          "id": 1680,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 210
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-elevated-app-mapped-drive-missing/",
+        "title": "چرا برنامه‌ای که با دسترسی مدیر اجرا می‌شود درایو شبکه را نمی‌بیند؟",
+        "tag": "20270102-04",
+        "proofValid": true,
+        "proofSha256": "c63978d34d8161e50b9dca9eeb12e2475557bd897751789b044d4d662c6f0aa0",
+        "native": {
+          "title": "چرا برنامه‌ای که با دسترسی مدیر اجرا می‌شود درا...",
+          "id": 1682,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 225
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-shared-printer-host-share-name/",
+        "title": "چاپگر اشتراکی در فهرست ویندوز نیست؛ نام درست آن را از کجا پیدا کنیم؟",
+        "tag": "20270102-04",
+        "proofValid": true,
+        "proofSha256": "97c1f00dfd58b6d801b75b7b535f3f45618efae9e43ab59d0630bafc065d9b1d",
+        "native": {
+          "title": "چاپگر اشتراکی در فهرست ویندوز نیست؛ نام درست آن...",
+          "id": 1684,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 215
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/esxi-autostart-vm-start-order-after-power/",
+        "title": "میزبان ESXi روشن شده است؛ چرا ماشین مجازی بعد از برگشت برق خاموش مانده؟",
+        "tag": "20270102-04",
+        "proofValid": true,
+        "proofSha256": "f23525dd27ba84db9fca658dc7634ec80b41e08d7f9d7db00e256a586121721e",
+        "native": {
+          "title": "میزبان ESXi روشن شده است؛ چرا ماشین مجازی بعد ا...",
+          "id": 1686,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 231
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/network-support-visits-remote-time-reconciliation/",
+        "title": "چطور بازدید حضوری و زمان پشتیبانی از راه دور را با گزارش تیکت‌ها تطبیق دهیم؟",
+        "tag": "20270102-04",
+        "proofValid": true,
+        "proofSha256": "1004a3c188b2c096fdb072292eef35f48e81d5e3eeb466dc64c753010284bfe1",
+        "native": {
+          "title": "چطور بازدید حضوری و زمان پشتیبانی از راه دور را...",
+          "id": 1688,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 231
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/esxi-no-network-adapters-hpe-pci-id-driver-match/",
+        "title": "خطای No Network Adapters در نصب ESXi روی سرور HPE را چطور بررسی کنیم؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "687d438caaf543a6a26a7a70e5ce38c73a7361141e7f6c3b40854a8f436474c4",
+        "native": {
+          "title": "خطای No Network Adapters در نصب ESXi روی سرور H...",
+          "id": 1690,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 201
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hpe-gen10-installed-os-boot-mode-uefi-legacy/",
+        "title": "چرا سرور HPE دیسک منطقی را می‌بیند ولی سیستم‌عامل قبلی بالا نمی‌آید؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "00b2cc04a4ff3c32a951528c275e6fed1c0c1a69e184cbbc163b756ac5d9e029",
+        "native": {
+          "title": "چرا سرور HPE دیسک منطقی را می‌بیند ولی سیستم‌عا...",
+          "id": 1692,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 206
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/fiber-negative-insertion-loss-reference-jumpers/",
+        "title": "چرا افت فیبر در گزارش تست نوری منفی شده است؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "5b01bb8b995fb0d48c475a3a622c89e1a8954954f90ec96516e2badca0064bbe",
+        "native": {
+          "title": "چرا افت فیبر در گزارش تست نوری منفی شده است؟",
+          "id": 1694,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 205
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-ethernet-dock-wifi-wcm-policy/",
+        "title": "چرا با اتصال کابل شبکه به داک، وی‌فای ویندوز دیگر وصل نمی‌شود؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "c84f1b4c541f56bf177972da6d1fe72f4e32bb617394827cb1b01d0711c91af5",
+        "native": {
+          "title": "چرا با اتصال کابل شبکه به داک، وی‌فای ویندوز دی...",
+          "id": 1696,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 203
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hpe-ilo-virtual-media-inserted-next-boot-iso/",
+        "title": "چرا فایل ISO در iLO متصل است اما سرور از آن بوت نمی‌شود؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "966b263c3cb4a1eb0428278675899d6d1b8ba5f2f61810996f9c3ea0a4042bde",
+        "native": {
+          "title": "چرا فایل ISO در iLO متصل است اما سرور از آن بوت...",
+          "id": 1698,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 209
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-dns-alternate-server-nxdomain-timeout/",
+        "title": "چرا ویندوز بعد از پاسخ NXDOMAIN سراغ DNS دوم نمی‌رود؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "f10f2fb4e1f15d2f4aa432b2feab7062d1cda6dc34630619a7ca37ba1425aa5c",
+        "native": {
+          "title": "چرا ویندوز بعد از پاسخ NXDOMAIN سراغ DNS دوم نم...",
+          "id": 1700,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 200
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/switch-mac-aging-link-up-unknown-unicast/",
+        "title": "چرا با روشن بودن چراغ پورت، نشانی MAC رایانه از جدول سوئیچ حذف می‌شود؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "ac075432674e2232a5f5a73c357618fa9a1ba6e7436787089439057e5f80b9a4",
+        "native": {
+          "title": "چرا با روشن بودن چراغ پورت، نشانی MAC رایانه از...",
+          "id": 1702,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 206
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/ip-camera-vbr-mbr-motion-uplink-playback/",
+        "title": "چرا تصویر دوربین شبکه فقط هنگام شلوغی صحنه خراب می‌شود؟",
+        "tag": "20270102-07",
+        "proofValid": true,
+        "proofSha256": "60eef08126a935304e4ae9bd98ac4ebbc606475d2178e55e632b578e866d743f",
+        "native": {
+          "title": "چرا تصویر دوربین شبکه فقط هنگام شلوغی صحنه خراب...",
+          "id": 1704,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 204
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/realvnc-linux-black-screen-headless-display/",
+        "title": "چرا RealVNC در لینوکس وصل می‌شود اما صفحه سیاه است؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "2687fd24528c7467b78cf06e02b7514f367f0c2a4fedff42cf77c91a3ec5cfb6",
+        "native": {
+          "title": "چرا RealVNC در لینوکس وصل می‌شود اما صفحه سیاه ...",
+          "id": 1706,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 185
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/catalyst-3750-vlan-database-startup-config/",
+        "title": "چرا پس از برگرداندن تنظیمات سوئیچ ۳۷۵۰، شبکه‌های مجازی قبلی هنوز دیده می‌شوند؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "89254625a9dcff20b4b38741e9679fb09fedf9a20e6bffbf05ea891f288c373c",
+        "native": {
+          "title": "چرا پس از برگرداندن تنظیمات سوئیچ ۳۷۵۰، شبکه‌ها...",
+          "id": 1708,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 180
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-lso-packets-larger-than-mtu/",
+        "title": "چرا در گزارش ارسال ویندوز بسته‌های بزرگ‌تر از MTU می‌بینیم؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "72ffb5e8e6b8fcd7574e560f02a32e18a93f52d06af4800765f20d54b249bb23",
+        "native": {
+          "title": "چرا در گزارش ارسال ویندوز بسته‌های بزرگ‌تر از M...",
+          "id": 1710,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 196
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hpe-smart-array-spare-activation-predictive-failure/",
+        "title": "چرا دیسک یدکی سرور HPE قبل از خرابی کامل دیسک اصلی فعال شده است؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "c08f22a2da416706aa3fe923c0938b95150e3ad5cdca9d131a43b9b11f3f86f1",
+        "native": {
+          "title": "چرا دیسک یدکی سرور HPE قبل از خرابی کامل دیسک ا...",
+          "id": 1712,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 190
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/nginx-x-forwarded-for-trusted-proxy-log-address/",
+        "title": "چرا نشانی کاربر در گزارش NGINX با اولین نشانی X-Forwarded-For فرق دارد؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "ad9a79c0dbd9d1d681f7995a9ca29e231b10907af952950c9e466615fc8b01ba",
+        "native": {
+          "title": "چرا نشانی کاربر در گزارش NGINX با اولین نشانی X...",
+          "id": 1714,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 189
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hpe-dl365-gen10-plus-power-supply-pair-ratings/",
+        "title": "برای جایگزینی یکی از دو پاور سرور DL365 Gen10 Plus چه مشخصاتی را تطبیق دهیم؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "08eee356ca43435e481e97a54b0c092bcd274cc16a2e135258ae27abccfec5f3",
+        "native": {
+          "title": "برای جایگزینی یکی از دو پاور سرور DL365 Gen10 P...",
+          "id": 1716,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 192
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/ilo-shared-remote-console-session-join/",
+        "title": "وقتی کنسول iLO در اختیار همکار است، چگونه به همان جلسه بپیوندیم؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "97730cf707f50a1cec56e52d4477a5b7b020240cfd5c84ca5eaacb899b0c5315",
+        "native": {
+          "title": "وقتی کنسول iLO در اختیار همکار است، چگونه به هم...",
+          "id": 1718,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 192
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/fslogix-vdi-sign-in-storage-peak/",
+        "title": "چرا ورود به دسکتاپ مجازی اول صبح کند است ولی بعد از ورود همه‌چیز روان می‌شود؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "0441c58a3ca83de9c8ff148555c3d881c0e806b8ba7720bd96843bb547d5548e",
+        "native": {
+          "title": "چرا ورود به دسکتاپ مجازی اول صبح کند است ولی بع...",
+          "id": 1720,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 176
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-smb-access-based-enumeration-hidden-folder/",
+        "title": "چرا یک پوشه در فهرست اشتراکی ویندوز فقط برای بعضی همکاران ناپدید شده است؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "93114dc0ce3a126647a7b4f963466cf824a9ef37266d29024a66940e27ec59c0",
+        "native": {
+          "title": "چرا یک پوشه در فهرست اشتراکی ویندوز فقط برای بع...",
+          "id": 1722,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 192
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/vcsa-file-based-restore-metadata-folder/",
+        "title": "چرا بازیابی vCenter فایل backup-metadata.json را می‌بیند اما پوشه را نمی‌پذیرد؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "5a4e8a37f46ba5c0ebec08d14eb87e031ea7d49fa01e866514472c158ff5f108",
+        "native": {
+          "title": "چرا بازیابی vCenter فایل backup-metadata.json ر...",
+          "id": 1724,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 179
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/active-directory-nested-membership-direct-vs-recursive/",
+        "title": "چرا نام کاربر در گزارش گروه اکتیو دایرکتوری هست ولی در فهرست اعضای مستقیم نیست؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "306905eeca605ca793dd7946554993bb445446464a89df96e9d964829b0eb986",
+        "native": {
+          "title": "چرا نام کاربر در گزارش گروه اکتیو دایرکتوری هست...",
+          "id": 1726,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 184
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/wifi-5ghz-dfs-cac-startup-delay/",
+        "title": "چرا بعد از روشن شدن اکسس‌پوینت، شبکهٔ ۵ گیگاهرتز دیرتر ظاهر می‌شود؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "b732d3885c5322eaaedc3b4c80d07800fffe1bc53577dc80cae3ecd5bcb32b71",
+        "native": {
+          "title": "چرا بعد از روشن شدن اکسس‌پوینت، شبکهٔ ۵ گیگاهرت...",
+          "id": 1728,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 181
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/ad-fsmo-roles-forest-domain-ownership-check/",
+        "title": "چرا فهرست نقش‌های FSMO پس از جابه‌جایی کنترلر دامنه متفاوت است؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "7006716fae978f06e5ff4134f2a4334528a27cdd4de93a5ae6ecbd264324ffc9",
+        "native": {
+          "title": "چرا فهرست نقش‌های FSMO پس از جابه‌جایی کنترلر د...",
+          "id": 1730,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 181
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/ubuntu-load-average-running-uninterruptible-tasks/",
+        "title": "چرا Load Average اوبونتو بالاست ولی پردازنده هنوز وقت آزاد دارد؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "e6c8c2feb6a949ba72487a54c21a046341a3271c992b57895cb7edfcabaeed17",
+        "native": {
+          "title": "چرا Load Average اوبونتو بالاست ولی پردازنده هن...",
+          "id": 1732,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 177
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/smtp-250-recipient-vs-end-of-data/",
+        "title": "کدام پاسخ ۲۵۰ در گزارش SMTP پذیرش پیام را نشان می‌دهد؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "0de5c5a67cf8365f8be522c4dee9563a9f4764dbcd68202891ec511be3b6ff94",
+        "native": {
+          "title": "کدام پاسخ ۲۵۰ در گزارش SMTP پذیرش پیام را نشان ...",
+          "id": 1734,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 189
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/rdp-selectedmonitors-contiguous-display-layout/",
+        "title": "چرا ریموت دسکتاپ ویندوز دو نمایشگر انتخابی من را با هم نمی‌پذیرد؟",
+        "tag": "20270102-10",
+        "proofValid": true,
+        "proofSha256": "4e91bd97991e4e16d503a0cf6c71acce8daadff22e8c68ab31ffe07cdba634c9",
+        "native": {
+          "title": "چرا ریموت دسکتاپ ویندوز دو نمایشگر انتخابی من ر...",
+          "id": 1736,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 188
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-offline-files-share-stale-local-copy/",
+        "title": "چرا پوشهٔ اشتراکی باز می‌شود ولی آخرین تغییر همکارم را نمی‌بینم؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "d83d59a0a8adb194319c84fffe0b9fc3c74768f48aec6f98b614dfe8e5f60390",
+        "native": {
+          "title": "چرا پوشهٔ اشتراکی باز می‌شود ولی آخرین تغییر هم...",
+          "id": 1738,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 214
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/routeros-reset-empty-versus-default-configuration/",
+        "title": "چرا روتر میکروتیک پس از ریست، تنظیمات پیش‌فرض مورد انتظار را ندارد؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "039f199265e63c219fcfbf17a51bf77792247608bc5a94eddf233058bc7d495e",
+        "native": {
+          "title": "چرا روتر میکروتیک پس از ریست، تنظیمات پیش‌فرض م...",
+          "id": 1740,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 183
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-domain-profile-not-detected-firewall/",
+        "title": "چرا فایروال ویندوز در شبکهٔ شرکت نمایهٔ دامنه را نشان نمی‌دهد؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "c17caaacca618dff3f130da4eb233072162d4f7f000d9e387b5802a243f43e41",
+        "native": {
+          "title": "چرا فایروال ویندوز در شبکهٔ شرکت نمایهٔ دامنه ر...",
+          "id": 1742,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 208
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/rsyslog-timereported-timegenerated-delivery-delay/",
+        "title": "چطور بفهمیم پیام سوییچ دیر به سرور ثبت رخداد رسیده یا دیر نمایش داده شده است؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "2a999ecc58b408746587dee943350e02ac0ee050cd441ed3a5cb851364c17995",
+        "native": {
+          "title": "چطور بفهمیم پیام سوییچ دیر به سرور ثبت رخداد رس...",
+          "id": 1744,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 204
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/cold-equipment-condensation-server-room-delivery/",
+        "title": "تجهیزات سرد را پس از رسیدن به اتاق سرور چه زمانی روشن کنیم؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "f5c5160e4483e89bdc59bdf11eb106ec00cfaa55b9ab0776d6bfe37f3450be84",
+        "native": {
+          "title": "تجهیزات سرد را پس از رسیدن به اتاق سرور چه زمان...",
+          "id": 1746,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 200
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/windows-file-history-restore-to-other-folder/",
+        "title": "چطور نسخهٔ دیروز فایل را در ویندوز بدون بازنویسی نسخهٔ امروز بازیابی کنیم؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "0dbed8b40880bad86446bacdae1ee55a8fca78955f5b22c0e78767e5075560c6",
+        "native": {
+          "title": "چطور نسخهٔ دیروز فایل را در ویندوز بدون بازنویس...",
+          "id": 1748,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 191
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/tenda-nova-mw6-bridge-mode-guest-network/",
+        "title": "چرا در مش تندا Nova MW6 گزینهٔ شبکهٔ مهمان در حالت Bridge در دسترس نیست؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "476db9ab40a751633b23dd86e64172d9715f4b6b5ca24f79fc0e0c4bac37da4c",
+        "native": {
+          "title": "چرا در مش تندا Nova MW6 گزینهٔ شبکهٔ مهمان در ح...",
+          "id": 1760,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 233
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/active-directory-retired-dc-metadata-review/",
+        "title": "چرا نام کنترل‌کنندهٔ دامنهٔ بازنشسته هنوز در اکتیو دایرکتوری دیده می‌شود؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "0e6d24f06f2710644a3e24727622ea1663b2e59bbe8bece73f1bd9aaa9c2a5db",
+        "native": {
+          "title": "چرا نام کنترل‌کنندهٔ دامنهٔ بازنشسته هنوز در اک...",
+          "id": 1750,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 196
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hyper-v-configuration-version-destination-host/",
+        "title": "آیا ماشین Hyper-V روی میزبان قدیمی‌تر هم قابل اجراست؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "58a83e51f0b2122f1e8407be14f198ba2ce399ae3c535bcd5546493a6878fba7",
+        "native": {
+          "title": "آیا ماشین Hyper-V روی میزبان قدیمی‌تر هم قابل ا...",
+          "id": 1752,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 192
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/pppoe-mru-1492-1500-max-payload-negotiation/",
+        "title": "چرا روی لینک اترنت ۱۵۰۰ بایتی، نشست PPPoE با سقف ۱۴۹۲ بالا می‌آید؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "104d16443ad92c3f9c594d9c6917214cabc23eb0fb0a4ef8075523419e04f051",
+        "native": {
+          "title": "چرا روی لینک اترنت ۱۵۰۰ بایتی، نشست PPPoE با سق...",
+          "id": 1754,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 200
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/hyper-v-dynamic-vhd-deleted-files-host-space/",
+        "title": "چرا حذف فایل داخل ماشین مجازی، فضای میزبان Hyper-V را آزاد نکرد؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "4206f40fde9f293bdc9a953bb79cea3ec735fb676315b69b6f3e515815f269a6",
+        "native": {
+          "title": "چرا حذف فایل داخل ماشین مجازی، فضای میزبان Hype...",
+          "id": 1756,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 198
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      },
+      {
+        "url": "https://tehnet.ir/mikrotik-bandwidth-test-router-endpoint-vs-transit/",
+        "title": "چرا تست سرعت روی خود میکروتیک با سرعت عبور ترافیک از آن فرق دارد؟",
+        "tag": "20270102-13",
+        "proofValid": true,
+        "proofSha256": "ba32c9a4104c979ff45c9f12decd33c69d4d8d45d317dfce1092a747ac6dac4d",
+        "native": {
+          "title": "چرا تست سرعت روی خود میکروتیک با سرعت عبور تراف...",
+          "id": 1758,
+          "date": "2027-01-02",
+          "status": "publish",
+          "words": 198
+        },
+        "ordinaryRest": "unavailable",
+        "ordinarySitemap": "unavailable"
+      }
+    ]
+  },
+  "pendingPriorEdits": [
+    {
+      "id": 1453,
+      "url": "https://tehnet.ir/windows-dns-event-4013-boot-timeline/",
+      "tag": "20270101-07",
+      "lastNativeExactAfter": "2027-01-02 11:00",
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-server/networking/troubleshoot-dns-event-id-4013",
+      "cta": "https://tehnet.ir/services/network-support-tehran/",
+      "oldLink": "https://tehnet.ir/ad-replication-1722-source-destination/",
+      "public": "ReadTimeout; do not replay, re-reserve or repeat viewport tests"
+    },
+    {
+      "id": 1467,
+      "url": "https://tehnet.ir/windows-committed-limit-available-memory/",
+      "tag": "20270101-07",
+      "lastNativeExactAfter": "2027-01-02 11:00",
+      "source": "https://learn.microsoft.com/en-us/troubleshoot/windows-client/performance/introduction-to-the-page-file",
+      "cta": "https://tehnet.ir/services/network-support-tehran/",
+      "oldLink": "https://tehnet.ir/server-dimm-slot-plan/",
+      "public": "ReadTimeout; do not replay, re-reserve or repeat viewport tests"
+    }
+  ],
+  "pendingBackup": "4e7c3c0cf0156fb2a9b74c1a16f12b51a152535c",
+  "pendingReceipt": "seo/2027-01-01-0800-public-health-and-scoped-support-patches.json @ 16a0a2ffcd7df2a60410edbffadac5c7667b64b9",
+  "candidateReview": [
+    {
+      "id": 1758,
+      "url": "https://tehnet.ir/mikrotik-bandwidth-test-router-endpoint-vs-transit/",
+      "nativeBody": "198 words; differentiates endpoints from transit, one useful related purchasing link, no clickable primary or service CTA",
+      "primary": "https://manual.mikrotik.com/docs/bridging-and-switching/user-guides/layer2-misconfiguration/#bandwidth-testing",
+      "competitor": "https://varianet.ir/services/mikrotik-routing/",
+      "action": "After normal QA, add source, short test handover fields for direction/CPU/traffic model, and verified relevant service CTA; retain purchase guide. No new competing page.",
+      "status": "held; inventory and public link QA unavailable"
+    },
+    {
+      "id": 1750,
+      "url": "https://tehnet.ir/active-directory-retired-dc-metadata-review/",
+      "nativeBody": "196 words; distinguishes temporary disconnection from forced demotion and references Microsoft in prose, one FSMO related guide, no clickable primary source or service CTA",
+      "primary": "https://learn.microsoft.com/en-US/windows-server/identity/ad-ds/deploy/ad-ds-metadata-cleanup",
+      "action": "Cite official AD DS cleanup prerequisite and add safe escalation checklist for permanent retirement and replication evidence, no destructive instructions; verified service CTA after QA.",
+      "status": "held; no unsafe edits/duplication"
+    }
+  ],
+  "counts": {
+    "directDrafts": 0,
+    "directSiteSaves": 0,
+    "directPublicVerifiedToday": 0,
+    "indexRequests": 0,
+    "knownGSC": "unavailable",
+    "knownGA4": "unavailable",
+    "verifiedLeads": "unavailable"
+  },
+  "next": "Restore normal public reachability through official authorized hosting/support path, not alternate origin or security/CDN/DNS/cache changes. Reconcile pending two and today cohort before further content; no numeric-driven production. Keep prior queue and schedule untouched."
+}
